@@ -6,3 +6,5 @@
 - 04:19 f0021-journey.md, a sequence diagram of F-0021 (1a799f9).
 - 04:22 critic's fixes; data/flows.json (decisions, letters, phases) for factory-viz (fc17856).
 - This repository: key (54426e8), then this area.
+- 12:26 F-0024 deliverable 1, inventory of 31 web pieces (Workshop 302502a).
+- 12:28 F-0024 deliverable 4 data, F-0021 end to end, brief to RC4 sign-off (Workshop ff025da).
