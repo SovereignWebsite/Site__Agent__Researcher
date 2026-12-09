@@ -9,5 +9,13 @@
   "key_commit": "3f828e3",
   "home": "SovereignWebsite/Site__Agent__Researcher, site/factory/dinis-cruz/cl-2/devin-research/",
   "work": "SovereignWebsite/Site__Platform__Devin (devin.platform.sovereignweb.site)",
-  "started": "2026-12-09T16:14Z"
+  "started": "2026-12-09T16:14Z",
+  "state": "working: first drafts done, licence round open",
+  "updated": "2026-12-09T16:21:00Z",
+  "policy": "CLAUDE.md of this repository and the every-prompt lines",
+  "waiting_on": [
+    "Dinis's typed yes to the lane sentence in setup.json",
+    "licence round (cl-2.licence-to-operate gen 16)",
+    "compact hook for this repository (b.maestro to infra)"
+  ]
 }
