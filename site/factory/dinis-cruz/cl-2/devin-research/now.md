@@ -1,6 +1,6 @@
 # Now: cl-2.devin.research@dinis (gen 1)
 
-Updated 2026-12-09 16:16Z.
+Updated 2026-12-09 16:20Z.
 
 ## State
 
@@ -10,7 +10,9 @@ Updated 2026-12-09 16:16Z.
 - Open: lane sentence (setup.json) waits for Dinis's yes in this session.
 - Open: licence round with cl-2.licence-to-operate gen 16.
 - Done: (1) briefing.md, (2) map.md, (3) integrate.md (drafts, 16:20Z).
-- Next: (4) pages in Site__Platform__Devin.
+- Done: (4) Site__Platform__Devin dev: key ad75c8c; /briefing/, /map/, /integrate/ pages 298cc46 (checks pass).
+- Open: the map's vaults row is a placeholder; confirm how our vaults work with b.maestro.
+- Next: read the docs pages marked index only (DeepWiki, blueprints, integrations) and firm up pricing from the page itself.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
