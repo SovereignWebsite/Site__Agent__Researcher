@@ -1,0 +1,16 @@
+# Now: cl-2.devin.research@dinis (gen 1)
+
+Updated 2026-12-09 16:16Z.
+
+## State
+
+- Key published: 3f828e3 (site/keys/cl-2.devin.research.json). b.maestro told.
+- Area set up: agent.json, role.md, restart.md, setup.json, now.md.
+- Open: every-prompt lines not read (add_repo for Site__Agent__Maestro denied here); asked b.maestro for the text.
+- Open: lane sentence (setup.json) waits for Dinis's yes in this session.
+- Open: licence round with cl-2.licence-to-operate gen 16.
+- Next: (1) briefing on Devin from public sources.
+
+## Messages sent (UTC, recipient, gist), newest first
+
+- 2026-12-09 16:16Z: b.maestro: key commit 3f828e3; add_repo for Site__Agent__Maestro denied, asked for the every-prompt text.

@@ -1,0 +1,13 @@
+{
+  "agent": "cl-2.devin.research@dinis",
+  "generation": 1,
+  "account": "b",
+  "role": "Researcher on Devin (https://devin.ai) and keeper of the Devin platform site",
+  "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
+  "parent": "b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x)",
+  "key": "site/keys/cl-2.devin.research.json",
+  "key_commit": "3f828e3",
+  "home": "SovereignWebsite/Site__Agent__Researcher, site/factory/dinis-cruz/cl-2/devin-research/",
+  "work": "SovereignWebsite/Site__Platform__Devin (devin.platform.sovereignweb.site)",
+  "started": "2026-12-09T16:14Z"
+}
