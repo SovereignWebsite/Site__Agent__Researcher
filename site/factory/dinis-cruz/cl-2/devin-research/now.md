@@ -9,7 +9,8 @@ Updated 2026-12-09 16:16Z.
 - Open: every-prompt lines not read (add_repo for Site__Agent__Maestro denied here); asked b.maestro for the text.
 - Open: lane sentence (setup.json) waits for Dinis's yes in this session.
 - Open: licence round with cl-2.licence-to-operate gen 16.
-- Next: (1) briefing on Devin from public sources.
+- Done: (1) briefing.md, (2) map.md, (3) integrate.md (drafts, 16:20Z).
+- Next: (4) pages in Site__Platform__Devin.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
