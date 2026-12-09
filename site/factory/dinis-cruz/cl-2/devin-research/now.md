@@ -14,7 +14,7 @@ Updated 2026-12-09 16:21Z.
 - Open: lane sentence (setup.json) waits for Dinis's yes in this session.
 - Done: (1) briefing.md, (2) map.md, (3) integrate.md (drafts, 16:20Z).
 - Done: (4) Site__Platform__Devin dev: key ad75c8c; /briefing/, /map/, /integrate/ pages 298cc46 (checks pass).
-- Open: the map's vaults row is a placeholder; confirm how our vaults work with b.maestro.
+- Done: vaults row on the map filled from b.maestro (16:21Z), no ids or keys.
 - Next: read the docs pages marked index only (DeepWiki, blueprints, integrations) and firm up pricing from the page itself.
 
 ## Messages sent (UTC, recipient, gist), newest first
