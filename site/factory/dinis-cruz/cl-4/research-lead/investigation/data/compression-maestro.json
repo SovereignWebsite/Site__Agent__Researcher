@@ -1,0 +1,101 @@
+{
+ "method": "Token counts of cl-4.maestro's documents (copies by message: restart.md ff4988a top block, now.md 5d5ee4a first 3 entries, brief d144fa6 section 5 example), as written, STE and SL-1 (sonnet sub-agent), SL-1c and JSON (prototype); and the brief's own hand-written STE-plus-meta example. Texts not committed (another agent's state files); counts only.",
+ "counts": {
+  "M1.restart-top.md": {
+   "chars": 1800,
+   "words": 261,
+   "anthropic_legacy": 607,
+   "o200k": 593
+  },
+  "M1.restart-top.ste.md": {
+   "chars": 2185,
+   "words": 343,
+   "anthropic_legacy": 729,
+   "o200k": 700
+  },
+  "M1.restart-top.sl1.txt": {
+   "chars": 4086,
+   "words": 456,
+   "anthropic_legacy": 1463,
+   "o200k": 1380
+  },
+  "M1.restart-top.sl1c.txt": {
+   "chars": 3711,
+   "words": 456,
+   "anthropic_legacy": 1462,
+   "o200k": 1353
+  },
+  "M1.restart-top.json": {
+   "chars": 6449,
+   "words": 688,
+   "anthropic_legacy": 2441,
+   "o200k": 2372
+  },
+  "M2.now-top3.md": {
+   "chars": 1919,
+   "words": 273,
+   "anthropic_legacy": 600,
+   "o200k": 590
+  },
+  "M2.now-top3.ste.md": {
+   "chars": 2357,
+   "words": 373,
+   "anthropic_legacy": 743,
+   "o200k": 732
+  },
+  "M2.now-top3.sl1.txt": {
+   "chars": 3756,
+   "words": 403,
+   "anthropic_legacy": 1350,
+   "o200k": 1276
+  },
+  "M2.now-top3.sl1c.txt": {
+   "chars": 3381,
+   "words": 403,
+   "anthropic_legacy": 1344,
+   "o200k": 1237
+  },
+  "M2.now-top3.json": {
+   "chars": 5922,
+   "words": 617,
+   "anthropic_legacy": 2237,
+   "o200k": 2174
+  },
+  "M3.brief-example-prose.md": {
+   "chars": 359,
+   "words": 56,
+   "anthropic_legacy": 94,
+   "o200k": 87
+  },
+  "M3.brief-example-prose.ste.md": {
+   "chars": 435,
+   "words": 69,
+   "anthropic_legacy": 123,
+   "o200k": 108
+  },
+  "M3.brief-example-prose.sl1.txt": {
+   "chars": 868,
+   "words": 116,
+   "anthropic_legacy": 269,
+   "o200k": 248
+  },
+  "M3.brief-example-prose.sl1c.txt": {
+   "chars": 779,
+   "words": 116,
+   "anthropic_legacy": 273,
+   "o200k": 248
+  },
+  "M3.brief-example-prose.json": {
+   "chars": 1325,
+   "words": 161,
+   "anthropic_legacy": 457,
+   "o200k": 438
+  },
+  "M3.brief-example-ste-meta.md": {
+   "chars": 445,
+   "words": 68,
+   "anthropic_legacy": 131,
+   "o200k": 119
+  }
+ }
+}
