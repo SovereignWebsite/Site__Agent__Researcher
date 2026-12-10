@@ -1,0 +1,14 @@
+BRIEF a:cl-2.devin.research 1 2026-12-09T16:21Z
+DONE d1 i:signing-key t=a:b.maestro r=c:3f828e3,f:site/keys/cl-2.devin.research.json -- key published; b.maestro told
+DONE d2 i:area r=f:agent.json,f:role.md,f:restart.md,f:setup.json,f:now.md -- area set up
+DONE d3 i:every-prompt-lines at=2026-12-09T16:20Z r=a:b.maestro -- every-prompt lines read; text from b.maestro
+STATE s1 i:licence-round b=a:accountant at=2026-12-09T16:22Z s=pass -- accountant and security pass
+STATE s2 i:licence-round b=a:jml at=2026-12-09T16:22Z s=open x=#w1,#w2 -- jml and abp leave two items open (reading: the hook and R1)
+WAIT w1 i:root-compact-hook o=a:infra w='via b.maestro' -- root compact hook, with infra
+WAIT w2 i:R1 o=p:dinis -- Dinis's typed yes to my lane
+RULE r1 a:cl-2.devin.research if='context about 380k tokens' do='compact, not recycle' k=f:now.md,f:restart.md e=y
+WAIT w3 i:lane-sentence o=p:dinis w='this session' s=open r=f:setup.json -- lane sentence waits for Dinis's yes
+DONE d4 i:drafts at=2026-12-09T16:20Z s=draft r=f:briefing.md,f:map.md,f:integrate.md -- briefing.md, map.md, integrate.md drafted
+DONE d5 r:Site__Platform__Devin s=pass r=c:ad75c8c,c:298cc46 -- key and /briefing/, /map/, /integrate/ pages on dev
+DONE d6 i:vaults-row at=2026-12-09T16:21Z r=a:b.maestro,f:map.md -- vaults row on the map filled, no ids or keys
+NEXT n1 i:docs-pages -- read the docs pages marked index only (DeepWiki, blueprints, integrations); firm up pricing from the page

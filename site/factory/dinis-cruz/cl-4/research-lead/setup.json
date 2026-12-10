@@ -1,0 +1,26 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-4.research.lead@dinis",
+  "generation": 1,
+  "previous_generation": null,
+  "session": "https://claude.ai/code/session_015gaHdb7TYa9xVfXY2WYyAc",
+  "parent": {"agent": "cl-4.maestro@dinis gen 5", "session": "session_015gaHdctE7VWXTN63e44Kx8"},
+  "started_at": "2026-12-10T23:34Z",
+  "title": "<health> <activity> 🔬 cl-4.research.lead@dinis (gen 1): <state>",
+  "lane": "I run investigations and experiments for the factory, write down method, data and limits, and report; I adopt nothing: every decision to adopt waits on Dinis.",
+  "lane_yes_from_dinis": null,
+  "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Researcher (home; push to dev)",
+    "cell": "none yet; proposed AgileCell__Research__Lab (not created, R14: the maestro asks Dinis)",
+    "read_wanted": "Site__Agent__Maestro__Claude__4 and site__agent__maestro (add_repo refused in this session, 23:36Z)"
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "paid_tools": "none",
+    "sub_agents": "Agent tool, models haiku, sonnet, opus (quiz, rewrites, extraction, web search)",
+    "cost_line": "now.md, from get_session"
+  },
+  "compaction": "read get_session context_usage at every turn; hand over to a new generation before 375k (restart.md)",
+  "credentials_used": ["my own signing key (session key; private half only in ~/.sw-secret, mode 600)", "the session's GitHub access, push to Site__Agent__Researcher dev only", "public web search (no account)"],
+  "secrets_incidents": []
+}

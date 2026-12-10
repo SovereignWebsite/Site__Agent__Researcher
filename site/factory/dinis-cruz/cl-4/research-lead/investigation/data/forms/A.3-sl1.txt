@@ -1,0 +1,14 @@
+BRIEF agent:cl-2.devin.research gen=1 updated=2026-12-09T16:21Z
+DONE d1 item:signing-key to=[agent:b.maestro] refs=[commit:3f828e3,file:site/keys/cl-2.devin.research.json] -- key published; b.maestro told
+DONE d2 item:area refs=[file:agent.json,file:role.md,file:restart.md,file:setup.json,file:now.md] -- area set up
+DONE d3 item:every-prompt-lines at=2026-12-09T16:20Z refs=[agent:b.maestro] -- every-prompt lines read; text from b.maestro
+STATE s1 item:licence-round by=agent:accountant at=2026-12-09T16:22Z status=pass -- accountant and security pass
+STATE s2 item:licence-round by=agent:jml at=2026-12-09T16:22Z status=open blocks=[#w1,#w2] -- jml and abp leave two items open (reading: the hook and R1)
+WAIT w1 item:root-compact-hook on=agent:infra where='via b.maestro' -- root compact hook, with infra
+WAIT w2 item:R1 on=person:dinis -- Dinis's typed yes to my lane
+RULE r1 agent:cl-2.devin.research when='context about 380k tokens' do='compact, not recycle' keep=[file:now.md,file:restart.md] estimate=yes
+WAIT w3 item:lane-sentence on=person:dinis where='this session' status=open refs=[file:setup.json] -- lane sentence waits for Dinis's yes
+DONE d4 item:drafts at=2026-12-09T16:20Z status=draft refs=[file:briefing.md,file:map.md,file:integrate.md] -- briefing.md, map.md, integrate.md drafted
+DONE d5 repo:Site__Platform__Devin status=pass refs=[commit:ad75c8c,commit:298cc46] -- key and /briefing/, /map/, /integrate/ pages on dev
+DONE d6 item:vaults-row at=2026-12-09T16:21Z refs=[agent:b.maestro,file:map.md] -- vaults row on the map filled, no ids or keys
+NEXT n1 item:docs-pages -- read the docs pages marked index only (DeepWiki, blueprints, integrations); firm up pricing from the page

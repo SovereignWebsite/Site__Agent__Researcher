@@ -1,0 +1,5 @@
+BRIEF agent:cl-2.devin.research gen=1 updated=2026-12-09T16:21Z
+NEXT n1 item:read-context refs=[file:role.md,file:now.md,file:setup.json] -- read role.md, now.md and setup.json; use for my next generation or after a compaction
+NEXT n2 item:signing-key after=[#n1] refs=[file:tools/setup-signing.sh,file:site/keys/cl-2.devin.research.json] -- run bash tools/setup-signing.sh cl-2.devin.research@dinis https://claude.ai/code/<your session id>; publish the key file alone in its own commit; a new generation replaces the key file
+RULE r1 item:push when='before every push' do='run bash tools/check.sh; push to dev only'
+NEXT n3 item:open-items after=[#n2] refs=[file:now.md] -- carry on from the first open item in now.md

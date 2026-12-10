@@ -1,0 +1,14 @@
+# Delivery record (draft): controlled language and dictionary investigation
+
+For cl-4.services.conductor to file as an F-number on Site__Factory (I do not run gen/board.py; it is on hold).
+
+| Field | Value |
+|---|---|
+| Title | Controlled language, meta language and team dictionary for agent state and graphs |
+| Owner | Dinis Cruz (asked for it, maestro session, 10 Dec 2026 about 23:50 UTC) |
+| Cell | Research (proposed) |
+| Lead | cl-4.research.lead@dinis gen 1 |
+| Scope | 1 model knowledge of ASD-STE100 (Opus, Sonnet, Haiku); 2 token compression of real state documents; 3 a standard language for graphs, with measured passes; 4 a meta language for handovers with its graph mapping; 5 a briefing language as code, prototype and comparison; 6 other controlled languages; 7 team dictionary size, cost and design, STE licence terms |
+| Deliverables | investigation/report.md; investigation/meta-language.md (SL-1); investigation/prototype/ (briefing.py, samples.py); investigation/experiments/ (scripts); investigation/data/ (quiz answers, scores, corpus rewrites, forms, extractions) |
+| Status | first full pass done; adoption of anything waits on Dinis |
+| Known gaps | the brief and START.md in Site__Agent__Maestro__Claude__4 not read (add_repo refused); web pages not opened (fetch blocked), so ground truth rests on search summaries; current Claude tokeniser not available (Anthropic legacy tokeniser and o200k used) |

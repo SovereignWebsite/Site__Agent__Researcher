@@ -1,0 +1,10 @@
+BRIEF agent:cl-4.workshop.researcher gen=1 updated=2026-12-07T21:06Z
+RULE r1 item:timeline when='pull one timeline of our agents (about one minute, no keys)' do='python3 -I extract-timeline.py --out timeline.json [--paths] [--since YYYY-MM-DD] [--repos list.txt]' where='Workshop productions/black-hat/research/tools/' estimate=yes
+FACT f1 item:extract-timeline -- uses bare blobless clones in a cache; output events with t, kind, from, to, repo, ref
+RULE r2 item:extract-timeline when='subjects and slugs wanted' do='add them only with --subjects; never for public use'
+RULE r3 item:render-gource when='render agents in motion' do='bash render-gource.sh <since ISO> out.mp4 [seconds-per-day]'
+FACT f2 item:render-gource -- needs apt-get install -y gource, xvfb-run, ffmpeg
+RULE r4 item:render-gource when='every render' do='always use --hide dirnames,filenames; media stay out of git (vault)'
+RULE r5 item:source-check when='before citing a source' do='confirm a repository by fetching README and LICENSE from raw.githubusercontent.com; write the URL beside every claim; say "not verified" when it is'
+FACT f3 url:github.com -- github.com pages may return 403 through the proxy
+RULE r6 item:time when='writing a time' do='write times from date -u or the commit, never ahead of the clock'

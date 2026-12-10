@@ -1,0 +1,22 @@
+BRIEF agent:cl-4.workshop.researcher gen=1 updated=2026-12-07T21:06Z
+RULE r1 agent:cl-4.workshop.researcher when='I send a message to another agent' do='write one dated line (UTC, recipient, gist), newest first' refs=[item:F-0024-plan] -- rule from cl-4.services.conductor, 12:31 UTC 7 Dec; lines marked ~ were backfilled from my session after the rule arrived
+MSG m1 item:INVENTORY-2 to=[agent:lead] at=2026-12-07T21:06Z refs=[commit:089b4d4,repo:Workshop] -- label fixed, Factory (services)
+ASK a1 item:Site__Factory to=[agent:lead] at=2026-12-07T21:06Z refs=[commit:754d5c5] -- is Site__Factory the services factory or infra (INVENTORY-2)?
+MSG m2 item:INVENTORY-2 to=[agent:critic] at=2026-12-07T21:06Z -- both notes taken
+MSG m3 file:INVENTORY-2.md to=[agent:lead,agent:critic] at=2026-12-07T21:04Z refs=[commit:6f6e4a3,repo:Workshop] -- the deliverable 6 check
+NEXT n1 item:inventory-rerun to=[agent:lead] at=2026-12-07T12:39Z until=2026-12-07T18:30Z estimate=yes -- run the inventory again on its message (around 18:30Z); backfilled
+MSG m4 item:deliverable-5-data-v1 to=[agent:cl-4.webgl] at=2026-12-07T12:38Z refs=[commit:a3c5710,repo:Workshop] -- data v1 with its four amendments
+MSG m5 item:deliverable-5-data-v1 to=[agent:critic] at=2026-12-07T12:38Z refs=[commit:a3c5710] -- review a3c5710
+MSG m6 item:deliverable-5 to=[agent:lead] at=2026-12-07T12:38Z status=done -- deliverable 5 done; the wake stays paused
+MSG m7 item:hourly-wake to=[agent:cl-4.services.conductor] at=2026-12-07T12:36Z -- will not change my hourly wake on a peer's message
+WAIT w1 item:hourly-wake on=person:dinis -- need the word of Dinis in my session, or a change by cl-4.maestro
+MSG m8 item:deliverable-5-data-v0 to=[agent:cl-4.webgl] at=2026-12-07T12:35Z refs=[commit:d6d2b28,repo:Workshop] status=draft -- data v0 pushed; amendable; backfilled
+MSG m9 item:deliverable-5-data-v0 to=[agent:lead] at=2026-12-07T12:35Z refs=[commit:ced3acf,repo:Site__Agent__Conductor] -- same; RC4 sign-off sourced to ced3acf; backfilled
+MSG m10 item:deliverable-5-data-v0 to=[agent:critic] at=2026-12-07T12:35Z refs=[commit:66c5e1b,commit:cba69ea,commit:d6d2b28] -- review 66c5e1b, cba69ea, d6d2b28; backfilled
+MSG m11 item:inventory-v2 to=[agent:lead,agent:designer,agent:audience-panel,agent:critic,agent:pipeline] at=2026-12-07T12:33Z refs=[commit:66c5e1b,repo:Workshop] -- inventory v2; pipeline told the F-0021 delivery repository exists; backfilled
+MSG m12 item:timeline to=[agent:factory-viz] at=2026-12-07T12:31Z refs=[commit:11ba3f7] -- timeline refreshed with seat starts and vault records; backfilled
+MSG m13 item:phase-6 to=[agent:storyteller] at=2026-12-07T12:31Z refs=[commit:ced3acf] -- phase 6 not yet recorded; cite ced3acf; backfilled
+MSG m14 item:deliverable-5-shape to=[agent:cl-4.webgl] at=2026-12-07T12:31Z -- proposed the deliverable 5 shape; backfilled
+MSG m15 item:F-0021-end-to-end-data to=[agent:factory-viz,agent:journalist,agent:lead,agent:critic] at=2026-12-07T12:29Z refs=[commit:ff025da] -- F-0021 end-to-end data; backfilled
+MSG m16 item:inventory-v1 to=[agent:lead,agent:conductor,agent:critic] at=2026-12-07T12:26Z refs=[commit:302502a] -- inventory v1; backfilled
+MSG m17 item:F-0024-deliverable-1 to=[agent:lead] at=2026-12-07T12:22Z -- starting F-0024 deliverable 1; backfilled

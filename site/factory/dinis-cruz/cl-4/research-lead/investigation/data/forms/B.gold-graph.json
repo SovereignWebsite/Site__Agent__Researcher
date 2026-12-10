@@ -1,0 +1,265 @@
+{
+ "brief": {
+  "agent": "agent:cl-8.crm.researcher",
+  "generation": 1,
+  "updated": "2026-12-10T19:16Z"
+ },
+ "nodes": [
+  {
+   "id": "stmt:n1",
+   "type": "NEXT",
+   "text": "read role.md, now.md, setup.json and the conductor's lines"
+  },
+  {
+   "id": "item:read-context",
+   "type": "item"
+  },
+  {
+   "id": "file:role.md",
+   "type": "file"
+  },
+  {
+   "id": "file:now.md",
+   "type": "file"
+  },
+  {
+   "id": "file:setup.json",
+   "type": "file"
+  },
+  {
+   "id": "file:Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md",
+   "type": "file"
+  },
+  {
+   "id": "stmt:n2",
+   "type": "NEXT",
+   "text": "new generation makes its own key with tools/setup-signing.sh; publishes the key file alone in its own commit"
+  },
+  {
+   "id": "item:signing-key",
+   "type": "item"
+  },
+  {
+   "id": "file:tools/setup-signing.sh",
+   "type": "file"
+  },
+  {
+   "id": "file:site/keys/cl-8.crm.researcher.json",
+   "type": "file"
+  },
+  {
+   "id": "stmt:n3",
+   "type": "NEXT",
+   "text": "the conductor reseals the vault to the new key"
+  },
+  {
+   "id": "item:vault-lw6wfak9",
+   "type": "item"
+  },
+  {
+   "id": "agent:cl-8.crm.conductor",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:r1",
+   "type": "RULE",
+   "text": "",
+   "when": "before every push",
+   "do": "run bash tools/check.sh; push to dev only"
+  },
+  {
+   "id": "item:push",
+   "type": "item"
+  },
+  {
+   "id": "stmt:n4",
+   "type": "NEXT",
+   "text": "carry on from the first open item in now.md"
+  },
+  {
+   "id": "item:open-items",
+   "type": "item"
+  },
+  {
+   "id": "stmt:r2",
+   "type": "RULE",
+   "text": "",
+   "when": "always",
+   "do": "never put people data in Git"
+  },
+  {
+   "id": "item:people-data",
+   "type": "item"
+  },
+  {
+   "id": "stmt:r3",
+   "type": "RULE",
+   "text": "",
+   "when": "each turn start",
+   "do": "read get_session external_metadata.context_usage.used_tokens"
+  },
+  {
+   "id": "agent:cl-8.crm.researcher",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:r4",
+   "type": "RULE",
+   "text": "",
+   "when": "used_tokens at 380k",
+   "do": "recycle in the title; hand-over at the top of restart.md; tell the conductor, who starts the successor"
+  },
+  {
+   "id": "file:restart.md",
+   "type": "file"
+  },
+  {
+   "id": "stmt:r5",
+   "type": "RULE",
+   "text": "",
+   "when": "used_tokens at 380k and Dinis is active in this session",
+   "do": "compact instead; reload from restart.md and now.md"
+  },
+  {
+   "id": "stmt:k1",
+   "type": "RISK",
+   "text": "findings held in session are lost on a recycle unless the write yes has come and they are in the vault"
+  },
+  {
+   "id": "item:day-3-findings",
+   "type": "item"
+  }
+ ],
+ "edges": [
+  {
+   "from": "stmt:n1",
+   "type": "ABOUT",
+   "to": "item:read-context"
+  },
+  {
+   "from": "stmt:n1",
+   "type": "EVIDENCED_BY",
+   "to": "file:role.md"
+  },
+  {
+   "from": "stmt:n1",
+   "type": "EVIDENCED_BY",
+   "to": "file:now.md"
+  },
+  {
+   "from": "stmt:n1",
+   "type": "EVIDENCED_BY",
+   "to": "file:setup.json"
+  },
+  {
+   "from": "stmt:n1",
+   "type": "EVIDENCED_BY",
+   "to": "file:Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md"
+  },
+  {
+   "from": "stmt:n2",
+   "type": "ABOUT",
+   "to": "item:signing-key"
+  },
+  {
+   "from": "stmt:n2",
+   "type": "EVIDENCED_BY",
+   "to": "file:tools/setup-signing.sh"
+  },
+  {
+   "from": "stmt:n2",
+   "type": "EVIDENCED_BY",
+   "to": "file:site/keys/cl-8.crm.researcher.json"
+  },
+  {
+   "from": "stmt:n2",
+   "type": "AFTER",
+   "to": "stmt:n1"
+  },
+  {
+   "from": "stmt:n3",
+   "type": "ABOUT",
+   "to": "item:vault-lw6wfak9"
+  },
+  {
+   "from": "stmt:n3",
+   "type": "BY",
+   "to": "agent:cl-8.crm.conductor"
+  },
+  {
+   "from": "stmt:n3",
+   "type": "AFTER",
+   "to": "stmt:n2"
+  },
+  {
+   "from": "stmt:r1",
+   "type": "ABOUT",
+   "to": "item:push"
+  },
+  {
+   "from": "stmt:n4",
+   "type": "ABOUT",
+   "to": "item:open-items"
+  },
+  {
+   "from": "stmt:n4",
+   "type": "EVIDENCED_BY",
+   "to": "file:now.md"
+  },
+  {
+   "from": "stmt:n4",
+   "type": "AFTER",
+   "to": "stmt:n3"
+  },
+  {
+   "from": "stmt:r2",
+   "type": "ABOUT",
+   "to": "item:people-data"
+  },
+  {
+   "from": "stmt:r3",
+   "type": "ABOUT",
+   "to": "agent:cl-8.crm.researcher"
+  },
+  {
+   "from": "stmt:r4",
+   "type": "ABOUT",
+   "to": "agent:cl-8.crm.researcher"
+  },
+  {
+   "from": "stmt:r4",
+   "type": "TO",
+   "to": "agent:cl-8.crm.conductor"
+  },
+  {
+   "from": "stmt:r4",
+   "type": "KEEPS",
+   "to": "file:restart.md"
+  },
+  {
+   "from": "stmt:r5",
+   "type": "ABOUT",
+   "to": "agent:cl-8.crm.researcher"
+  },
+  {
+   "from": "stmt:r5",
+   "type": "BLOCKS",
+   "to": "stmt:r4"
+  },
+  {
+   "from": "stmt:r5",
+   "type": "KEEPS",
+   "to": "file:restart.md"
+  },
+  {
+   "from": "stmt:r5",
+   "type": "KEEPS",
+   "to": "file:now.md"
+  },
+  {
+   "from": "stmt:k1",
+   "type": "ABOUT",
+   "to": "item:day-3-findings"
+  }
+ ]
+}

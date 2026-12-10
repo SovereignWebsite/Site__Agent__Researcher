@@ -1,0 +1,168 @@
+{
+ "source": {
+  "P1": {
+   "sentences": 4,
+   "mean_len": 17.5,
+   "over_20": 2,
+   "over_25": 0,
+   "ing_forms": 1,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 4,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P2": {
+   "sentences": 3,
+   "mean_len": 18.3,
+   "over_20": 1,
+   "over_25": 1,
+   "ing_forms": 2,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 5,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P3": {
+   "sentences": 2,
+   "mean_len": 15.0,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 1,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 3,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  }
+ },
+ "haiku": {
+  "P1": {
+   "sentences": 9,
+   "mean_len": 9.0,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 1,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 4,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P2": {
+   "sentences": 7,
+   "mean_len": 8.4,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 1,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 5,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P3": {
+   "sentences": 4,
+   "mean_len": 8.5,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 3,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  }
+ },
+ "sonnet": {
+  "P1": {
+   "sentences": 10,
+   "mean_len": 8.2,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 1,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 4,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P2": {
+   "sentences": 7,
+   "mean_len": 10.9,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 5,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P3": {
+   "sentences": 4,
+   "mean_len": 8.8,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 0,
+   "unapproved_words": 1,
+   "unapproved_list": [
+    "verify"
+   ],
+   "protected_tokens": 3,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  }
+ },
+ "opus": {
+  "P1": {
+   "sentences": 9,
+   "mean_len": 10.7,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 1,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 4,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P2": {
+   "sentences": 8,
+   "mean_len": 9.4,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 5,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  },
+  "P3": {
+   "sentences": 4,
+   "mean_len": 12.5,
+   "over_20": 0,
+   "over_25": 0,
+   "ing_forms": 0,
+   "passive": 0,
+   "unapproved_words": 0,
+   "unapproved_list": [],
+   "protected_tokens": 3,
+   "protected_kept": 1.0,
+   "protected_lost": []
+  }
+ }
+}

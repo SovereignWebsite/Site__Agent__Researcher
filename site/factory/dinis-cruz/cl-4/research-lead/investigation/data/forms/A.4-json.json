@@ -1,0 +1,145 @@
+{
+ "agent": "agent:cl-2.devin.research",
+ "generation": 1,
+ "updated": "2026-12-09T16:21Z",
+ "statements": [
+  {
+   "kind": "DONE",
+   "id": "d1",
+   "subject": "item:signing-key",
+   "text": "key published; b.maestro told",
+   "to": [
+    "agent:b.maestro"
+   ],
+   "refs": [
+    "commit:3f828e3",
+    "file:site/keys/cl-2.devin.research.json"
+   ]
+  },
+  {
+   "kind": "DONE",
+   "id": "d2",
+   "subject": "item:area",
+   "text": "area set up",
+   "refs": [
+    "file:agent.json",
+    "file:role.md",
+    "file:restart.md",
+    "file:setup.json",
+    "file:now.md"
+   ]
+  },
+  {
+   "kind": "DONE",
+   "id": "d3",
+   "subject": "item:every-prompt-lines",
+   "text": "every-prompt lines read; text from b.maestro",
+   "at": "2026-12-09T16:20Z",
+   "refs": [
+    "agent:b.maestro"
+   ]
+  },
+  {
+   "kind": "STATE",
+   "id": "s1",
+   "subject": "item:licence-round",
+   "text": "accountant and security pass",
+   "by": "agent:accountant",
+   "at": "2026-12-09T16:22Z",
+   "status": "pass"
+  },
+  {
+   "kind": "STATE",
+   "id": "s2",
+   "subject": "item:licence-round",
+   "text": "jml and abp leave two items open (reading: the hook and R1)",
+   "by": "agent:jml",
+   "at": "2026-12-09T16:22Z",
+   "status": "open",
+   "blocks": [
+    "#w1",
+    "#w2"
+   ]
+  },
+  {
+   "kind": "WAIT",
+   "id": "w1",
+   "subject": "item:root-compact-hook",
+   "text": "root compact hook, with infra",
+   "on": "agent:infra",
+   "where": "via b.maestro"
+  },
+  {
+   "kind": "WAIT",
+   "id": "w2",
+   "subject": "item:R1",
+   "text": "Dinis's typed yes to my lane",
+   "on": "person:dinis"
+  },
+  {
+   "kind": "RULE",
+   "id": "r1",
+   "subject": "agent:cl-2.devin.research",
+   "when": "context about 380k tokens",
+   "do": "compact, not recycle",
+   "keep": [
+    "file:now.md",
+    "file:restart.md"
+   ],
+   "estimate": true
+  },
+  {
+   "kind": "WAIT",
+   "id": "w3",
+   "subject": "item:lane-sentence",
+   "text": "lane sentence waits for Dinis's yes",
+   "on": "person:dinis",
+   "where": "this session",
+   "status": "open",
+   "refs": [
+    "file:setup.json"
+   ]
+  },
+  {
+   "kind": "DONE",
+   "id": "d4",
+   "subject": "item:drafts",
+   "text": "briefing.md, map.md, integrate.md drafted",
+   "at": "2026-12-09T16:20Z",
+   "status": "draft",
+   "refs": [
+    "file:briefing.md",
+    "file:map.md",
+    "file:integrate.md"
+   ]
+  },
+  {
+   "kind": "DONE",
+   "id": "d5",
+   "subject": "repo:Site__Platform__Devin",
+   "text": "key and /briefing/, /map/, /integrate/ pages on dev",
+   "status": "pass",
+   "refs": [
+    "commit:ad75c8c",
+    "commit:298cc46"
+   ]
+  },
+  {
+   "kind": "DONE",
+   "id": "d6",
+   "subject": "item:vaults-row",
+   "text": "vaults row on the map filled, no ids or keys",
+   "at": "2026-12-09T16:21Z",
+   "refs": [
+    "agent:b.maestro",
+    "file:map.md"
+   ]
+  },
+  {
+   "kind": "NEXT",
+   "id": "n1",
+   "subject": "item:docs-pages",
+   "text": "read the docs pages marked index only (DeepWiki, blueprints, integrations); firm up pricing from the page"
+  }
+ ]
+}

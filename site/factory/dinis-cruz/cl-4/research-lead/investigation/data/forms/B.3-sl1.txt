@@ -1,0 +1,11 @@
+BRIEF agent:cl-8.crm.researcher gen=1 updated=2026-12-10T19:16Z
+NEXT n1 item:read-context refs=[file:role.md,file:now.md,file:setup.json,file:Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md] -- read role.md, now.md, setup.json and the conductor's lines
+NEXT n2 item:signing-key refs=[file:tools/setup-signing.sh,file:site/keys/cl-8.crm.researcher.json] after=[#n1] -- new generation makes its own key with tools/setup-signing.sh; publishes the key file alone in its own commit
+NEXT n3 item:vault-lw6wfak9 by=agent:cl-8.crm.conductor after=[#n2] -- the conductor reseals the vault to the new key
+RULE r1 item:push when='before every push' do='run bash tools/check.sh; push to dev only'
+NEXT n4 item:open-items refs=[file:now.md] after=[#n3] -- carry on from the first open item in now.md
+RULE r2 item:people-data when=always do='never put people data in Git'
+RULE r3 agent:cl-8.crm.researcher when='each turn start' do='read get_session external_metadata.context_usage.used_tokens'
+RULE r4 agent:cl-8.crm.researcher to=[agent:cl-8.crm.conductor] when='used_tokens at 380k' do='recycle in the title; hand-over at the top of restart.md; tell the conductor, who starts the successor' keep=[file:restart.md]
+RULE r5 agent:cl-8.crm.researcher when='used_tokens at 380k and Dinis is active in this session' do='compact instead; reload from restart.md and now.md' keep=[file:restart.md,file:now.md] blocks=[#r4]
+RISK k1 item:day-3-findings -- findings held in session are lost on a recycle unless the write yes has come and they are in the vault

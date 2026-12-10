@@ -1,0 +1,371 @@
+{
+ "method": "Compression experiment: tokens of each real state document as written, in STE, in SL-1, and as JSON.\n\nInputs: data/corpus/<acct>__<file>.ste.md and .sl1.txt (rewrites by a sonnet sub-agent, 10 Dec 2026) and the\noriginal files in Site__Agent__Researcher (read only). JSON forms come from the SL-1 file through the prototype\nparser (pretty and compact). Writes data/compression.json and prints a table.\nRun: NODE_PATH=<node_modules dir> python3 -I compression.py",
+ "files": {
+  "cl-2__now": {
+   "statements": 17,
+   "original": {
+    "words": 197,
+    "chars": 1362,
+    "anthropic_legacy": 459,
+    "o200k": 426
+   },
+   "ste": {
+    "words": 247,
+    "chars": 1581,
+    "anthropic_legacy": 513,
+    "o200k": 476
+   },
+   "sl1": {
+    "words": 261,
+    "chars": 2371,
+    "anthropic_legacy": 833,
+    "o200k": 770
+   },
+   "sl1c": {
+    "words": 261,
+    "chars": 2089,
+    "anthropic_legacy": 816,
+    "o200k": 738
+   },
+   "template_english": {
+    "words": 285,
+    "chars": 2103,
+    "anthropic_legacy": 691,
+    "o200k": 644
+   },
+   "json": {
+    "words": 424,
+    "chars": 3973,
+    "anthropic_legacy": 1490,
+    "o200k": 1437
+   },
+   "json_min": {
+    "words": 137,
+    "chars": 3173,
+    "anthropic_legacy": 1037,
+    "o200k": 993
+   }
+  },
+  "cl-2__restart": {
+   "statements": 4,
+   "original": {
+    "words": 68,
+    "chars": 496,
+    "anthropic_legacy": 160,
+    "o200k": 136
+   },
+   "ste": {
+    "words": 70,
+    "chars": 505,
+    "anthropic_legacy": 162,
+    "o200k": 138
+   },
+   "sl1": {
+    "words": 80,
+    "chars": 719,
+    "anthropic_legacy": 241,
+    "o200k": 213
+   },
+   "sl1c": {
+    "words": 80,
+    "chars": 644,
+    "anthropic_legacy": 230,
+    "o200k": 201
+   },
+   "template_english": {
+    "words": 95,
+    "chars": 707,
+    "anthropic_legacy": 218,
+    "o200k": 193
+   },
+   "json": {
+    "words": 127,
+    "chars": 1129,
+    "anthropic_legacy": 404,
+    "o200k": 377
+   },
+   "json_min": {
+    "words": 52,
+    "chars": 920,
+    "anthropic_legacy": 285,
+    "o200k": 268
+   }
+  },
+  "cl-2__role": {
+   "statements": 26,
+   "original": {
+    "words": 348,
+    "chars": 2124,
+    "anthropic_legacy": 581,
+    "o200k": 539
+   },
+   "ste": {
+    "words": 434,
+    "chars": 2458,
+    "anthropic_legacy": 670,
+    "o200k": 623
+   },
+   "sl1": {
+    "words": 500,
+    "chars": 3530,
+    "anthropic_legacy": 1012,
+    "o200k": 960
+   },
+   "sl1c": {
+    "words": 500,
+    "chars": 3308,
+    "anthropic_legacy": 998,
+    "o200k": 940
+   },
+   "template_english": {
+    "words": 549,
+    "chars": 3344,
+    "anthropic_legacy": 887,
+    "o200k": 833
+   },
+   "json": {
+    "words": 695,
+    "chars": 5460,
+    "anthropic_legacy": 1815,
+    "o200k": 1773
+   },
+   "json_min": {
+    "words": 349,
+    "chars": 4551,
+    "anthropic_legacy": 1288,
+    "o200k": 1239
+   }
+  },
+  "cl-4__skills": {
+   "statements": 9,
+   "original": {
+    "words": 130,
+    "chars": 890,
+    "anthropic_legacy": 254,
+    "o200k": 227
+   },
+   "ste": {
+    "words": 152,
+    "chars": 995,
+    "anthropic_legacy": 281,
+    "o200k": 250
+   },
+   "sl1": {
+    "words": 166,
+    "chars": 1289,
+    "anthropic_legacy": 371,
+    "o200k": 346
+   },
+   "sl1c": {
+    "words": 166,
+    "chars": 1222,
+    "anthropic_legacy": 367,
+    "o200k": 344
+   },
+   "template_english": {
+    "words": 185,
+    "chars": 1258,
+    "anthropic_legacy": 333,
+    "o200k": 311
+   },
+   "json": {
+    "words": 232,
+    "chars": 1930,
+    "anthropic_legacy": 635,
+    "o200k": 614
+   },
+   "json_min": {
+    "words": 116,
+    "chars": 1641,
+    "anthropic_legacy": 466,
+    "o200k": 444
+   }
+  },
+  "cl-4__log": {
+   "statements": 9,
+   "original": {
+    "words": 92,
+    "chars": 665,
+    "anthropic_legacy": 240,
+    "o200k": 233
+   },
+   "ste": {
+    "words": 94,
+    "chars": 672,
+    "anthropic_legacy": 242,
+    "o200k": 235
+   },
+   "sl1": {
+    "words": 115,
+    "chars": 1199,
+    "anthropic_legacy": 455,
+    "o200k": 435
+   },
+   "sl1c": {
+    "words": 115,
+    "chars": 1046,
+    "anthropic_legacy": 443,
+    "o200k": 414
+   },
+   "template_english": {
+    "words": 143,
+    "chars": 1147,
+    "anthropic_legacy": 398,
+    "o200k": 397
+   },
+   "json": {
+    "words": 207,
+    "chars": 2077,
+    "anthropic_legacy": 813,
+    "o200k": 794
+   },
+   "json_min": {
+    "words": 50,
+    "chars": 1636,
+    "anthropic_legacy": 558,
+    "o200k": 553
+   }
+  },
+  "cl-4__now": {
+   "statements": 21,
+   "original": {
+    "words": 243,
+    "chars": 1799,
+    "anthropic_legacy": 638,
+    "o200k": 632
+   },
+   "ste": {
+    "words": 275,
+    "chars": 1890,
+    "anthropic_legacy": 662,
+    "o200k": 659
+   },
+   "sl1": {
+    "words": 309,
+    "chars": 3285,
+    "anthropic_legacy": 1239,
+    "o200k": 1201
+   },
+   "sl1c": {
+    "words": 309,
+    "chars": 2835,
+    "anthropic_legacy": 1202,
+    "o200k": 1114
+   },
+   "template_english": {
+    "words": 328,
+    "chars": 2565,
+    "anthropic_legacy": 866,
+    "o200k": 855
+   },
+   "json": {
+    "words": 564,
+    "chars": 5584,
+    "anthropic_legacy": 2170,
+    "o200k": 2134
+   },
+   "json_min": {
+    "words": 142,
+    "chars": 4341,
+    "anthropic_legacy": 1483,
+    "o200k": 1480
+   }
+  },
+  "cl-8__restart": {
+   "statements": 10,
+   "original": {
+    "words": 152,
+    "chars": 1096,
+    "anthropic_legacy": 333,
+    "o200k": 293
+   },
+   "ste": {
+    "words": 175,
+    "chars": 1197,
+    "anthropic_legacy": 363,
+    "o200k": 314
+   },
+   "sl1": {
+    "words": 199,
+    "chars": 1777,
+    "anthropic_legacy": 584,
+    "o200k": 518
+   },
+   "sl1c": {
+    "words": 199,
+    "chars": 1626,
+    "anthropic_legacy": 566,
+    "o200k": 496
+   },
+   "template_english": {
+    "words": 225,
+    "chars": 1667,
+    "anthropic_legacy": 511,
+    "o200k": 450
+   },
+   "json": {
+    "words": 302,
+    "chars": 2697,
+    "anthropic_legacy": 954,
+    "o200k": 895
+   },
+   "json_min": {
+    "words": 133,
+    "chars": 2222,
+    "anthropic_legacy": 687,
+    "o200k": 641
+   }
+  }
+ },
+ "totals": {
+  "original": {
+   "anthropic_legacy": 2665,
+   "o200k": 2486,
+   "words": 1230,
+   "ratio_anthropic_legacy": 1.0,
+   "ratio_o200k": 1.0
+  },
+  "ste": {
+   "anthropic_legacy": 2893,
+   "o200k": 2695,
+   "words": 1447,
+   "ratio_anthropic_legacy": 1.086,
+   "ratio_o200k": 1.084
+  },
+  "sl1": {
+   "anthropic_legacy": 4735,
+   "o200k": 4443,
+   "words": 1630,
+   "ratio_anthropic_legacy": 1.777,
+   "ratio_o200k": 1.787
+  },
+  "sl1c": {
+   "anthropic_legacy": 4622,
+   "o200k": 4247,
+   "words": 1630,
+   "ratio_anthropic_legacy": 1.734,
+   "ratio_o200k": 1.708
+  },
+  "template_english": {
+   "anthropic_legacy": 3904,
+   "o200k": 3683,
+   "words": 1810,
+   "ratio_anthropic_legacy": 1.465,
+   "ratio_o200k": 1.481
+  },
+  "json": {
+   "anthropic_legacy": 8281,
+   "o200k": 8024,
+   "words": 2551,
+   "ratio_anthropic_legacy": 3.107,
+   "ratio_o200k": 3.228
+  },
+  "json_min": {
+   "anthropic_legacy": 5804,
+   "o200k": 5618,
+   "words": 979,
+   "ratio_anthropic_legacy": 2.178,
+   "ratio_o200k": 2.26
+  }
+ }
+}

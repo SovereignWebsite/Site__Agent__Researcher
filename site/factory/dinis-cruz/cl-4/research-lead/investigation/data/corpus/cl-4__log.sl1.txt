@@ -1,0 +1,10 @@
+BRIEF agent:cl-4.workshop.researcher gen=1 updated=2026-12-07T12:28Z
+DONE d1 item:signing-key at=2026-12-07T04:08Z refs=[commit:37a1365,repo:Workshop] -- key published in the Workshop
+DONE d2 item:F-0021-research at=2026-12-07T04:14Z refs=[commit:d07c7fb,file:agent-representations.md,file:our-data.md,file:tools/extract-timeline.py,file:to-gource.py] -- F-0021 research pushed
+DONE d3 file:render-gource.sh at=2026-12-07T04:18Z status=pass refs=[commit:6a0f5b3] -- tested on the F-0021 window
+DONE d4 file:f0021-journey.md at=2026-12-07T04:19Z refs=[commit:1a799f9] -- sequence diagram of F-0021
+DONE d5 file:data/flows.json at=2026-12-07T04:22Z refs=[commit:fc17856] -- critic's fixes; flows.json (decisions, letters, phases) for factory-viz
+DONE d6 item:signing-key where='this repository' refs=[commit:54426e8] -- key published here, then this area
+DONE d7 item:F-0024-deliverable-1 at=2026-12-07T12:26Z refs=[commit:302502a,repo:Workshop] -- inventory of 31 web pieces
+DONE d8 item:F-0024-deliverable-4 at=2026-12-07T12:28Z refs=[commit:ff025da,repo:Workshop] -- data for deliverable 4: F-0021 end to end, brief to RC4 sign-off
+FACT f1 item:log -- times are UTC, 7 Dec 2026, taken from commits

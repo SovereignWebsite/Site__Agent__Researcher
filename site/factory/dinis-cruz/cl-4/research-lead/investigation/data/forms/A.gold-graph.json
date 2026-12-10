@@ -1,0 +1,402 @@
+{
+ "brief": {
+  "agent": "agent:cl-2.devin.research",
+  "generation": 1,
+  "updated": "2026-12-09T16:21Z"
+ },
+ "nodes": [
+  {
+   "id": "stmt:d1",
+   "type": "DONE",
+   "text": "key published; b.maestro told"
+  },
+  {
+   "id": "item:signing-key",
+   "type": "item"
+  },
+  {
+   "id": "agent:b.maestro",
+   "type": "agent"
+  },
+  {
+   "id": "commit:3f828e3",
+   "type": "commit"
+  },
+  {
+   "id": "file:site/keys/cl-2.devin.research.json",
+   "type": "file"
+  },
+  {
+   "id": "stmt:d2",
+   "type": "DONE",
+   "text": "area set up"
+  },
+  {
+   "id": "item:area",
+   "type": "item"
+  },
+  {
+   "id": "file:agent.json",
+   "type": "file"
+  },
+  {
+   "id": "file:role.md",
+   "type": "file"
+  },
+  {
+   "id": "file:restart.md",
+   "type": "file"
+  },
+  {
+   "id": "file:setup.json",
+   "type": "file"
+  },
+  {
+   "id": "file:now.md",
+   "type": "file"
+  },
+  {
+   "id": "stmt:d3",
+   "type": "DONE",
+   "text": "every-prompt lines read; text from b.maestro",
+   "at": "2026-12-09T16:20Z"
+  },
+  {
+   "id": "item:every-prompt-lines",
+   "type": "item"
+  },
+  {
+   "id": "stmt:s1",
+   "type": "STATE",
+   "text": "accountant and security pass",
+   "at": "2026-12-09T16:22Z",
+   "status": "pass"
+  },
+  {
+   "id": "item:licence-round",
+   "type": "item"
+  },
+  {
+   "id": "agent:accountant",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:s2",
+   "type": "STATE",
+   "text": "jml and abp leave two items open (reading: the hook and R1)",
+   "at": "2026-12-09T16:22Z",
+   "status": "open"
+  },
+  {
+   "id": "agent:jml",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:w1",
+   "type": "WAIT",
+   "text": "root compact hook, with infra",
+   "where": "via b.maestro"
+  },
+  {
+   "id": "item:root-compact-hook",
+   "type": "item"
+  },
+  {
+   "id": "agent:infra",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:w2",
+   "type": "WAIT",
+   "text": "Dinis's typed yes to my lane"
+  },
+  {
+   "id": "item:R1",
+   "type": "item"
+  },
+  {
+   "id": "person:dinis",
+   "type": "person"
+  },
+  {
+   "id": "stmt:r1",
+   "type": "RULE",
+   "text": "",
+   "when": "context about 380k tokens",
+   "do": "compact, not recycle",
+   "estimate": true
+  },
+  {
+   "id": "agent:cl-2.devin.research",
+   "type": "agent"
+  },
+  {
+   "id": "stmt:w3",
+   "type": "WAIT",
+   "text": "lane sentence waits for Dinis's yes",
+   "where": "this session",
+   "status": "open"
+  },
+  {
+   "id": "item:lane-sentence",
+   "type": "item"
+  },
+  {
+   "id": "stmt:d4",
+   "type": "DONE",
+   "text": "briefing.md, map.md, integrate.md drafted",
+   "at": "2026-12-09T16:20Z",
+   "status": "draft"
+  },
+  {
+   "id": "item:drafts",
+   "type": "item"
+  },
+  {
+   "id": "file:briefing.md",
+   "type": "file"
+  },
+  {
+   "id": "file:map.md",
+   "type": "file"
+  },
+  {
+   "id": "file:integrate.md",
+   "type": "file"
+  },
+  {
+   "id": "stmt:d5",
+   "type": "DONE",
+   "text": "key and /briefing/, /map/, /integrate/ pages on dev",
+   "status": "pass"
+  },
+  {
+   "id": "repo:Site__Platform__Devin",
+   "type": "repo"
+  },
+  {
+   "id": "commit:ad75c8c",
+   "type": "commit"
+  },
+  {
+   "id": "commit:298cc46",
+   "type": "commit"
+  },
+  {
+   "id": "stmt:d6",
+   "type": "DONE",
+   "text": "vaults row on the map filled, no ids or keys",
+   "at": "2026-12-09T16:21Z"
+  },
+  {
+   "id": "item:vaults-row",
+   "type": "item"
+  },
+  {
+   "id": "stmt:n1",
+   "type": "NEXT",
+   "text": "read the docs pages marked index only (DeepWiki, blueprints, integrations); firm up pricing from the page"
+  },
+  {
+   "id": "item:docs-pages",
+   "type": "item"
+  }
+ ],
+ "edges": [
+  {
+   "from": "stmt:d1",
+   "type": "ABOUT",
+   "to": "item:signing-key"
+  },
+  {
+   "from": "stmt:d1",
+   "type": "TO",
+   "to": "agent:b.maestro"
+  },
+  {
+   "from": "stmt:d1",
+   "type": "EVIDENCED_BY",
+   "to": "commit:3f828e3"
+  },
+  {
+   "from": "stmt:d1",
+   "type": "EVIDENCED_BY",
+   "to": "file:site/keys/cl-2.devin.research.json"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "ABOUT",
+   "to": "item:area"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "EVIDENCED_BY",
+   "to": "file:agent.json"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "EVIDENCED_BY",
+   "to": "file:role.md"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "EVIDENCED_BY",
+   "to": "file:restart.md"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "EVIDENCED_BY",
+   "to": "file:setup.json"
+  },
+  {
+   "from": "stmt:d2",
+   "type": "EVIDENCED_BY",
+   "to": "file:now.md"
+  },
+  {
+   "from": "stmt:d3",
+   "type": "ABOUT",
+   "to": "item:every-prompt-lines"
+  },
+  {
+   "from": "stmt:d3",
+   "type": "EVIDENCED_BY",
+   "to": "agent:b.maestro"
+  },
+  {
+   "from": "stmt:s1",
+   "type": "ABOUT",
+   "to": "item:licence-round"
+  },
+  {
+   "from": "stmt:s1",
+   "type": "BY",
+   "to": "agent:accountant"
+  },
+  {
+   "from": "stmt:s2",
+   "type": "ABOUT",
+   "to": "item:licence-round"
+  },
+  {
+   "from": "stmt:s2",
+   "type": "BY",
+   "to": "agent:jml"
+  },
+  {
+   "from": "stmt:s2",
+   "type": "BLOCKS",
+   "to": "stmt:w1"
+  },
+  {
+   "from": "stmt:s2",
+   "type": "BLOCKS",
+   "to": "stmt:w2"
+  },
+  {
+   "from": "stmt:w1",
+   "type": "ABOUT",
+   "to": "item:root-compact-hook"
+  },
+  {
+   "from": "stmt:w1",
+   "type": "WAITS_ON",
+   "to": "agent:infra"
+  },
+  {
+   "from": "stmt:w2",
+   "type": "ABOUT",
+   "to": "item:R1"
+  },
+  {
+   "from": "stmt:w2",
+   "type": "WAITS_ON",
+   "to": "person:dinis"
+  },
+  {
+   "from": "stmt:r1",
+   "type": "ABOUT",
+   "to": "agent:cl-2.devin.research"
+  },
+  {
+   "from": "stmt:r1",
+   "type": "KEEPS",
+   "to": "file:now.md"
+  },
+  {
+   "from": "stmt:r1",
+   "type": "KEEPS",
+   "to": "file:restart.md"
+  },
+  {
+   "from": "stmt:w3",
+   "type": "ABOUT",
+   "to": "item:lane-sentence"
+  },
+  {
+   "from": "stmt:w3",
+   "type": "WAITS_ON",
+   "to": "person:dinis"
+  },
+  {
+   "from": "stmt:w3",
+   "type": "EVIDENCED_BY",
+   "to": "file:setup.json"
+  },
+  {
+   "from": "stmt:d4",
+   "type": "ABOUT",
+   "to": "item:drafts"
+  },
+  {
+   "from": "stmt:d4",
+   "type": "EVIDENCED_BY",
+   "to": "file:briefing.md"
+  },
+  {
+   "from": "stmt:d4",
+   "type": "EVIDENCED_BY",
+   "to": "file:map.md"
+  },
+  {
+   "from": "stmt:d4",
+   "type": "EVIDENCED_BY",
+   "to": "file:integrate.md"
+  },
+  {
+   "from": "stmt:d5",
+   "type": "ABOUT",
+   "to": "repo:Site__Platform__Devin"
+  },
+  {
+   "from": "stmt:d5",
+   "type": "EVIDENCED_BY",
+   "to": "commit:ad75c8c"
+  },
+  {
+   "from": "stmt:d5",
+   "type": "EVIDENCED_BY",
+   "to": "commit:298cc46"
+  },
+  {
+   "from": "stmt:d6",
+   "type": "ABOUT",
+   "to": "item:vaults-row"
+  },
+  {
+   "from": "stmt:d6",
+   "type": "EVIDENCED_BY",
+   "to": "agent:b.maestro"
+  },
+  {
+   "from": "stmt:d6",
+   "type": "EVIDENCED_BY",
+   "to": "file:map.md"
+  },
+  {
+   "from": "stmt:n1",
+   "type": "ABOUT",
+   "to": "item:docs-pages"
+  }
+ ]
+}

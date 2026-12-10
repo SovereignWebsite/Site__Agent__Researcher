@@ -1,0 +1,15 @@
+{
+  "agent": "cl-4.research.lead@dinis",
+  "generation": 1,
+  "account": "cl-4",
+  "emoji": "🔬",
+  "role": "Lead of the Research cell (proposed): investigations and experiments for the factory",
+  "session": "https://claude.ai/code/session_015gaHdb7TYa9xVfXY2WYyAc",
+  "parent": "cl-4.maestro@dinis gen 5 (session_015gaHdctE7VWXTN63e44Kx8)",
+  "key": "site/keys/cl-4.research.lead.json",
+  "key_commit": "d6f8d57",
+  "home": "SovereignWebsite/Site__Agent__Researcher, site/factory/dinis-cruz/cl-4/research-lead/",
+  "started": "2026-12-10T23:34Z",
+  "state": "first delivery in progress: controlled language and dictionary investigation",
+  "basis": "Dinis, maestro session, 10 Dec 2026 about 23:50 UTC (relayed by cl-4.maestro gen 5): a new cell called Research, with this investigation as its first delivery"
+}

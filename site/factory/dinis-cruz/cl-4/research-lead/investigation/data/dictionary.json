@@ -1,0 +1,267 @@
+{
+ "method": "Team dictionary: how big is our real working vocabulary, and what does it cost in tokens?\n\nCorpus: every Markdown file in Site__Agent__Researcher outside this area (other agents' state documents), read only.\nSplits word types by English frequency (wordfreq 3.1.1, Zipf scale): general words (Zipf >= 3.5, everyday English),\nrare words (below 3.5) and coined terms (ids with dots, underscores, digits or capitals inside, e.g. cl-4.maestro,\nR14, Site__Factory). Coined and rare terms are the candidates for the team dictionary.\nToken costs use tokcount.cjs (Anthropic legacy tokeniser and o200k). Writes ../data/dictionary.json.\nRun: NODE_PATH=<node_modules dir> python3 -I dictionary.py",
+ "corpus_files": 16,
+ "corpus_words": 4943,
+ "types_total": 1195,
+ "general_types": 867,
+ "rare_types": 186,
+ "coined_types": 142,
+ "core_terms": 67,
+ "core_terms_list": [
+  "AGENTS.md",
+  "Apache-2.0",
+  "CLAUDE.md",
+  "DeepWiki",
+  "F-0021",
+  "F-0024",
+  "GitHub",
+  "SKILL.md",
+  "Site__Agent__Conductor",
+  "Site__Agent__Maestro",
+  "Site__Agent__Researcher",
+  "Site__Factory",
+  "Site__Platform__Devin",
+  "agent.json",
+  "b.maestro",
+  "blueprints",
+  "check.sh",
+  "cl-2.devin.research@dinis",
+  "cl-4.services.conductor",
+  "cl-4.webgl",
+  "cl-8",
+  "cl-8.crm.conductor",
+  "cl-8.crm.researcher@dinis",
+  "cl-8.security",
+  "claude.ai",
+  "commits",
+  "compaction",
+  "connector",
+  "crm",
+  "debrief",
+  "deliverable",
+  "devin",
+  "devin.ai",
+  "dinis",
+  "docs.devin.ai",
+  "factory-viz",
+  "get_session",
+  "gist",
+  "git",
+  "ids",
+  "infra",
+  "instructs",
+  "integrations",
+  "jira",
+  "json",
+  "lw6wfak9",
+  "maestro",
+  "mcp",
+  "now.md",
+  "playbooks",
+  "rbac",
+  "repositories",
+  "repository",
+  "restart.md",
+  "role.md",
+  "setup-signing.sh",
+  "setup.json",
+  "slugs",
+  "snapshots",
+  "ux",
+  "v1",
+  "v3",
+  "vaults",
+  "verbatim",
+  "vm",
+  "work-with-devin",
+  "workflows"
+ ],
+ "top_coined": [
+  [
+   "docs.devin.ai",
+   14
+  ],
+  [
+   "cl-8.crm.conductor",
+   13
+  ],
+  [
+   "DeepWiki",
+   9
+  ],
+  [
+   "F-0021",
+   8
+  ],
+  [
+   "CLAUDE.md",
+   7
+  ],
+  [
+   "devin.ai",
+   7
+  ],
+  [
+   "cl-2.devin.research@dinis",
+   7
+  ],
+  [
+   "b.maestro",
+   7
+  ],
+  [
+   "lw6wfak9",
+   7
+  ],
+  [
+   "Site__Agent__Conductor",
+   6
+  ],
+  [
+   "Site__Agent__Maestro",
+   4
+  ],
+  [
+   "F-0024",
+   4
+  ],
+  [
+   "GitHub",
+   4
+  ],
+  [
+   "Site__Platform__Devin",
+   4
+  ],
+  [
+   "cl-8.crm.researcher@dinis",
+   4
+  ],
+  [
+   "Site__Agent__Researcher",
+   3
+  ],
+  [
+   "setup-signing.sh",
+   3
+  ],
+  [
+   "cl-4.services.conductor",
+   3
+  ],
+  [
+   "claude.ai",
+   3
+  ],
+  [
+   "Site__Factory",
+   3
+  ],
+  [
+   "Apache-2.0",
+   3
+  ],
+  [
+   "cl-4.webgl",
+   3
+  ],
+  [
+   "v1",
+   3
+  ],
+  [
+   "AGENTS.md",
+   3
+  ],
+  [
+   "SKILL.md",
+   3
+  ],
+  [
+   "v3",
+   3
+  ],
+  [
+   "get_session",
+   3
+  ],
+  [
+   "cl-8",
+   3
+  ],
+  [
+   "cl-8.security",
+   3
+  ],
+  [
+   "extract-timeline.py",
+   2
+  ],
+  [
+   "render-gource.sh",
+   2
+  ],
+  [
+   "cl-4.workshop.researcher@dinis",
+   2
+  ],
+  [
+   "phase_history",
+   2
+  ],
+  [
+   "our-data.md",
+   2
+  ],
+  [
+   "agent-representations.md",
+   2
+  ],
+  [
+   "RC4",
+   2
+  ],
+  [
+   "ff025da",
+   2
+  ],
+  [
+   "INVENTORY-2",
+   2
+  ],
+  [
+   "a3c5710",
+   2
+  ],
+  [
+   "d6d2b28",
+   2
+  ]
+ ],
+ "tokens": {
+  "core_bare_list": {
+   "chars": 697,
+   "words": 67,
+   "anthropic_legacy": 278,
+   "o200k": 260
+  },
+  "core_with_12_word_definitions_ESTIMATE": {
+   "chars": 4784,
+   "words": 871,
+   "anthropic_legacy": 1149,
+   "o200k": 1131
+  },
+  "all_rare_and_coined_with_definitions_ESTIMATE": {
+   "chars": 23451,
+   "words": 4264,
+   "anthropic_legacy": 5667,
+   "o200k": 5581
+  },
+  "ste_sized_900_entries_ESTIMATE": {
+   "chars": 58759,
+   "words": 11271,
+   "anthropic_legacy": 13183,
+   "o200k": 13195
+  }
+ }
+}

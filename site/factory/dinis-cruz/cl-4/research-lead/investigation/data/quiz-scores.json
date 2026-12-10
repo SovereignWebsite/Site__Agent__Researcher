@@ -1,0 +1,231 @@
+{
+ "method": "Score the closed-book ASD-STE100 quiz (data/quiz/answers_*.json) against what we could verify.\n\nGround truth: data/quiz/groundtruth.md. Every source there is a web search summary (page fetches were blocked\nin this session), so \"verified\" below means \"two or more search summaries agree, or one names the ASD site\";\ntreat it as probable, not certain. Items with no ground truth are reported as agreement between models only.\nRun: python3 -I score_quiz.py ../data/quiz  (writes ../data/quiz-scores.json)",
+ "models": {
+  "haiku": {
+   "self_report": "Claude Haiku 5.5 (claude-haiku-5-5)",
+   "A_verified_right": 4,
+   "A_verified_total": 6,
+   "A_detail": {
+    "A1": {
+     "right": false,
+     "confidence": 0.5,
+     "truth": "Issue 9, January 2025 (ASD, STEMG)"
+    },
+    "A2": {
+     "right": false,
+     "confidence": 0.3,
+     "truth": "53 writing rules in 9 sections"
+    },
+    "A3": {
+     "right": true,
+     "confidence": 0.8,
+     "truth": "procedural 20 words, descriptive 25 words"
+    },
+    "A6": {
+     "right": true,
+     "confidence": 0.4,
+     "truth": "about 900 approved words"
+    },
+    "A12": {
+     "right": true,
+     "confidence": 0.6,
+     "truth": "noun clusters: not more than 3 nouns"
+    },
+    "A9": {
+     "right": true,
+     "confidence": 0.3,
+     "truth": "free copy on request from asd-ste100.org (licence text not verified)"
+    }
+   },
+   "A_mean_confidence_all": 0.47,
+   "B_verified_right": 2,
+   "B_verified_total": 2,
+   "B_dont_know": 3,
+   "B_mean_confidence": 0.62
+  },
+  "sonnet": {
+   "self_report": "Claude Sonnet 5.5",
+   "A_verified_right": 6,
+   "A_verified_total": 6,
+   "A_detail": {
+    "A1": {
+     "right": true,
+     "confidence": 0.6,
+     "truth": "Issue 9, January 2025 (ASD, STEMG)"
+    },
+    "A2": {
+     "right": true,
+     "confidence": 0.5,
+     "truth": "53 writing rules in 9 sections"
+    },
+    "A3": {
+     "right": true,
+     "confidence": 0.9,
+     "truth": "procedural 20 words, descriptive 25 words"
+    },
+    "A6": {
+     "right": true,
+     "confidence": 0.7,
+     "truth": "about 900 approved words"
+    },
+    "A12": {
+     "right": true,
+     "confidence": 0.8,
+     "truth": "noun clusters: not more than 3 nouns"
+    },
+    "A9": {
+     "right": true,
+     "confidence": 0.4,
+     "truth": "free copy on request from asd-ste100.org (licence text not verified)"
+    }
+   },
+   "A_mean_confidence_all": 0.66,
+   "B_verified_right": 2,
+   "B_verified_total": 2,
+   "B_dont_know": 1,
+   "B_mean_confidence": 0.72
+  },
+  "opus": {
+   "self_report": "Claude Opus 5.5",
+   "A_verified_right": 6,
+   "A_verified_total": 6,
+   "A_detail": {
+    "A1": {
+     "right": true,
+     "confidence": 0.6,
+     "truth": "Issue 9, January 2025 (ASD, STEMG)"
+    },
+    "A2": {
+     "right": true,
+     "confidence": 0.55,
+     "truth": "53 writing rules in 9 sections"
+    },
+    "A3": {
+     "right": true,
+     "confidence": 0.9,
+     "truth": "procedural 20 words, descriptive 25 words"
+    },
+    "A6": {
+     "right": true,
+     "confidence": 0.6,
+     "truth": "about 900 approved words"
+    },
+    "A12": {
+     "right": true,
+     "confidence": 0.85,
+     "truth": "noun clusters: not more than 3 nouns"
+    },
+    "A9": {
+     "right": true,
+     "confidence": 0.5,
+     "truth": "free copy on request from asd-ste100.org (licence text not verified)"
+    }
+   },
+   "A_mean_confidence_all": 0.71,
+   "B_verified_right": 2,
+   "B_verified_total": 2,
+   "B_dont_know": 0,
+   "B_mean_confidence": 0.8
+  }
+ },
+ "B_agreement": {
+  "words": 46,
+  "all_three_agree": 37,
+  "split": {
+   "adjacent": {
+    "haiku": "NOT",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "check": {
+    "haiku": "APP",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "approximately": {
+    "haiku": "NOT",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "necessary": {
+    "haiku": "NOT",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "malfunction": {
+    "haiku": "NOT",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "also": {
+    "haiku": "DK",
+    "sonnet": "DK",
+    "opus": "APP"
+   },
+   "should": {
+    "haiku": "DK",
+    "sonnet": "NOT",
+    "opus": "NOT"
+   },
+   "could": {
+    "haiku": "DK",
+    "sonnet": "NOT",
+    "opus": "APP"
+   },
+   "may": {
+    "haiku": "APP",
+    "sonnet": "NOT",
+    "opus": "NOT"
+   }
+  },
+  "consensus_not_approved": [
+   "accomplish",
+   "commence",
+   "ensure",
+   "utilize",
+   "prior (to)",
+   "verify",
+   "assist",
+   "obtain",
+   "terminate",
+   "sufficient",
+   "indicate",
+   "require",
+   "perform",
+   "numerous",
+   "attempt",
+   "inform",
+   "locate",
+   "due (to)",
+   "whether"
+  ],
+  "consensus_approved": [
+   "start",
+   "follow",
+   "help",
+   "get",
+   "stop",
+   "enough",
+   "show",
+   "remove",
+   "install",
+   "do",
+   "try",
+   "find",
+   "keep",
+   "about",
+   "because",
+   "if",
+   "then",
+   "must"
+  ]
+ },
+ "A_not_scorable": [
+  "A4",
+  "A5",
+  "A7",
+  "A8",
+  "A10",
+  "A11"
+ ]
+}

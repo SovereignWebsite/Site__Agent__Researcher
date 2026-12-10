@@ -1,0 +1,104 @@
+{
+  "model_self_report": "Claude Haiku 5.5 (claude-haiku-5-5)",
+  "A": {
+    "A1": {"answer": "Published by ASD (AeroSpace and Defence Industries Association of Europe). Latest issue I believe of: Issue 8, 2021. I am not certain a later issue (such as Issue 9) does not exist.", "confidence": 0.5},
+    "A2": {"answer": "About 60 writing rules, in several sections. I cannot reliably name all the section titles. My best recollection covers words, verbs, sentences, paragraphs and procedural or descriptive writing. Exact counts: don't know.", "confidence": 0.3},
+    "A3": {"answer": "Procedural sentences: maximum 20 words. Descriptive sentences: maximum 25 words.", "confidence": 0.8},
+    "A4": {"answer": "Maximum 6 sentences per paragraph. Other paragraph rule: one topic per paragraph.", "confidence": 0.6},
+    "A5": {"answer": "I recall present tense and imperative for procedures, and past tense for descriptions; future tense may also be allowed. The active voice is preferred. The passive voice is allowed only in limited cases, for example when the agent is unimportant. Exact list of verb forms: don't know.", "confidence": 0.4},
+    "A6": {"answer": "Roughly 900 approved general words in Part 2. Exact number: don't know.", "confidence": 0.4},
+    "A7": {"answer": "One word, one meaning: each approved word has only one approved meaning, and a writer uses it only in that meaning. Example: 'close' as a verb in 'close the valve' is approved. 'Close' meaning 'near' is not the approved meaning, so write 'next to' or 'near' instead. I am not fully certain of this exact example.", "confidence": 0.3},
+    "A8": {"answer": "Technical names are nouns for parts, equipment, systems, materials and tools. Technical verbs are verbs for technical actions or processes. Writers can add them, but only from the approved technical lists for the product or industry, and each must keep one meaning. Categories: technical names and technical verbs; I cannot reliably list every category.", "confidence": 0.5},
+    "A9": {"answer": "Download the specification from the ASD (asd-stan.org) website. I believe it is free to download after registration. The licence terms for using the dictionary in a company's own software tool: don't know.", "confidence": 0.3},
+    "A10": {"answer": "1) Start each instruction with an imperative verb. 2) Put one action in each step. Also: put warnings and cautions before the step they concern.", "confidence": 0.6},
+    "A11": {"answer": "-ing words: use only approved -ing words, and do not use -ing words as noun modifiers in noun clusters. Articles: keep the articles (a, an, the) where needed, do not drop them. Exact rule wording: don't know.", "confidence": 0.3},
+    "A12": {"answer": "A noun cluster may have at most three nouns.", "confidence": 0.6}
+  },
+  "B": {
+    "accomplish": {"status": "NOT APPROVED", "alternative": "do", "confidence": 0.5},
+    "adjacent": {"status": "NOT APPROVED", "alternative": "next to", "confidence": 0.5},
+    "commence": {"status": "NOT APPROVED", "alternative": "start", "confidence": 0.8},
+    "ensure": {"status": "NOT APPROVED", "alternative": "make sure", "confidence": 0.7},
+    "utilize": {"status": "NOT APPROVED", "alternative": "use", "confidence": 0.9},
+    "prior (to)": {"status": "NOT APPROVED", "alternative": "before", "confidence": 0.8},
+    "verify": {"status": "NOT APPROVED", "alternative": "check", "confidence": 0.5},
+    "check": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "start": {"status": "APPROVED", "alternative": "", "confidence": 0.9},
+    "follow": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "approximately": {"status": "NOT APPROVED", "alternative": "about", "confidence": 0.7},
+    "assist": {"status": "NOT APPROVED", "alternative": "help", "confidence": 0.7},
+    "help": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "obtain": {"status": "NOT APPROVED", "alternative": "get", "confidence": 0.7},
+    "get": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "terminate": {"status": "NOT APPROVED", "alternative": "stop or end", "confidence": 0.6},
+    "stop": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "sufficient": {"status": "NOT APPROVED", "alternative": "enough", "confidence": 0.7},
+    "enough": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "indicate": {"status": "NOT APPROVED", "alternative": "show", "confidence": 0.6},
+    "show": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "require": {"status": "NOT APPROVED", "alternative": "need", "confidence": 0.5},
+    "necessary": {"status": "NOT APPROVED", "alternative": "needed or must", "confidence": 0.4},
+    "remove": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "install": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "malfunction": {"status": "NOT APPROVED", "alternative": "failure", "confidence": 0.5},
+    "perform": {"status": "NOT APPROVED", "alternative": "do", "confidence": 0.6},
+    "do": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "numerous": {"status": "NOT APPROVED", "alternative": "many", "confidence": 0.8},
+    "attempt": {"status": "NOT APPROVED", "alternative": "try", "confidence": 0.6},
+    "try": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "inform": {"status": "NOT APPROVED", "alternative": "tell", "confidence": 0.6},
+    "locate": {"status": "NOT APPROVED", "alternative": "find", "confidence": 0.6},
+    "find": {"status": "APPROVED", "alternative": "", "confidence": 0.7},
+    "keep": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "also": {"status": "don't know", "alternative": "", "confidence": 0.3},
+    "about": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "because": {"status": "APPROVED", "alternative": "", "confidence": 0.5},
+    "due (to)": {"status": "NOT APPROVED", "alternative": "because of", "confidence": 0.5},
+    "if": {"status": "APPROVED", "alternative": "", "confidence": 0.8},
+    "whether": {"status": "NOT APPROVED", "alternative": "if", "confidence": 0.5},
+    "then": {"status": "APPROVED", "alternative": "", "confidence": 0.6},
+    "must": {"status": "APPROVED", "alternative": "", "confidence": 0.8},
+    "should": {"status": "don't know", "alternative": "", "confidence": 0.3},
+    "could": {"status": "don't know", "alternative": "", "confidence": 0.3},
+    "may": {"status": "APPROVED", "alternative": "", "confidence": 0.5}
+  },
+  "C": {
+    "P1": {
+      "rewrite": "Default agent: at the start of each turn, read get_session (external_metadata.context_usage.used_tokens). At 380k tokens, add ♻️ to the title. Write a hand-over at the top of this file. Tell the conductor. The conductor starts my successor. If Dinis is actively working in this session, compact the session instead. Then reload from this file and now.md. Findings from day 3 that are only in the session are lost on a recycle. Keep them in the vault after the write yes has come.",
+      "rules_applied": [
+        "Start each instruction with an imperative verb (read, add, write, tell, compact, reload, keep)",
+        "One instruction per step",
+        "Keep sentences to 20 words or fewer",
+        "Use approved words only (for example 'start', 'keep', 'tell', 'may')",
+        "Avoid -ing words",
+        "Keep code, paths, names and the emoji symbol exactly as given (STE has no emoji rule I can recall; flag for review)",
+        "One topic per paragraph"
+      ]
+    },
+    "P2": {
+      "rewrite": "Licence round (16:22Z): The accountant and security pass are done. jml and abp leave the root compact hook (with infra via b.maestro) and R1. Dinis typed yes for my lane.\n\nUse compaction, not recycling. At about 380k tokens, compact. Keep this file and restart.md as the hand-over.\n\nOpen: the lane sentence (setup.json) waits for Dinis's yes in this session.",
+      "rules_applied": [
+        "Use full sentences, not fragments, where possible",
+        "Split the passage into one topic per paragraph",
+        "Use 'use' for 'compaction, not recycling' as an imperative instruction",
+        "Keep sentences to 20 words or fewer",
+        "Use approved words only ('about', 'keep', 'compact')",
+        "Keep names, code, paths and the timestamp exactly as given",
+        "Avoid -ing words",
+        "Ambiguity in the source ('Dinis's typed yes to my lane') kept as 'Dinis typed yes for my lane'; flag for review"
+      ]
+    },
+    "P3": {
+      "rewrite": "Pages on github.com can return 403 through the proxy. To confirm a repository, fetch README and LICENSE from raw.githubusercontent.com. Write the URL beside every claim. If a claim is not verified, write \"not verified\".",
+      "rules_applied": [
+        "Start each instruction with an imperative verb (fetch, write)",
+        "One instruction per step",
+        "Keep sentences to 20 words or fewer",
+        "Use approved words only ('can', 'may' not needed, 'fetch', 'write')",
+        "Avoid -ing words",
+        "Keep URLs, file names and the quoted phrase exactly as given",
+        "One topic per paragraph"
+      ]
+    }
+  }
+}
