@@ -3,7 +3,7 @@
 Cost: unknown (get_session reads 0 tokens used at 15:13Z); asked the conductor for a read. Quote: set-up 2 to 4 USD;
 research per day quoted after the map; not a firm quote. Paid tools: none.
 
-Updated 2026-12-10 15:14Z.
+Updated 2026-12-10 15:16Z.
 
 ## State
 
@@ -13,11 +13,14 @@ Updated 2026-12-10 15:14Z.
 - Key published: 40ccb19 (site/keys/cl-8.crm.researcher.json), sent to the conductor 15:12Z.
 - Area set up: agent.json, setup.json, role.md, now.md, restart.md.
 - Open: lane sentence in setup.json waits for Dinis's yes in this session.
-- Next: lw6wfak9 sealed to my key (conductor), then read the three days' map.md and the order from cl-8.crm.blackhat-eu;
-  then propose the research split and a quote.
+- lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4); cloned read only 15:15Z, outside Git.
+- Size (counts only): day 1 31 people, no map.md in the vault; day 2 18 people, 10 leads; day 3 8 people, all met, 8 unsent drafts.
+- Write path: shape accepted by the conductor as a proposal; writing to the vault waits for Dinis's yes; until then findings stay in session.
+- Next: the conductor's answer on the split (3 sessions, about 25 to 50 USD, not firm) and whether I start day 3 now.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 15:16Z: cl-8.crm.conductor: counts per day, split into 3 research sessions (me day 3 then orgs, B day 2, C day 1), rough 25 to 50 USD; asked for Dinis's write yes before B and C, and whether to start day 3 now.
 - 2026-12-10 15:15Z: cl-8.crm.conductor: copy of the finding and ask shape agreed with ux (UX a1410b1 s.7); write path the conductor's, names the ontologist's.
 - 2026-12-10 15:15Z: cl-8.crm.ux: agreed R1 create only (asks answered by <UTC>.reply.json), R2 page words, R3 summary.md first.
 - 2026-12-10 15:14Z: cl-8.crm.ux: proposed finding shape (bh.finding/1, one file per fact, sources with read_at) and ask shape (research/asks/<UTC>.json); vault paths still the conductor's call.
