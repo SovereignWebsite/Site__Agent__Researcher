@@ -9,7 +9,7 @@
     "session": "session_015gaHdb8HeiLXaxEQJSV8Q5"
   },
   "started_at": "2026-12-10T15:11:14Z",
-  "updated_at": "2026-12-10T19:05Z",
+  "updated_at": "2026-12-10T19:07Z",
   "title": "<health> <activity> 🔎 cl-8.crm.researcher@dinis (gen 1): <state>",
   "lane": "I research, from public sources only, each person and organisation met at Black Hat Europe, adding to each mini debrief only what can be confirmed (role, organisation, work, where our work fits), each fact with its source link and date; day by day, person by person, in the order the map gives; people data stays in the vault, never in Git; no contact, no publishing, no paid tools.",
   "lane_yes_from_dinis": null,
@@ -23,5 +23,28 @@
     "cell": "AgileCell__Event__BlackHat-EU-2026 (read by clone only; not attached, no push)",
     "project": "vault lw6wfak9 (follow-up; read only, findings go in via cl-8.crm.blackhat-eu after Dinis's yes)",
     "basis": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's three-repository rule, 10 Dec 2026 15:29:52Z)"
-  }
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "not named in pushed files (cl-8.crm.conductor's lines): read from get_session (session_context.model and last_served_model), the session default at 19:06 UTC 10 Dec",
+    "wake": "on demand only: Dinis in this session, the conductor, a reviewer or a cell agent's message; no scheduled task",
+    "paid_tools": "none",
+    "quote": "set-up 2 to 4 USD (done: 6.14 USD at 19:06 UTC, set-up plus day 3 first pass); research split proposed: 2 sessions, about 15 to 30 USD in all, not firm, with Dinis via the conductor",
+    "quote_rule": "no paid run and no new research session without a quote and Dinis's yes",
+    "cost_line": "now.md, from get_session"
+  },
+  "repositories_by_kind": {
+    "agent_type": "SovereignWebsite/Site__Agent__Researcher",
+    "cell": "AgileCell__Event__BlackHat-EU-2026",
+    "project": "vault lw6wfak9"
+  },
+  "cell_map": {
+    "cell": "AgileCell__Event__BlackHat-EU-2026",
+    "cell_lead": "blackhat.b (maintainer conductor.c), per Site__Agent__Conductor 0b603e3",
+    "my_role": "researcher: public-source research on people and organisations met at Black Hat Europe 2026",
+    "membership": "not yet in the cell's cell.json: cl-8.crm.cell drafts it, cl-8.maestro agrees",
+    "parent": "cl-8.crm.conductor gen 7"
+  },
+  "secrets_incidents": [],
+  "compaction": "default agent: at 380k tokens ♻️ in the title, hand-over at the top of restart.md, tell the conductor (who starts my successor); if Dinis is actively working in this session, compact instead and reload from restart.md"
 }
