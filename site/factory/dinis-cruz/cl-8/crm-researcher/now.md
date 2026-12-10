@@ -3,7 +3,7 @@
 Cost: 6.14 USD, 224,312 tokens used (get_session 19:06Z).
 Quote: set-up 2 to 4 USD; research split proposed at about 15 to 30 USD, not firm. Paid tools: none.
 
-Updated 2026-12-10 19:07Z.
+Updated 2026-12-10 19:11Z.
 
 ## State
 
@@ -14,6 +14,8 @@ Updated 2026-12-10 19:07Z.
 - Area set up: agent.json, setup.json, role.md, now.md, restart.md.
 - Repositories (Dinis's three-repository rule): home Site__Agent__Researcher; cell AgileCell__Event__BlackHat-EU-2026 (read only); project vault lw6wfak9.
 - Open: lane sentence in setup.json waits for Dinis's yes in this session (asked first at 15:14Z, again in each report since).
+- Parent: cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10Z, replacing gen 7.
+- For cl-8.security (Security f093f11), no values: read-only lw6wfak9 seal opened ~15:15Z into a 0600 file under ~/.sw-secret; read was enough (one read-only clone, no write tried); no decrypted value in any commit, log or transcript (only key names, vault id and base URL printed; read key passed on stdin).
 - Licence fields: budget, repositories by kind, cell_map, secrets_incidents (none), compaction rule in restart.md (19:07Z).
 - lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4); cloned read only 15:15Z, outside Git.
 - Size (counts only): day 1 31 people, no map.md in the vault; day 2 18 people, 10 leads; day 3 8 people, all met, 8 unsent drafts.
@@ -24,6 +26,8 @@ Updated 2026-12-10 19:07Z.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 19:11Z: cl-8.crm.conductor gen 8: seal answers for cl-8.security (no values).
+- 2026-12-10 19:08Z: cl-8.crm.conductor gen 7: licence fields ready, 1c455b7; lane yes still open.
 - 2026-12-10 19:05Z: cl-8.crm.conductor: three repositories recorded in agent.json and setup.json.
 - 2026-12-10 15:58Z: cl-8.crm.conductor: D3 added to role.md Never.
 - 2026-12-10 15:19Z: cl-8.crm.ontologist: findings made for an ask carry "ask": "<UTC>"; made-up examples only in Git.
