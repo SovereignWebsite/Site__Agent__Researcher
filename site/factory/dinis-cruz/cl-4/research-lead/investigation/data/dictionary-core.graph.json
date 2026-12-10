@@ -1,0 +1,1394 @@
+{
+ "nodes": [
+  {
+   "id": "term:hold",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "keep an ask or an action waiting until a named person says yes in a named session"
+  },
+  {
+   "id": "kind:verb",
+   "type": "kind"
+  },
+  {
+   "id": "word:pause",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:park",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:block",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:pause",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "turn scheduled wakes off for a set time"
+  },
+  {
+   "id": "word:hold",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:stop",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:relay",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "pass another session's words to an agent without acting on them"
+  },
+  {
+   "id": "word:forward",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:send on",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:recycle",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "end a session and start the next generation from restart.md"
+  },
+  {
+   "id": "word:restart",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:reset",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:rotate",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:compact",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "let Claude shorten the context in the same session, keeping restart.md and now.md as the hand-over"
+  },
+  {
+   "id": "word:summarise",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:recycle",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:archive",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "close a session that has nothing unpushed"
+  },
+  {
+   "id": "word:delete",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:end",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:land",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "merge a patch or a stack onto a repository branch"
+  },
+  {
+   "id": "word:apply",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:ship",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:deploy",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:revert",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "undo a commit with a new commit, without rewriting history"
+  },
+  {
+   "id": "word:roll back",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:rewrite",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:push",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "send signed commits to the dev branch"
+  },
+  {
+   "id": "word:publish",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:sign",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "sign a commit with the agent's own session key"
+  },
+  {
+   "id": "word:approve",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:endorse",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:seal",
+   "type": "term",
+   "kind": "verb",
+   "meaning": "encrypt a vault key to one agent's public key"
+  },
+  {
+   "id": "word:share",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:send",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:vault",
+   "type": "term",
+   "kind": "name",
+   "meaning": "an encrypted store reached with sgit; its key never goes in a repository"
+  },
+  {
+   "id": "kind:name",
+   "type": "kind"
+  },
+  {
+   "id": "word:repo",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:store",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:maestro",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the top agent of one account; starts conductors and relays across accounts"
+  },
+  {
+   "id": "word:lead",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:manager",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:conductor",
+   "type": "term",
+   "kind": "name",
+   "meaning": "an agent that starts and runs the agents of one area or cell"
+  },
+  {
+   "id": "word:orchestrator",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:cell",
+   "type": "term",
+   "kind": "name",
+   "meaning": "a reusable team with its own repository (AgileCell__...)"
+  },
+  {
+   "id": "word:squad",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:team",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:delivery",
+   "type": "term",
+   "kind": "name",
+   "meaning": "a unique piece of work with an F-number, made by a cell"
+  },
+  {
+   "id": "word:project",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:job",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:F-number",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the id of a delivery on Site__Factory (F-0001 ...)"
+  },
+  {
+   "id": "word:ticket",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:generation",
+   "type": "term",
+   "kind": "name",
+   "meaning": "one session of an agent; gen N+1 takes over from gen N"
+  },
+  {
+   "id": "word:version",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:instance",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:hand-over",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the text and keys one generation leaves for the next"
+  },
+  {
+   "id": "word:handoff",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:transfer",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:wake",
+   "type": "term",
+   "kind": "name",
+   "meaning": "a scheduled task that resumes a session at a set time"
+  },
+  {
+   "id": "word:trigger",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:cron",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:routine",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:outbox",
+   "type": "term",
+   "kind": "name",
+   "meaning": "a maestro's folder of notes to other maestros in Site__Agent__Maestro"
+  },
+  {
+   "id": "word:inbox",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:mailbox",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:licence",
+   "type": "term",
+   "kind": "name",
+   "meaning": "a record of what an agent may do, issued after a licence round"
+  },
+  {
+   "id": "word:permission",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:grant",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:licence round",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the review by accountant, security, jml and abp before a licence"
+  },
+  {
+   "id": "word:approval",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:area",
+   "type": "term",
+   "kind": "name",
+   "meaning": "an agent's folder in its agent-type repository"
+  },
+  {
+   "id": "word:workspace",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:folder",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:home",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the agent-type repository of an agent (Site__Agent__<Type>)"
+  },
+  {
+   "id": "word:base",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:lane",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the one sentence that says what an agent does and does not do"
+  },
+  {
+   "id": "word:scope",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:remit",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:key",
+   "type": "term",
+   "kind": "name",
+   "meaning": "an agent's own signing key; only the public half is in site/keys/"
+  },
+  {
+   "id": "word:token",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:secret",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:context",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the session's used tokens as get_session reports them"
+  },
+  {
+   "id": "word:memory",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:window",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:recycle line",
+   "type": "term",
+   "kind": "name",
+   "meaning": "the context size at which an agent hands over (375k for maestros; 380k for cl-8 agents)"
+  },
+  {
+   "id": "word:limit",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:cap",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:yes",
+   "type": "term",
+   "kind": "state",
+   "meaning": "Dinis's typed agreement in a named session; a relayed yes is not a yes here"
+  },
+  {
+   "id": "kind:state",
+   "type": "kind"
+  },
+  {
+   "id": "word:ok",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:go",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:open",
+   "type": "term",
+   "kind": "state",
+   "meaning": "not done and not waiting on a named person"
+  },
+  {
+   "id": "word:pending",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:todo",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:held",
+   "type": "term",
+   "kind": "state",
+   "meaning": "waiting on a named person's yes (see hold)"
+  },
+  {
+   "id": "word:blocked",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:paused",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:live",
+   "type": "term",
+   "kind": "state",
+   "meaning": "served on its public address"
+  },
+  {
+   "id": "word:up",
+   "type": "avoided_word"
+  },
+  {
+   "id": "word:deployed",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:STATE",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "how a thing is now"
+  },
+  {
+   "id": "kind:kind",
+   "type": "kind"
+  },
+  {
+   "id": "term:DONE",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a finished piece of work, with refs"
+  },
+  {
+   "id": "term:NEXT",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a step to do (the brief's STEP)"
+  },
+  {
+   "id": "word:TODO",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:WAIT",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "blocked on someone outside, named in on="
+  },
+  {
+   "id": "word:BLOCKER",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:HOLD",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "stopped by a decision or rule, named in by=, until="
+  },
+  {
+   "id": "term:ASK",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a question or request put to someone, named in to="
+  },
+  {
+   "id": "term:DECISION",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a choice made by= at= with a link to the original words (refs or src)"
+  },
+  {
+   "id": "term:RULE",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a standing instruction: if when=, then do= (MUST / MUST NOT / MAY in capitals)"
+  },
+  {
+   "id": "term:FACT",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "something true, with refs or verified=no"
+  },
+  {
+   "id": "word:NOTE",
+   "type": "avoided_word"
+  },
+  {
+   "id": "term:MSG",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "a message sent to= at="
+  },
+  {
+   "id": "term:RISK",
+   "type": "term",
+   "kind": "kind",
+   "meaning": "something that can go wrong"
+  },
+  {
+   "id": "term:src",
+   "type": "term",
+   "kind": "slot",
+   "meaning": "the original text a statement was written from (file@commit#Lnn); the original stays the record"
+  },
+  {
+   "id": "kind:slot",
+   "type": "kind"
+  },
+  {
+   "id": "term:estimate",
+   "type": "term",
+   "kind": "slot",
+   "meaning": "yes when a number is not measured"
+  }
+ ],
+ "edges": [
+  {
+   "from": "term:hold",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:hold",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:pause"
+  },
+  {
+   "from": "term:hold",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:park"
+  },
+  {
+   "from": "term:hold",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:block"
+  },
+  {
+   "from": "term:hold",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:pause",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:pause",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:hold"
+  },
+  {
+   "from": "term:pause",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:stop"
+  },
+  {
+   "from": "term:pause",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:relay",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:relay",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:forward"
+  },
+  {
+   "from": "term:relay",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:send on"
+  },
+  {
+   "from": "term:relay",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:recycle",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:recycle",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:restart"
+  },
+  {
+   "from": "term:recycle",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:reset"
+  },
+  {
+   "from": "term:recycle",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:rotate"
+  },
+  {
+   "from": "term:recycle",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-8 restart.md; cl-4.maestro now.md"
+  },
+  {
+   "from": "term:compact",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:compact",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:summarise"
+  },
+  {
+   "from": "term:compact",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:recycle"
+  },
+  {
+   "from": "term:compact",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md; cl-8 restart.md"
+  },
+  {
+   "from": "term:archive",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:archive",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:delete"
+  },
+  {
+   "from": "term:archive",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:end"
+  },
+  {
+   "from": "term:archive",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:land",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:land",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:apply"
+  },
+  {
+   "from": "term:land",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:ship"
+  },
+  {
+   "from": "term:land",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:deploy"
+  },
+  {
+   "from": "term:land",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:revert",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:revert",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:roll back"
+  },
+  {
+   "from": "term:revert",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:rewrite"
+  },
+  {
+   "from": "term:revert",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:push",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:push",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:publish"
+  },
+  {
+   "from": "term:push",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:deploy"
+  },
+  {
+   "from": "term:push",
+   "type": "DEFINED_FROM",
+   "to": "source:CLAUDE.md"
+  },
+  {
+   "from": "term:sign",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:sign",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:approve"
+  },
+  {
+   "from": "term:sign",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:endorse"
+  },
+  {
+   "from": "term:sign",
+   "type": "DEFINED_FROM",
+   "to": "source:CLAUDE.md; tools/setup-signing.sh"
+  },
+  {
+   "from": "term:seal",
+   "type": "IS_A",
+   "to": "kind:verb"
+  },
+  {
+   "from": "term:seal",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:share"
+  },
+  {
+   "from": "term:seal",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:send"
+  },
+  {
+   "from": "term:seal",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-8 restart.md"
+  },
+  {
+   "from": "term:vault",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:vault",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:repo"
+  },
+  {
+   "from": "term:vault",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:store"
+  },
+  {
+   "from": "term:vault",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:maestro",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:maestro",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:lead"
+  },
+  {
+   "from": "term:maestro",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:manager"
+  },
+  {
+   "from": "term:maestro",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:conductor",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:conductor",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:manager"
+  },
+  {
+   "from": "term:conductor",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:orchestrator"
+  },
+  {
+   "from": "term:conductor",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:cell",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:cell",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:squad"
+  },
+  {
+   "from": "term:cell",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:team"
+  },
+  {
+   "from": "term:cell",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:delivery",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:delivery",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:project"
+  },
+  {
+   "from": "term:delivery",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:job"
+  },
+  {
+   "from": "term:delivery",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:F-number",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:F-number",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:ticket"
+  },
+  {
+   "from": "term:F-number",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:generation",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:generation",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:version"
+  },
+  {
+   "from": "term:generation",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:instance"
+  },
+  {
+   "from": "term:generation",
+   "type": "DEFINED_FROM",
+   "to": "source:every restart.md"
+  },
+  {
+   "from": "term:hand-over",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:hand-over",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:handoff"
+  },
+  {
+   "from": "term:hand-over",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:transfer"
+  },
+  {
+   "from": "term:hand-over",
+   "type": "DEFINED_FROM",
+   "to": "source:every restart.md"
+  },
+  {
+   "from": "term:wake",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:wake",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:trigger"
+  },
+  {
+   "from": "term:wake",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:cron"
+  },
+  {
+   "from": "term:wake",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:routine"
+  },
+  {
+   "from": "term:wake",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:outbox",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:outbox",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:inbox"
+  },
+  {
+   "from": "term:outbox",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:mailbox"
+  },
+  {
+   "from": "term:outbox",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:licence",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:licence",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:permission"
+  },
+  {
+   "from": "term:licence",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:grant"
+  },
+  {
+   "from": "term:licence",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md"
+  },
+  {
+   "from": "term:licence round",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:licence round",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:approval"
+  },
+  {
+   "from": "term:licence round",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md"
+  },
+  {
+   "from": "term:area",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:area",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:workspace"
+  },
+  {
+   "from": "term:area",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:folder"
+  },
+  {
+   "from": "term:area",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md"
+  },
+  {
+   "from": "term:home",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:home",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:base"
+  },
+  {
+   "from": "term:home",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:lane",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:lane",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:scope"
+  },
+  {
+   "from": "term:lane",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:remit"
+  },
+  {
+   "from": "term:lane",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md"
+  },
+  {
+   "from": "term:key",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:key",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:token"
+  },
+  {
+   "from": "term:key",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:secret"
+  },
+  {
+   "from": "term:key",
+   "type": "DEFINED_FROM",
+   "to": "source:CLAUDE.md"
+  },
+  {
+   "from": "term:context",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:context",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:memory"
+  },
+  {
+   "from": "term:context",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:window"
+  },
+  {
+   "from": "term:context",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-8 restart.md"
+  },
+  {
+   "from": "term:recycle line",
+   "type": "IS_A",
+   "to": "kind:name"
+  },
+  {
+   "from": "term:recycle line",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:limit"
+  },
+  {
+   "from": "term:recycle line",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:cap"
+  },
+  {
+   "from": "term:recycle line",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a; cl-8 restart.md"
+  },
+  {
+   "from": "term:yes",
+   "type": "IS_A",
+   "to": "kind:state"
+  },
+  {
+   "from": "term:yes",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:ok"
+  },
+  {
+   "from": "term:yes",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:approval"
+  },
+  {
+   "from": "term:yes",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:go"
+  },
+  {
+   "from": "term:yes",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:open",
+   "type": "IS_A",
+   "to": "kind:state"
+  },
+  {
+   "from": "term:open",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:pending"
+  },
+  {
+   "from": "term:open",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:todo"
+  },
+  {
+   "from": "term:open",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-2 now.md"
+  },
+  {
+   "from": "term:held",
+   "type": "IS_A",
+   "to": "kind:state"
+  },
+  {
+   "from": "term:held",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:blocked"
+  },
+  {
+   "from": "term:held",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:paused"
+  },
+  {
+   "from": "term:held",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro now.md 5d5ee4a"
+  },
+  {
+   "from": "term:live",
+   "type": "IS_A",
+   "to": "kind:state"
+  },
+  {
+   "from": "term:live",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:up"
+  },
+  {
+   "from": "term:live",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:deployed"
+  },
+  {
+   "from": "term:live",
+   "type": "DEFINED_FROM",
+   "to": "source:cl-4.maestro restart.md ff4988a"
+  },
+  {
+   "from": "term:STATE",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:STATE",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:DONE",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:DONE",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:NEXT",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:NEXT",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:TODO"
+  },
+  {
+   "from": "term:NEXT",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:WAIT",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:WAIT",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:BLOCKER"
+  },
+  {
+   "from": "term:WAIT",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:HOLD",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:HOLD",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:BLOCKER"
+  },
+  {
+   "from": "term:HOLD",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:ASK",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:ASK",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:DECISION",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:DECISION",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:RULE",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:RULE",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:FACT",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:FACT",
+   "type": "USE_INSTEAD_OF",
+   "to": "word:NOTE"
+  },
+  {
+   "from": "term:FACT",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:MSG",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:MSG",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:RISK",
+   "type": "IS_A",
+   "to": "kind:kind"
+  },
+  {
+   "from": "term:RISK",
+   "type": "DEFINED_FROM",
+   "to": "source:meta-language.md"
+  },
+  {
+   "from": "term:src",
+   "type": "IS_A",
+   "to": "kind:slot"
+  },
+  {
+   "from": "term:src",
+   "type": "DEFINED_FROM",
+   "to": "source:prototype/briefing.py"
+  },
+  {
+   "from": "term:estimate",
+   "type": "IS_A",
+   "to": "kind:slot"
+  },
+  {
+   "from": "term:estimate",
+   "type": "DEFINED_FROM",
+   "to": "source:CLAUDE.md"
+  }
+ ]
+}

@@ -44,6 +44,7 @@ EDGE_SLOTS: dict[str, str] = {
     "after": "AFTER",
     "blocks": "BLOCKS",
     "keep": "KEEPS",
+    "src": "DERIVED_FROM",   # provenance: the original text this statement was written from (file@commit#Lnn)
 }
 QUALIFIER_SLOTS = ("at", "until", "where", "when", "do", "status", "estimate", "verified", "cost")
 
@@ -71,6 +72,7 @@ class Stmt:
     estimate: bool = False            # the house rule: every estimate is marked
     verified: Optional[bool] = None
     cost: Optional[str] = None
+    src: list[str] = field(default_factory=list)   # provenance, e.g. file:now.md@5d5ee4a#L3
 
     def validate(self) -> list[str]:
         errs = []
@@ -79,10 +81,12 @@ class Stmt:
         for slot in REQUIRED.get(self.kind, ()):
             if not getattr(self, slot):
                 errs.append(f"{self.id}: {self.kind} needs '{slot}'")
-        for slot in ("subject", "by", "on", *self.to, *self.refs, *self.keep):
+        for slot in ("subject", "by", "on", *self.to, *self.refs, *self.keep, *self.src):
             v = getattr(self, slot) if slot in ("subject", "by", "on") else slot
-            if v and ":" not in v and not v.startswith("#"):
+            if v and ":" not in v and not v.startswith("#"):  # src values keep @commit#Lnn after the id
                 errs.append(f"{self.id}: '{v}' is not a typed id (agent:, person:, file:, commit:, repo:, url:, item:)")
+        if self.kind == "DECISION" and not (self.refs or self.src):
+            errs.append(f"{self.id}: DECISION needs refs or src (a link to the original words)")
         if self.at and not re.fullmatch(r"\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?Z)?", self.at):
             errs.append(f"{self.id}: at={self.at} is not ISO 8601 UTC")
         return errs
@@ -163,9 +167,9 @@ class Brief:
 
 # ---------- SL-1c: the compact variant (optimisation pass; same model, shorter spelling) ----------
 KEY_SHORT = {"refs": "r", "to": "t", "on": "o", "by": "b", "after": "a", "blocks": "x", "keep": "k", "where": "w",
-             "status": "s", "until": "u", "estimate": "e", "verified": "v", "when": "if", "do": "do", "at": "at", "cost": "c"}
+             "status": "s", "until": "u", "estimate": "e", "verified": "v", "when": "if", "do": "do", "at": "at", "cost": "c", "src": "src"}
 PREFIX_SHORT = {"agent:": "a:", "person:": "p:", "file:": "f:", "commit:": "c:", "repo:": "r:", "item:": "i:", "url:": "u:"}
-LIST_SLOTS = ("to", "keep", "refs", "after", "blocks")
+LIST_SLOTS = ("to", "keep", "refs", "after", "blocks", "src")
 
 
 def _short_id(v: str) -> str:
@@ -268,6 +272,7 @@ def _sentence(s: Stmt) -> str:
     when = f" at {s.at}" if s.at else ""
     est = " (estimate)" if s.estimate else ""
     refs = f" Evidence: {', '.join(_n(r) for r in s.refs)}." if s.refs else ""
+    refs += f" Source: {', '.join(_n(r) for r in s.src)}." if s.src else ""
     subj = _n(s.subject)
     t = s.text
     body = {
