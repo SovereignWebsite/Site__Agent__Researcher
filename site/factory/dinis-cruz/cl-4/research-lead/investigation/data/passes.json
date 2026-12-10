@@ -1,0 +1,161 @@
+{
+ "method": "The optimisation passes for samples A and B, measured together: tokens, ambiguity markers, graph scores.\n\nPass 0 prose (as written) -> 1 STE (sonnet rewrite) -> 2 template English (rendered from the typed model) ->\n3 SL-1 -> 3c SL-1 compact -> 4 JSON. Ambiguity markers are counted per 100 words: bare pronouns and demonstratives\n(it, this, that, they, these, those, he, she, which), weak modals (may, might, could, should), vague amounts and\ntimes (about, some, soon, later, recent), and conjunction chains (\"and\" joining two clauses is not separable from\n\"and\" in a list, so \"and\" is counted raw). Writes ../data/passes.json.\nRun: NODE_PATH=<node_modules dir> python3 -I passes.py",
+ "passes": {
+  "0-prose": {
+   "A": {
+    "tokens_legacy": 312,
+    "tokens_o200k": 284,
+    "pronouns": 1.3,
+    "modals": 0.0,
+    "vague": 0.6,
+    "and": 3.2,
+    "edge_types": 23,
+    "entity_recall": 0.83,
+    "duplicates": 1,
+    "qualifier_recall": 0.93
+   },
+   "B": {
+    "tokens_legacy": 333,
+    "tokens_o200k": 293,
+    "pronouns": 2.6,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 3.1,
+    "edge_types": 29,
+    "entity_recall": 0.62,
+    "duplicates": 2,
+    "qualifier_recall": 0.93
+   }
+  },
+  "1-ste": {
+   "A": {
+    "tokens_legacy": 356,
+    "tokens_o200k": 324,
+    "pronouns": 3.6,
+    "modals": 0.0,
+    "vague": 0.5,
+    "and": 2.6,
+    "edge_types": 26,
+    "entity_recall": 0.79,
+    "duplicates": 1,
+    "qualifier_recall": 0.8
+   },
+   "B": {
+    "tokens_legacy": 363,
+    "tokens_o200k": 314,
+    "pronouns": 4.2,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 1.4,
+    "edge_types": 24,
+    "entity_recall": 0.5,
+    "duplicates": 2,
+    "qualifier_recall": 0.93
+   }
+  },
+  "2-template-english": {
+   "A": {
+    "tokens_legacy": 517,
+    "tokens_o200k": 476,
+    "pronouns": 0.4,
+    "modals": 0.0,
+    "vague": 0.4,
+    "and": 1.6,
+    "edge_types": 21,
+    "entity_recall": 1.0,
+    "duplicates": 6,
+    "qualifier_recall": 1.0
+   },
+   "B": {
+    "tokens_legacy": 463,
+    "tokens_o200k": 406,
+    "pronouns": 0.7,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 1.5,
+    "edge_types": 31,
+    "entity_recall": 1.0,
+    "duplicates": 7,
+    "qualifier_recall": 1.0
+   }
+  },
+  "3-sl1": {
+   "A": {
+    "tokens_legacy": 605,
+    "tokens_o200k": 549,
+    "pronouns": 0.3,
+    "modals": 0.0,
+    "vague": 0.3,
+    "and": 1.3,
+    "edge_types": 10,
+    "entity_recall": 1.0,
+    "duplicates": 2,
+    "qualifier_recall": 1.0
+   },
+   "B": {
+    "tokens_legacy": 521,
+    "tokens_o200k": 461,
+    "pronouns": 0.7,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 1.4,
+    "edge_types": 10,
+    "entity_recall": 1.0,
+    "duplicates": 3,
+    "qualifier_recall": 1.0
+   }
+  },
+  "3c-sl1c": {
+   "A": {
+    "tokens_legacy": 590,
+    "tokens_o200k": 521,
+    "pronouns": 0.3,
+    "modals": 0.0,
+    "vague": 0.3,
+    "and": 1.4,
+    "edge_types": 12,
+    "entity_recall": 0.97,
+    "duplicates": 2,
+    "qualifier_recall": 1.0
+   },
+   "B": {
+    "tokens_legacy": 503,
+    "tokens_o200k": 440,
+    "pronouns": 0.7,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 1.4,
+    "edge_types": 15,
+    "entity_recall": 1.0,
+    "duplicates": 1,
+    "qualifier_recall": 1.0
+   }
+  },
+  "4-json": {
+   "A": {
+    "tokens_legacy": 1123,
+    "tokens_o200k": 1078,
+    "pronouns": 0.3,
+    "modals": 0.0,
+    "vague": 0.3,
+    "and": 1.1,
+    "edge_types": 8,
+    "entity_recall": 1.0,
+    "duplicates": 3,
+    "qualifier_recall": 1.0
+   },
+   "B": {
+    "tokens_legacy": 887,
+    "tokens_o200k": 834,
+    "pronouns": 0.6,
+    "modals": 0.0,
+    "vague": 0.0,
+    "and": 1.2,
+    "edge_types": 9,
+    "entity_recall": 1.0,
+    "duplicates": 3,
+    "qualifier_recall": 1.0
+   }
+  }
+ }
+}

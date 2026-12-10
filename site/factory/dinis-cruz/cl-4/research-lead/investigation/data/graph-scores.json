@@ -1,0 +1,161 @@
+{
+ "method": "Score blind graph extractions (one haiku sub-agent per form) against the gold graphs from prototype/samples.py.\n\nMetrics per sample and form:\n  nodes, edges, edge_types   sizes; fewer distinct edge types means a more regular graph (gold has 8)\n  entity_recall              share of gold entities (agents, people, files, commits, repos, items) found as a node\n  duplicates                 gold entities that two or more extracted nodes stand for (same thing, two nodes)\n  qualifier_recall           share of hand-listed qualifiers (times, statuses, conditions, places, estimates)\n                             found anywhere in the extraction; a lost qualifier is a fact the graph no longer holds\nThe matching is by normalised text, so it is approximate; the probes are listed below so anyone can check them.\nRun: python3 -I score_graphs.py <extract dir>   (writes ../data/graph-scores.json)",
+ "gold": {
+  "A": {
+   "nodes": 42,
+   "edges": 39,
+   "edge_types": 7,
+   "entities": 29
+  },
+  "B": {
+   "nodes": 26,
+   "edges": 26,
+   "edge_types": 7,
+   "entities": 16
+  }
+ },
+ "forms": {
+  "0-prose": {
+   "A": {
+    "nodes": 41,
+    "edges": 44,
+    "edge_types": 23,
+    "entity_recall": 0.83,
+    "gold_entities": 29,
+    "duplicates": 1,
+    "qualifier_recall": 0.93,
+    "qualifiers_lost": [
+     "not recycl"
+    ]
+   },
+   "B": {
+    "nodes": 36,
+    "edges": 40,
+    "edge_types": 29,
+    "entity_recall": 0.62,
+    "gold_entities": 16,
+    "duplicates": 2,
+    "qualifier_recall": 0.93,
+    "qualifiers_lost": [
+     "people data"
+    ]
+   }
+  },
+  "1-ste": {
+   "A": {
+    "nodes": 38,
+    "edges": 40,
+    "edge_types": 26,
+    "entity_recall": 0.79,
+    "gold_entities": 29,
+    "duplicates": 1,
+    "qualifier_recall": 0.8,
+    "qualifiers_lost": [
+     "380k",
+     "no ids or keys|no ids",
+     "not recycl"
+    ]
+   },
+   "B": {
+    "nodes": 29,
+    "edges": 31,
+    "edge_types": 24,
+    "entity_recall": 0.5,
+    "gold_entities": 16,
+    "duplicates": 2,
+    "qualifier_recall": 0.93,
+    "qualifiers_lost": [
+     "active|actively"
+    ]
+   }
+  },
+  "2-template-english": {
+   "A": {
+    "nodes": 46,
+    "edges": 58,
+    "edge_types": 21,
+    "entity_recall": 1.0,
+    "gold_entities": 29,
+    "duplicates": 6,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   },
+   "B": {
+    "nodes": 37,
+    "edges": 50,
+    "edge_types": 31,
+    "entity_recall": 1.0,
+    "gold_entities": 16,
+    "duplicates": 7,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   }
+  },
+  "3-sl1": {
+   "A": {
+    "nodes": 44,
+    "edges": 42,
+    "edge_types": 10,
+    "entity_recall": 1.0,
+    "gold_entities": 29,
+    "duplicates": 2,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   },
+   "B": {
+    "nodes": 27,
+    "edges": 33,
+    "edge_types": 10,
+    "entity_recall": 1.0,
+    "gold_entities": 16,
+    "duplicates": 3,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   }
+  },
+  "3c-sl1c": {
+   "A": {
+    "nodes": 51,
+    "edges": 49,
+    "edge_types": 12,
+    "entity_recall": 0.97,
+    "gold_entities": 29,
+    "duplicates": 2,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   },
+   "B": {
+    "nodes": 33,
+    "edges": 38,
+    "edge_types": 15,
+    "entity_recall": 1.0,
+    "gold_entities": 16,
+    "duplicates": 1,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   }
+  },
+  "4-json": {
+   "A": {
+    "nodes": 42,
+    "edges": 52,
+    "edge_types": 8,
+    "entity_recall": 1.0,
+    "gold_entities": 29,
+    "duplicates": 3,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   },
+   "B": {
+    "nodes": 27,
+    "edges": 37,
+    "edge_types": 9,
+    "entity_recall": 1.0,
+    "gold_entities": 16,
+    "duplicates": 3,
+    "qualifier_recall": 1.0,
+    "qualifiers_lost": []
+   }
+  }
+ }
+}

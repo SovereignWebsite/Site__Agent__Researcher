@@ -1,0 +1,248 @@
+{
+  "A": {
+    "nodes": [
+      {"id": "cl-2.devin.research", "type": "Agent", "props": {"generation": 1}},
+      {"id": "brief from cl-2.devin.research", "type": "Brief", "props": {"generation": 1, "updated": "2026-12-09T16:21Z"}},
+      {"id": "b.maestro", "type": "Agent", "props": {}},
+      {"id": "Dinis", "type": "Person", "props": {}},
+      {"id": "accountant", "type": "Role", "props": {}},
+      {"id": "jml", "type": "Agent", "props": {}},
+      {"id": "abp", "type": "Agent", "props": {}},
+      {"id": "infra", "type": "Group", "props": {}},
+
+      {"id": "signing key", "type": "Item", "props": {"status": "done", "state": "key published; b.maestro told"}},
+      {"id": "commit 3f828e3", "type": "Commit", "props": {}},
+      {"id": "site/keys/cl-2.devin.research.json", "type": "File", "props": {}},
+
+      {"id": "area", "type": "Item", "props": {"status": "done", "state": "area set up"}},
+      {"id": "agent.json", "type": "File", "props": {}},
+      {"id": "role.md", "type": "File", "props": {}},
+      {"id": "restart.md", "type": "File", "props": {}},
+      {"id": "setup.json", "type": "File", "props": {}},
+      {"id": "now.md", "type": "File", "props": {}},
+
+      {"id": "every prompt lines", "type": "Item", "props": {"status": "done", "state": "every-prompt lines read"}},
+
+      {"id": "licence round", "type": "Round", "props": {}},
+      {"id": "licence round state 1", "type": "State", "props": {"summary": "accountant and security pass", "at": "2026-12-09T16:22Z", "status": "pass"}},
+      {"id": "licence round state 2", "type": "State", "props": {"summary": "jml and abp leave two items open (reading: the hook and R1)", "at": "2026-12-09T16:22Z", "status": "open"}},
+      {"id": "reading: the hook", "type": "Item", "props": {"status": "open"}},
+      {"id": "R1", "type": "Item", "props": {"status": "open"}},
+      {"id": "item w1", "type": "Item", "props": {}},
+      {"id": "item w2", "type": "Item", "props": {}},
+
+      {"id": "root compact hook", "type": "Item", "props": {"status": "waiting"}},
+
+      {"id": "rule compact at 380k", "type": "Rule", "props": {"condition": "context about 380k tokens", "action": "compact, not recycle", "estimate": true}},
+
+      {"id": "lane sentence", "type": "Item", "props": {"status": "open", "where": "this session"}},
+
+      {"id": "drafts", "type": "Item", "props": {"status": "done", "state": "drafted"}},
+      {"id": "briefing.md", "type": "File", "props": {}},
+      {"id": "map.md", "type": "File", "props": {}},
+      {"id": "integrate.md", "type": "File", "props": {}},
+
+      {"id": "Site__Platform__Devin", "type": "Item", "props": {"status": "pass"}},
+      {"id": "Site__Platform__Devin key", "type": "Key", "props": {}},
+      {"id": "/briefing/", "type": "Page", "props": {}},
+      {"id": "/map/", "type": "Page", "props": {}},
+      {"id": "/integrate/", "type": "Page", "props": {}},
+      {"id": "dev", "type": "Branch", "props": {}},
+      {"id": "commit ad75c8c", "type": "Commit", "props": {}},
+      {"id": "commit 298cc46", "type": "Commit", "props": {}},
+
+      {"id": "vaults row", "type": "Item", "props": {"status": "done", "state": "vaults row on the map filled", "at": "2026-12-09T16:21Z", "contains_ids_or_keys": false}},
+
+      {"id": "docs pages", "type": "Step", "props": {"status": "next", "instruction": "read the docs pages marked index only; firm up pricing from the page"}},
+      {"id": "DeepWiki", "type": "DocsPage", "props": {"marked": "index only"}},
+      {"id": "blueprints", "type": "DocsPage", "props": {"marked": "index only"}},
+      {"id": "integrations", "type": "DocsPage", "props": {"marked": "index only"}},
+      {"id": "pricing", "type": "Item", "props": {"action": "firm up"}}
+    ],
+    "edges": [
+      {"from": "brief from cl-2.devin.research", "type": "WRITTEN_BY", "to": "cl-2.devin.research", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "signing key", "props": {"state": "key published; b.maestro told"}},
+      {"from": "signing key", "type": "TOLD", "to": "b.maestro", "props": {}},
+      {"from": "signing key", "type": "PUBLISHED_AS", "to": "site/keys/cl-2.devin.research.json", "props": {}},
+      {"from": "signing key", "type": "EVIDENCED_BY", "to": "commit 3f828e3", "props": {}},
+      {"from": "signing key", "type": "EVIDENCED_BY", "to": "site/keys/cl-2.devin.research.json", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "area", "props": {"state": "area set up"}},
+      {"from": "area", "type": "EVIDENCED_BY", "to": "agent.json", "props": {}},
+      {"from": "area", "type": "EVIDENCED_BY", "to": "role.md", "props": {}},
+      {"from": "area", "type": "EVIDENCED_BY", "to": "restart.md", "props": {}},
+      {"from": "area", "type": "EVIDENCED_BY", "to": "setup.json", "props": {}},
+      {"from": "area", "type": "EVIDENCED_BY", "to": "now.md", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "every prompt lines", "props": {"state": "every-prompt lines read"}},
+      {"from": "every prompt lines", "type": "RECEIVED_TEXT_FROM", "to": "b.maestro", "props": {"at": "2026-12-09T16:20Z"}},
+      {"from": "every prompt lines", "type": "EVIDENCED_BY", "to": "b.maestro", "props": {}},
+
+      {"from": "licence round", "type": "HAS_STATE", "to": "licence round state 1", "props": {}},
+      {"from": "licence round state 1", "type": "BY", "to": "accountant", "props": {}},
+      {"from": "licence round", "type": "HAS_STATE", "to": "licence round state 2", "props": {}},
+      {"from": "licence round state 2", "type": "BY", "to": "jml", "props": {}},
+      {"from": "licence round state 2", "type": "INVOLVES", "to": "abp", "props": {}},
+      {"from": "licence round state 2", "type": "LEAVES_OPEN", "to": "reading: the hook", "props": {}},
+      {"from": "licence round state 2", "type": "LEAVES_OPEN", "to": "R1", "props": {}},
+      {"from": "licence round state 2", "type": "BLOCKS", "to": "item w1", "props": {}},
+      {"from": "licence round state 2", "type": "BLOCKS", "to": "item w2", "props": {}},
+
+      {"from": "root compact hook", "type": "WAITS_FOR", "to": "infra", "props": {"via": "b.maestro"}},
+
+      {"from": "R1", "type": "WAITS_FOR", "to": "Dinis", "props": {"for": "typed yes to my lane (cl-2.devin.research)"}},
+
+      {"from": "cl-2.devin.research", "type": "HAS_RULE", "to": "rule compact at 380k", "props": {}},
+      {"from": "rule compact at 380k", "type": "KEEPS", "to": "now.md", "props": {}},
+      {"from": "rule compact at 380k", "type": "KEEPS", "to": "restart.md", "props": {}},
+
+      {"from": "lane sentence", "type": "WAITS_FOR", "to": "Dinis", "props": {"for": "yes", "where": "this session"}},
+      {"from": "lane sentence", "type": "EVIDENCED_BY", "to": "setup.json", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "drafts", "props": {"state": "drafted", "status": "draft"}},
+      {"from": "drafts", "type": "DRAFTED", "to": "briefing.md", "props": {"at": "2026-12-09T16:20Z", "status": "draft"}},
+      {"from": "drafts", "type": "DRAFTED", "to": "map.md", "props": {"at": "2026-12-09T16:20Z", "status": "draft"}},
+      {"from": "drafts", "type": "DRAFTED", "to": "integrate.md", "props": {"at": "2026-12-09T16:20Z", "status": "draft"}},
+      {"from": "drafts", "type": "EVIDENCED_BY", "to": "briefing.md", "props": {}},
+      {"from": "drafts", "type": "EVIDENCED_BY", "to": "map.md", "props": {}},
+      {"from": "drafts", "type": "EVIDENCED_BY", "to": "integrate.md", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "Site__Platform__Devin", "props": {"status": "pass"}},
+      {"from": "Site__Platform__Devin", "type": "DELIVERED", "to": "Site__Platform__Devin key", "props": {}},
+      {"from": "Site__Platform__Devin", "type": "DELIVERED", "to": "/briefing/", "props": {}},
+      {"from": "Site__Platform__Devin", "type": "DELIVERED", "to": "/map/", "props": {}},
+      {"from": "Site__Platform__Devin", "type": "DELIVERED", "to": "/integrate/", "props": {}},
+      {"from": "Site__Platform__Devin key", "type": "ON", "to": "dev", "props": {}},
+      {"from": "/briefing/", "type": "ON", "to": "dev", "props": {}},
+      {"from": "/map/", "type": "ON", "to": "dev", "props": {}},
+      {"from": "/integrate/", "type": "ON", "to": "dev", "props": {}},
+      {"from": "Site__Platform__Devin", "type": "EVIDENCED_BY", "to": "commit ad75c8c", "props": {}},
+      {"from": "Site__Platform__Devin", "type": "EVIDENCED_BY", "to": "commit 298cc46", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "DONE", "to": "vaults row", "props": {"state": "vaults row on the map filled, no ids or keys", "at": "2026-12-09T16:21Z"}},
+      {"from": "vaults row", "type": "FILLED_IN", "to": "map.md", "props": {"referred_as": "the map"}},
+      {"from": "vaults row", "type": "EVIDENCED_BY", "to": "b.maestro", "props": {}},
+      {"from": "vaults row", "type": "EVIDENCED_BY", "to": "map.md", "props": {}},
+
+      {"from": "cl-2.devin.research", "type": "NEXT_STEP", "to": "docs pages", "props": {}},
+      {"from": "docs pages", "type": "READ", "to": "DeepWiki", "props": {"scope": "marked index only"}},
+      {"from": "docs pages", "type": "READ", "to": "blueprints", "props": {"scope": "marked index only"}},
+      {"from": "docs pages", "type": "READ", "to": "integrations", "props": {"scope": "marked index only"}},
+      {"from": "docs pages", "type": "FIRM_UP", "to": "pricing", "props": {"source": "the page"}}
+    ]
+  },
+  "B": {
+    "nodes": [
+      {"id": "cl-8.crm.researcher", "type": "Agent", "props": {"generation": 1}},
+      {"id": "brief from cl-8.crm.researcher", "type": "Brief", "props": {"generation": 1, "updated": "2026-12-10T19:16Z"}},
+      {"id": "cl-8.crm.conductor", "type": "Agent", "props": {}},
+      {"id": "successor", "type": "Agent", "props": {"note": "started by the conductor when the researcher recycles"}},
+      {"id": "Dinis", "type": "Person", "props": {}},
+
+      {"id": "read context", "type": "Step", "props": {"status": "next"}},
+      {"id": "role.md", "type": "File", "props": {}},
+      {"id": "now.md", "type": "File", "props": {}},
+      {"id": "setup.json", "type": "File", "props": {}},
+      {"id": "the conductor's lines", "type": "Document", "props": {}},
+      {"id": "Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md", "type": "File", "props": {}},
+
+      {"id": "signing key", "type": "Step", "props": {"status": "next"}},
+      {"id": "tools/setup-signing.sh", "type": "Script", "props": {}},
+      {"id": "new signing key", "type": "Key", "props": {"made_by": "new generation"}},
+      {"id": "site/keys/cl-8.crm.researcher.json", "type": "File", "props": {"kind": "key file"}},
+      {"id": "item n1", "type": "Item", "props": {}},
+
+      {"id": "reseal vault lw6wfak9", "type": "Step", "props": {"status": "next"}},
+      {"id": "vault lw6wfak9", "type": "Vault", "props": {}},
+      {"id": "item n2", "type": "Item", "props": {}},
+
+      {"id": "rule push", "type": "Rule", "props": {"condition": "before every push", "action": "run bash tools/check.sh; push to dev only"}},
+      {"id": "tools/check.sh", "type": "Script", "props": {}},
+      {"id": "dev", "type": "Branch", "props": {}},
+
+      {"id": "open items", "type": "Step", "props": {"status": "next"}},
+      {"id": "first open item in now.md", "type": "Item", "props": {"in": "now.md"}},
+      {"id": "item n3", "type": "Item", "props": {}},
+
+      {"id": "rule people data", "type": "Rule", "props": {"condition": "always", "action": "never put people data in Git"}},
+      {"id": "Git", "type": "System", "props": {}},
+
+      {"id": "rule read used tokens", "type": "Rule", "props": {"condition": "each turn start", "action": "read get_session external_metadata.context_usage.used_tokens"}},
+      {"id": "get_session", "type": "Tool", "props": {}},
+
+      {"id": "rule recycle at 380k", "type": "Rule", "props": {"condition": "used_tokens at 380k", "action": "recycle in the title; hand-over at the top of restart.md; tell the conductor, who starts the successor; keep restart.md"}},
+      {"id": "recycle", "type": "Event", "props": {}},
+      {"id": "restart.md", "type": "File", "props": {}},
+
+      {"id": "rule compact at 380k with Dinis", "type": "Rule", "props": {"condition": "used_tokens at 380k and Dinis is active in this session", "action": "compact instead; reload from restart.md and now.md; keep restart.md, now.md"}},
+      {"id": "item r4", "type": "Item", "props": {}},
+
+      {"id": "risk to day 3 findings", "type": "Risk", "props": {"description": "findings held in session are lost on a recycle unless the write yes has come and they are in the vault"}},
+      {"id": "day 3 findings", "type": "Finding", "props": {}},
+      {"id": "write yes", "type": "Approval", "props": {}}
+    ],
+    "edges": [
+      {"from": "brief from cl-8.crm.researcher", "type": "WRITTEN_BY", "to": "cl-8.crm.researcher", "props": {}},
+
+      {"from": "read context", "type": "READS", "to": "role.md", "props": {}},
+      {"from": "read context", "type": "READS", "to": "now.md", "props": {}},
+      {"from": "read context", "type": "READS", "to": "setup.json", "props": {}},
+      {"from": "read context", "type": "READS", "to": "the conductor's lines", "props": {}},
+      {"from": "read context", "type": "EVIDENCED_BY", "to": "role.md", "props": {}},
+      {"from": "read context", "type": "EVIDENCED_BY", "to": "now.md", "props": {}},
+      {"from": "read context", "type": "EVIDENCED_BY", "to": "setup.json", "props": {}},
+      {"from": "read context", "type": "EVIDENCED_BY", "to": "Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md", "props": {}},
+      {"from": "the conductor's lines", "type": "BELONGS_TO", "to": "cl-8.crm.conductor", "props": {}},
+      {"from": "the conductor's lines", "type": "EVIDENCED_BY", "to": "Site__Agent__Conductor/site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md", "props": {}},
+
+      {"from": "cl-8.crm.researcher", "type": "MAKES", "to": "new signing key", "props": {"by": "new generation", "with": "tools/setup-signing.sh"}},
+      {"from": "signing key", "type": "USES", "to": "tools/setup-signing.sh", "props": {}},
+      {"from": "signing key", "type": "PUBLISHES", "to": "site/keys/cl-8.crm.researcher.json", "props": {"in": "its own commit", "alone": true}},
+      {"from": "new signing key", "type": "PUBLISHED_AS", "to": "site/keys/cl-8.crm.researcher.json", "props": {}},
+      {"from": "signing key", "type": "AFTER", "to": "item n1", "props": {}},
+      {"from": "signing key", "type": "EVIDENCED_BY", "to": "tools/setup-signing.sh", "props": {}},
+      {"from": "signing key", "type": "EVIDENCED_BY", "to": "site/keys/cl-8.crm.researcher.json", "props": {}},
+
+      {"from": "reseal vault lw6wfak9", "type": "ABOUT", "to": "vault lw6wfak9", "props": {}},
+      {"from": "reseal vault lw6wfak9", "type": "BY", "to": "cl-8.crm.conductor", "props": {}},
+      {"from": "vault lw6wfak9", "type": "RESEALED_TO", "to": "new signing key", "props": {"by": "cl-8.crm.conductor"}},
+      {"from": "reseal vault lw6wfak9", "type": "AFTER", "to": "item n2", "props": {}},
+
+      {"from": "rule push", "type": "RUNS", "to": "tools/check.sh", "props": {"when": "before every push"}},
+      {"from": "rule push", "type": "ALLOWS_PUSH_TO", "to": "dev", "props": {"only": true}},
+
+      {"from": "open items", "type": "CARRY_ON_FROM", "to": "first open item in now.md", "props": {}},
+      {"from": "first open item in now.md", "type": "IN", "to": "now.md", "props": {}},
+      {"from": "open items", "type": "EVIDENCED_BY", "to": "now.md", "props": {}},
+      {"from": "open items", "type": "AFTER", "to": "item n3", "props": {}},
+
+      {"from": "rule people data", "type": "FORBIDS", "to": "Git", "props": {"what": "people data", "always": true}},
+
+      {"from": "cl-8.crm.researcher", "type": "HAS_RULE", "to": "rule read used tokens", "props": {}},
+      {"from": "rule read used tokens", "type": "READS", "to": "get_session", "props": {"field": "external_metadata.context_usage.used_tokens"}},
+
+      {"from": "cl-8.crm.researcher", "type": "HAS_RULE", "to": "rule recycle at 380k", "props": {}},
+      {"from": "rule recycle at 380k", "type": "RECYCLES", "to": "recycle", "props": {"in": "the title"}},
+      {"from": "rule recycle at 380k", "type": "WRITES_HANDOVER_TO", "to": "restart.md", "props": {"position": "top of the file"}},
+      {"from": "rule recycle at 380k", "type": "KEEPS", "to": "restart.md", "props": {}},
+      {"from": "rule recycle at 380k", "type": "TOLD", "to": "cl-8.crm.conductor", "props": {}},
+      {"from": "cl-8.crm.conductor", "type": "STARTS", "to": "successor", "props": {}},
+
+      {"from": "cl-8.crm.researcher", "type": "HAS_RULE", "to": "rule compact at 380k with Dinis", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "INSTEAD_OF", "to": "rule recycle at 380k", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "CONDITION_ON", "to": "Dinis", "props": {"state": "active", "where": "this session"}},
+      {"from": "rule compact at 380k with Dinis", "type": "RELOADS_FROM", "to": "restart.md", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "RELOADS_FROM", "to": "now.md", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "KEEPS", "to": "restart.md", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "KEEPS", "to": "now.md", "props": {}},
+      {"from": "rule compact at 380k with Dinis", "type": "BLOCKS", "to": "item r4", "props": {}},
+
+      {"from": "risk to day 3 findings", "type": "RISK_TO", "to": "day 3 findings", "props": {}},
+      {"from": "risk to day 3 findings", "type": "LOSES", "to": "day 3 findings", "props": {"when": "recycle", "unless": "the write yes has come and the findings are in the vault", "held_in": "this session"}},
+      {"from": "risk to day 3 findings", "type": "UNLESS", "to": "write yes", "props": {"condition": "the write yes has come"}},
+      {"from": "risk to day 3 findings", "type": "UNLESS", "to": "vault lw6wfak9", "props": {"condition": "the findings are in the vault"}},
+      {"from": "day 3 findings", "type": "LOST_ON", "to": "recycle", "props": {"unless_held_in": "vault"}}
+    ]
+  }
+}
