@@ -1,6 +1,6 @@
 # Investigation: controlled language, meta language and team dictionary
 
-Start with `report.md`. Then `meta-language.md` (SL-1) and `prototype/` (briefing.py, samples.py).
+Start with `report.md`. Then `meta-language.md` (SL-1), `writing-rule.md`, `dictionary-core.json` and `prototype/`.
 
 Re-run (from `experiments/`; the tokenisers are npm packages @anthropic-ai/tokenizer@0.0.4 and gpt-tokenizer@2.8.1,
 installed anywhere and pointed at with NODE_PATH; dictionary.py needs pip wordfreq==3.1.1):

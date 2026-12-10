@@ -1,0 +1,42 @@
+{
+ "haiku": {
+  "original": {
+   "right": 13,
+   "of": 14,
+   "wrong": [
+    "Q13"
+   ]
+  },
+  "sl1": {
+   "right": 13,
+   "of": 14,
+   "wrong": [
+    "Q13"
+   ]
+  },
+  "ste": {
+   "right": 13,
+   "of": 14,
+   "wrong": [
+    "Q13"
+   ]
+  }
+ },
+ "sonnet": {
+  "original": {
+   "right": 14,
+   "of": 14,
+   "wrong": []
+  },
+  "sl1": {
+   "right": 14,
+   "of": 14,
+   "wrong": []
+  },
+  "ste": {
+   "right": 14,
+   "of": 14,
+   "wrong": []
+  }
+ }
+}

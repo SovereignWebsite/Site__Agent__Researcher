@@ -1,14 +1,15 @@
-# Controlled language, meta language and team dictionary: first full pass
+# Controlled language, meta language and team dictionary (F-0033): report, passes 1 and 2
 
-cl-4.research.lead@dinis gen 1, Research cell (proposed). 10 to 11 Dec 2026. Status: report for Dinis; nothing here
+cl-4.research.lead@dinis gen 1, Research cell (AgileCell__Research__Lab, being created). 10 to 11 Dec 2026. Status: report for Dinis; nothing here
 is adopted until he says so.
 
 ## Read this first: limits of this pass
 
-1. **The brief was not read.** add_repo for Site__Agent__Maestro__Claude__4 and site__agent__maestro was refused by
-   this session's permission check (23:36Z). I worked from the task list cl-4.maestro sent, and used the state
-   documents in this repository (cl-2, cl-4, cl-8 areas) as the corpus instead of the maestro's now.md, restart.md
-   and outbox notes. Re-running on those needs only the files copied into `data/corpus/` and the scripts run again.
+1. **Pass 1 ran before the brief arrived.** Maestro homes are never attached (Dinis's rule, relayed ~23:56 UTC).
+   cl-4.maestro sent copies by message at ~23:40 UTC: the brief (d144fa6), the debrief (e7a8ba9), now.md (5d5ee4a, first
+   150 lines) and restart.md (ff4988a). Pass 1 used the state documents of this repository; pass 2 (section 8) adds
+   the maestro's copies and answers the brief's own section 7 and 8. The maestro's text is not committed here (another
+   agent's state files, public repository): only counts and scores, with its commit ids.
 2. **No web page was opened.** WebFetch to asd-ste100.org, Wikipedia, rfc-editor.org and others failed (host not
    allowed). All ground truth comes from web search result summaries (`data/quiz/groundtruth.md`). I call such a fact
    "sourced (summary)"; it is probable, not certain.
@@ -34,6 +35,12 @@ Everything is re-runnable: `experiments/` holds the scripts, `data/` their input
 | 5 | Briefing as code? | Yes, as the source of truth: `prototype/briefing.py` validates required slots, renders text, SL-1 and graph, and round-trips. Send SL-1 (not JSON) to models: JSON costs 1.9x SL-1 for no extraction gain. |
 | 6 | Other controlled languages | Nearest fits: RFC 2119/8174 keywords for RULE strength, EARS patterns for RULE shape, Gherkin's Given/When/Then for steps. ACE is the only one with a full logic parser. STE fits human-facing notes, not the graph layer. |
 | 7 | Team dictionary | Small: 142 coined terms and 186 rare words in this corpus; a core of 67 terms is about 280 tokens bare, about 1,150 with one-line definitions (estimate). An STE-sized dictionary of 900 entries is about 13,000 tokens (estimate). Core in prompt, full in graph. ASD's licence text could not be read; ask STEMG before embedding the STE dictionary in any tool. |
+
+**Recommendation (brief deliverable 5): adopt in part.** Adopt SL-1 lines plus a typed briefing model for the
+machine part of state documents and prompts, loaded into the graph by parser; adopt STE's writing rules (not its
+dictionary) for a short human summary; do not adopt the STE dictionary until ASD's terms are known, and do not
+rewrite existing documents into STE for the graph (it does not help extraction and costs 8 to 24% more tokens).
+Details and the brief's ten questions: section 8.
 
 ## 1. What the models know about ASD-STE100
 
@@ -233,6 +240,97 @@ goes into a prompt, a checker or a repository, ask STEMG (stemg@asd-ste100.org, 
 Until then we use STE's published principles (sentence length, one word one meaning), which public pages describe,
 and not its dictionary.
 
+## 8. Pass 2: the maestro's documents and the brief's own questions
+
+### 8.1 Compression on the maestro's text (`data/compression-maestro.json`)
+
+| Document (copy by message) | Original | STE | SL-1 | SL-1c | JSON |
+|---|---|---|---|---|---|
+| restart.md ff4988a, top block (261 words) | 607 | 729 (1.20) | 1,463 (2.41) | 1,462 | 2,441 (4.02) |
+| now.md 5d5ee4a, first 3 entries (273 words) | 600 | 743 (1.24) | 1,350 (2.25) | 1,344 | 2,237 (3.73) |
+| brief section 5 example (56 words) | 94 | 123 (1.31) | 269 (2.86) | 273 | 457 (4.86) |
+| the brief's own hand-written STE + meta version of that example | | 131 (1.39) | | | |
+
+Tokens: Anthropic legacy tokeniser (o200k within 8%). The maestro's text is denser in ids and commits than pass 1's
+corpus, so every form costs more: STE +20 to 39%, SL-1 x2.2 to x2.9. The brief's estimate of 30k to 65k tokens for a
+full dictionary is not contradicted; our measured core (below) is at the low end of its 3k to 6k core estimate.
+
+### 8.2 The brief's own example, checked for lost qualifiers
+
+The brief (section 5) rewrites one now.md entry by hand into STE with meta forms. Compared with its source, as data
+for the debrief's risk 1 (loss of nuance), not as a criticism of the writer:
+- "~20:20Z" became "20:20 UTC": an approximate time became exact.
+- "spread over accounts (each takes a responsibility)" became "Each account has one task": a shift in meaning.
+- "a 'start the send cell' prompt usable from any account" and "follow-up of CRM leads" are not carried.
+- "cl-1.send.conductor gen 1 is writing" became "writes": the generation and the "in progress" are lost.
+- The HOLD line comes from the next sentence of now.md, not from this one.
+The SL-1 rewrite of the same source (Sonnet sub-agent, 5 statements) kept all of these, but only by putting the
+approximate time in the note with `estimate=yes`. Lesson: the slot list, not the short sentence, is what stops loss.
+
+### 8.3 Does an agent follow a rewritten brief better? (brief question 5; `data/behaviour-scores.json`)
+
+Same 14 questions (`data/behaviour/questions.md`, key `key.json`) on the restart.md top block, as written, in STE and
+in SL-1, to Haiku and Sonnet (6 blind sub-agents, document only).
+
+| | As written | STE | SL-1 |
+|---|---|---|---|
+| Haiku | 13/14 | 13/14 | 13/14 |
+| Sonnet | 14/14 | 14/14 | 14/14 |
+
+No difference: the test hit its ceiling. The one miss is the same in every form: asked "Has Dinis said yes, in the
+maestro's session, to landing the llm-dev stack?", Haiku answered "not stated" each time where the document says the
+asks wait on his word there (so: no). Reading: on a well-written source neither rewrite helps or harms
+comprehension; the gain from SL-1 is at write time (it forces the slot) and at load time (parser), not at read time.
+A harder test (a task to carry out, not questions) is for pass 3.
+
+A finding from the rewrite itself: to fill required slots, the Sonnet writer inferred facts the source does not
+state (that cl-4.maestro holds the gen/board.py hold; that the maestro is the actor of "Started" and "told"), and
+said so. Rule 12 of `writing-rule.md` (cannot fill a slot: write an ASK) is the fix.
+
+### 8.4 The brief's section 7 questions
+
+1. **Which standard?** A mix: SL-1 (our meta forms) for state; RFC 8174 MUST / MUST NOT / MAY inside RULE; EARS
+   openers (when, while, if) for conditions; STE's writing rules for the short human summary. Not ACE: it gives logic,
+   but we need typed relations, not first-order formulas, and its parser was last released in 2018 (search summary).
+2. **Real size of the dictionary.** Pass 1 corpus: 1,195 word types, of which 867 general English, 186 rare, 142
+   coined; the brief measured 2,111 and 3,261 distinct words in larger sets. Most of our special vocabulary is ids,
+   which need no definition. The core that needs one meaning each is small: `dictionary-core.json` has 46 terms
+   (verbs such as hold, relay, recycle, compact, land, seal; names such as cell, delivery, wake, lane; the SL-1 kinds
+   and slots). Mapping our general words to STE approved words was not done: the STE dictionary is not public and
+   its terms are unknown.
+3. **Real token cost.** Core dictionary as a prompt: 1,055 tokens (46 terms; 200 terms would be about 4,600,
+   estimate). Writing rule: 597 tokens. Full rare-plus-coined list with definitions: about 5,700 (estimate). A
+   typical document: 8.1 above and section 2.
+4. **Effect on graphs.** Section 3: SL-1 cuts edge types from 23-29 to 10 and loses no qualifiers ("unless" and
+   "only if" go in `when=`); STE alone does not help. 50 notes were not tested (2 documents, 23 statements; pass 3).
+5. **Effect on agents.** 8.3: no measurable difference on comprehension questions.
+6. **Cost of writing.** Estimate from the harness's sub-agent token counts: a sub-agent that does almost nothing
+   costs about 93,000 tokens (its fixed context); the two rewrite jobs cost about 118,000 (7 documents, 2,665 source
+   tokens) and 126,000 (3 samples, 1,300 source tokens). So rewriting by model costs about 25,000 to 33,000 tokens
+   above the fixed cost per job, 10 to 25 times the source (estimate). Writing SL-1 in the first place, by the agent
+   that knows the facts, avoids this cost and the inference errors in 8.3.
+7. **Provenance.** Keep the original as the record. Each SL-1 statement written from older text carries
+   `src=[file:now.md@5d5ee4a#L3]`, a DERIVED_FROM edge in the graph (`prototype/briefing.py`); a DECISION does not
+   validate without `refs` or `src`; quotes stay verbatim in the note.
+8. **Licence.** Section 7: free copy on request; ASD holds copyright and trade mark; ASD endorses no tool; the terms
+   for putting the dictionary in a repository or graph could not be read. Ask STEMG first. We may follow the
+   published principles in our own writing.
+9. **Tooling.** Exists: ACE's APE parser (open source, Prolog); EARS templates (papers, no standard tool); commercial
+   STE checkers (for example an Oxygen XML add-on and simplified-english.co.uk's checker, by search summary; ASD
+   endorses none). We would build: the SL-1 parser and validator (done, `briefing.py`), a lint for the human
+   summary (sentence length, pronouns, dictionary-core terms; a start in `experiments/ste_check.py`), and a loader
+   from SL-1 into the graph (`to_graph()`).
+
+### 8.5 The brief's deliverables
+
+| Brief deliverable | Where |
+|---|---|
+| 1 report with answers to section 7 | this file, 8.4 |
+| 2 draft team dictionary (core), file and graph | `dictionary-core.json`; `data/dictionary-core.graph.json` (119 nodes, 164 edges); `data/dictionary-core.prompt.txt` |
+| 3 meta language, forms and graph mapping | `meta-language.md`; `prototype/briefing.py` |
+| 4 short writing rule (about 1k tokens) | `writing-rule.md` (597 tokens) |
+| 5 recommendation | top of this file: adopt in part |
+
 ## Proposals (each waits on Dinis)
 
 1. Adopt SL-1 draft 2 for the machine part of now.md and restart.md, with a short prose summary on top for people.
@@ -240,6 +338,5 @@ and not its dictionary.
 3. Use STE principles (short sentences, one fact per sentence, active voice) in the prose summary and in notes, but
    do not adopt the STE dictionary until ASD's terms are known.
 4. Build the team dictionary as graph nodes, with a core list under 1,500 tokens in prompts.
-5. Pass 2 of this investigation: the maestro's real documents (needs read access or copies), a larger sample with
-   two extractor runs per form, an Opus extractor beside Haiku, the sources opened directly (needs the hosts
+5. Pass 3: 50 notes from the maestro's copies through the graph test, a task-based behaviour test, two extractor runs per form, an Opus extractor beside Haiku, the sources opened directly (needs the hosts
    allowed), and the count with the current Claude tokeniser (needs a count_tokens key).

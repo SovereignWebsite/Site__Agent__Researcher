@@ -16,7 +16,7 @@ for f in sorted(glob.glob(os.path.join(d, "answers_*_*.json"))):
         ans = str(a.get(q, "")).lower()
         res[q] = all(re.search(alt[0], ans, re.I) for alt in parts)
     out.setdefault(model, {})[form] = {"right": sum(res.values()), "of": len(res), "wrong": [q for q, v in res.items() if not v],
-                                       "answers": a}
+                                       }
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../data/behaviour-scores.json"), "w"), indent=1)
 for m, forms in out.items():
     for form, r in forms.items():
