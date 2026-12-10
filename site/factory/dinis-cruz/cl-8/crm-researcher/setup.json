@@ -10,7 +10,7 @@
     "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5"
   },
   "started_at": "2026-12-10T15:11:14Z",
-  "updated_at": "2026-12-10T19:14Z",
+  "updated_at": "2026-12-10T19:16Z",
   "title": "<health> <activity> 🔎 cl-8.crm.researcher@dinis (gen 1): <state>",
   "lane": "I research, from public sources only, each person and organisation met at Black Hat Europe, adding to each mini debrief only what can be confirmed (role, organisation, work, where our work fits), each fact with its source link and date; day by day, person by person, in the order the map gives; people data stays in the vault, never in Git; no contact, no publishing, no paid tools.",
   "lane_yes_from_dinis": null,
@@ -32,7 +32,9 @@
     "paid_tools": "none",
     "quote": "set-up 2 to 4 USD (done: 6.14 USD at 19:06 UTC, set-up plus day 3 first pass); research split proposed: 2 sessions, about 15 to 30 USD in all, not firm, with Dinis via the conductor",
     "quote_rule": "no paid run and no new research session without a quote and Dinis's yes",
-    "cost_line": "now.md, from get_session"
+    "cost_line": "now.md, from get_session",
+    "hold": "no new work and no research session until Dinis gives the revised quote and his yes (conductor gen 8, 19:13 UTC; accountant gate, Site__Agent__Accountant licence/cl-8.crm.researcher/accountant.json)",
+    "spent": "6.14 USD at 19:06 UTC 10 Dec (get_session): set-up plus day 3 first pass; over the 2 to 4 USD set-up quote"
   },
   "repositories_by_kind": {
     "agent_type": "SovereignWebsite/Site__Agent__Researcher",
