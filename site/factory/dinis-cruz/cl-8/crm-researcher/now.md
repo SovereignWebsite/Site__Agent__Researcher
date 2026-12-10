@@ -16,7 +16,9 @@ Updated 2026-12-10 15:16Z.
 - lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4); cloned read only 15:15Z, outside Git.
 - Size (counts only): day 1 31 people, no map.md in the vault; day 2 18 people, 10 leads; day 3 8 people, all met, 8 unsent drafts.
 - Write path: shape accepted by the conductor as a proposal; writing to the vault waits for Dinis's yes; until then findings stay in session.
-- Next: the conductor's answer on the split (3 sessions, about 25 to 50 USD, not firm) and whether I start day 3 now.
+- Day 3 research: started 15:17Z on the conductor's yes, in session only (running list below, counts only).
+- Split and write yes: with Dinis via the conductor; B and C start only after both.
+- Was next: the conductor's answer on the split (3 sessions, about 25 to 50 USD, not firm) and whether I start day 3 now.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
@@ -27,3 +29,7 @@ Updated 2026-12-10 15:16Z.
 - 2026-12-10 15:13Z: cl-8.crm.conductor: area 957d17e, waiting for lw6wfak9, asked for a cost read.
 
 - 2026-12-10 15:12Z: cl-8.crm.conductor: key commit 40ccb19, both fingerprints; ready for lw6wfak9.
+
+## Day 3 running list (counts and status only)
+
+- People: 8; researched 0; findings 0 (in session only, not in the vault).

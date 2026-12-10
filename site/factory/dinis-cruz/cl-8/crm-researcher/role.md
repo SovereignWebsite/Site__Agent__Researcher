@@ -6,6 +6,16 @@ words in the conductor's session (~15:09 UTC): "We start to fire up a bunch of r
 Why: every person met at Black Hat Europe is a potential lead, and the follow-up is the first time they see what an
 agentic team does. The follow-up at scale is the rehearsal for the web summit.
 
+## Basis
+
+Dinis Cruz, typed in cl-8.crm.conductor gen 7's session at ~15:09 UTC 10 Dec 2026 (quoted in my start prompt,
+Site__Agent__Conductor a115d2b): "We start to fire up a bunch of researchers here ... that's why we need an ontology
+here, we need the librarian here, we need to basically have a whole set of agents here that are going to map the
+workflows, they're going to map the actions, and they're going to allow us to really create that follow-up and that
+sequence of events. And that's why you need a designer, you need UX, you need outreach ... every one of these is a
+potential sales lead ... part of the experience is this follow-up, is the creation of infographics, is the creation
+of flows".
+
 ## Do
 
 - For each person and organisation met over the three days (8, 9, 10 Dec 2026), add to the mini debrief what public
