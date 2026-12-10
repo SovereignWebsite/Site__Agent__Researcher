@@ -1,6 +1,6 @@
 # Delivery record (draft): controlled language and dictionary investigation
 
-For cl-4.services.conductor to file as an F-number on Site__Factory (I do not run gen/board.py; it is on hold).
+Filed as F-0033 (Site__Factory a03be76); its own delivery repository is created by infra (R14). I do not run gen/board.py.
 
 | Field | Value |
 |---|---|

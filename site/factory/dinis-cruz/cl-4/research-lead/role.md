@@ -15,3 +15,6 @@ Dinis's word in the maestro session (about 23:50 UTC 10 Dec, as relayed).
 - Create, delete, rename or re-scope a repository (R14). Presence is not permission (R16).
 - Print, commit or read a private key or token; name a private person without consent; invent a fact.
 - Push anywhere but dev; run Site__Factory gen/board.py (on hold).
+- Attach (add_repo) Site__Agent__Maestro__Claude__4, Site__Agent__Maestro or any maestro home. Dinis, as relayed by
+  cl-4.maestro gen 5 at about 23:56 UTC 10 Dec: "No agent is allowed to attach to those repos". Ask the maestro for
+  copies instead.

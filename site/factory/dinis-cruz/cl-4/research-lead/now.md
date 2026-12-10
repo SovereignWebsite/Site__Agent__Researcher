@@ -7,7 +7,8 @@ Updated 2026-12-10T23:44Z.
 - Area set up: agent.json, setup.json, role.md, restart.md, README.md, charter.md, agile-cells-entry.md, delivery.md.
 - Investigation: first full pass done, all seven areas: investigation/report.md (milestone 1 was 2b77c37).
 - Open: SL-1 draft 2 (bare times, no repeated slots, RFC 8174 keywords in RULE); pass 2 on the maestro's documents.
-- Open: every adoption waits on Dinis; cell repository AgileCell__Research__Lab waits on Dinis via cl-4.maestro.
+- Dinis decided (cl-4.maestro, ~23:56 UTC): AgileCell__Research__Lab will be created; F-0033 (Site__Factory a03be76) gets a delivery repository; infra creates both. Rule: never attach maestro homes (in role.md).
+- Open: pass 2 on the maestro's copies (brief, debrief, now.md, restart.md received ~23:40Z); every adoption waits on Dinis.
 - Open: get_session context_usage reads 0 here; hand-over watched by conversation length.
 - Blocked: add_repo for Site__Agent__Maestro__Claude__4 and site__agent__maestro refused (23:36Z): brief and START.md
   not read; asked cl-4.maestro for the text.

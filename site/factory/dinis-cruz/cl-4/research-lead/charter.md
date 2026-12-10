@@ -27,8 +27,8 @@ not members.
 
 ## Repositories
 - Agent-type home: SovereignWebsite/Site__Agent__Researcher, site/factory/dinis-cruz/cl-4/research-lead/ (dev).
-- Cell repository, PROPOSED, not created (R14): `AgileCell__Research__Lab`. The maestro asks Dinis. Until then the
-  work lives in the home above.
+- Cell repository: `AgileCell__Research__Lab`. Dinis decided it will be created (cl-4.maestro, about 23:56 UTC
+  10 Dec); infra creates it (R14). Until it exists the work lives in the home above.
 
 ## First delivery
 The controlled language and dictionary investigation (delivery.md, investigation/report.md).
