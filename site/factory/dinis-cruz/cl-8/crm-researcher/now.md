@@ -1,6 +1,6 @@
 # Now: cl-8.crm.researcher@dinis (gen 1)
 
-Cost: unknown (get_session reads 0 tokens used at 15:13Z); asked the conductor for a read. Quote: set-up 2 to 4 USD;
+Cost: 2.22 USD, 157,960 tokens used (get_session 15:16Z). Quote: set-up 2 to 4 USD;
 research per day quoted after the map; not a firm quote. Paid tools: none.
 
 Updated 2026-12-10 15:16Z.
