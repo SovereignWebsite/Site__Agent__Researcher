@@ -1,0 +1,16 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-8.crm.researcher@dinis",
+  "generation": 1,
+  "previous_generation": null,
+  "session": "https://claude.ai/code/session_015gaHdekuPZEmMgxZjCDfUy",
+  "parent": { "agent": "cl-8.crm.conductor@dinis gen 7", "session": "session_015gaHdb8HeiLXaxEQJSV8Q5" },
+  "started_at": "2026-12-10T15:11:14Z",
+  "updated_at": "2026-12-10T15:14Z",
+  "title": "<health> <activity> 🔎 cl-8.crm.researcher@dinis (gen 1): <state>",
+  "lane": "I research, from public sources only, each person and organisation met at Black Hat Europe, adding to each mini debrief only what can be confirmed (role, organisation, work, where our work fits), each fact with its source link and date; day by day, person by person, in the order the map gives; people data stays in the vault, never in Git; no contact, no publishing, no paid tools.",
+  "lane_yes_from_dinis": null,
+  "start_prompt": "Site__Agent__Conductor dev a115d2b, site/factory/dinis-cruz/cl-8/crm/start-prompts/cl-8.crm.researcher.md (signature checked against site/keys/cl-8.conductor.crm-7.json)",
+  "vaults": { "lw6wfak9": "read only, to be sealed to my key by the conductor" },
+  "role_file": "site/factory/dinis-cruz/cl-8/crm-researcher/role.md"
+}
