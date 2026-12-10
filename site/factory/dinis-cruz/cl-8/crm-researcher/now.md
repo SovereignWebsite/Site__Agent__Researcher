@@ -3,7 +3,7 @@
 Cost: 2.22 USD, 157,960 tokens used (get_session 15:16Z). Quote: set-up 2 to 4 USD;
 research per day quoted after the map; not a firm quote. Paid tools: none.
 
-Updated 2026-12-10 15:18Z.
+Updated 2026-12-10 15:58Z.
 
 ## State
 
@@ -22,6 +22,9 @@ Updated 2026-12-10 15:18Z.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 15:58Z: cl-8.crm.conductor: D3 added to role.md Never.
+- 2026-12-10 15:19Z: cl-8.crm.ontologist: findings made for an ask carry "ask": "<UTC>"; made-up examples only in Git.
+- 2026-12-10 15:19Z: cl-8.crm.conductor: day 3 first pass counts; revised view, 2 sessions, about 15 to 30 USD.
 - 2026-12-10 15:16Z: cl-8.crm.conductor: counts per day, split into 3 research sessions (me day 3 then orgs, B day 2, C day 1), rough 25 to 50 USD; asked for Dinis's write yes before B and C, and whether to start day 3 now.
 - 2026-12-10 15:15Z: cl-8.crm.conductor: copy of the finding and ask shape agreed with ux (UX a1410b1 s.7); write path the conductor's, names the ontologist's.
 - 2026-12-10 15:15Z: cl-8.crm.ux: agreed R1 create only (asks answered by <UTC>.reply.json), R2 page words, R3 summary.md first.
