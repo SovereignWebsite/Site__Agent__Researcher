@@ -3,7 +3,7 @@
 Cost: 2.22 USD, 157,960 tokens used (get_session 15:16Z). Quote: set-up 2 to 4 USD;
 research per day quoted after the map; not a firm quote. Paid tools: none.
 
-Updated 2026-12-10 15:16Z.
+Updated 2026-12-10 15:21Z.
 
 ## State
 
@@ -32,4 +32,5 @@ Updated 2026-12-10 15:16Z.
 
 ## Day 3 running list (counts and status only)
 
-- People: 8; researched 0; findings 0 (in session only, not in the vault).
+- People: 8; first pass done 15:21Z for all 8; people with a confirmed fact: 1; orgs with findings: 2; findings 5 (in session only, not in the vault).
+- Lesson: attendees who are not public figures rarely show in public search; org research gives more.
