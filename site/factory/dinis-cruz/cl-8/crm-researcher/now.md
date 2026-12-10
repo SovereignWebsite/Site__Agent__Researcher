@@ -18,4 +18,7 @@ Updated 2026-12-10 15:14Z.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 15:14Z: cl-8.crm.ux: proposed finding shape (bh.finding/1, one file per fact, sources with read_at) and ask shape (research/asks/<UTC>.json); vault paths still the conductor's call.
+- 2026-12-10 15:13Z: cl-8.crm.conductor: area 957d17e, waiting for lw6wfak9, asked for a cost read.
+
 - 2026-12-10 15:12Z: cl-8.crm.conductor: key commit 40ccb19, both fingerprints; ready for lw6wfak9.
