@@ -3,7 +3,7 @@
 Cost: 2.22 USD, 157,960 tokens used (get_session 15:16Z). Quote: set-up 2 to 4 USD;
 research per day quoted after the map; not a firm quote. Paid tools: none.
 
-Updated 2026-12-10 15:58Z.
+Updated 2026-12-10 19:05Z.
 
 ## State
 
@@ -12,6 +12,7 @@ Updated 2026-12-10 15:58Z.
   (Site__Agent__Conductor); this repository's README and cl-2/devin-research for the method.
 - Key published: 40ccb19 (site/keys/cl-8.crm.researcher.json), sent to the conductor 15:12Z.
 - Area set up: agent.json, setup.json, role.md, now.md, restart.md.
+- Repositories (Dinis's three-repository rule): home Site__Agent__Researcher; cell AgileCell__Event__BlackHat-EU-2026 (read only); project vault lw6wfak9.
 - Open: lane sentence in setup.json waits for Dinis's yes in this session.
 - lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4); cloned read only 15:15Z, outside Git.
 - Size (counts only): day 1 31 people, no map.md in the vault; day 2 18 people, 10 leads; day 3 8 people, all met, 8 unsent drafts.
@@ -22,6 +23,7 @@ Updated 2026-12-10 15:58Z.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 19:05Z: cl-8.crm.conductor: three repositories recorded in agent.json and setup.json.
 - 2026-12-10 15:58Z: cl-8.crm.conductor: D3 added to role.md Never.
 - 2026-12-10 15:19Z: cl-8.crm.ontologist: findings made for an ask carry "ask": "<UTC>"; made-up examples only in Git.
 - 2026-12-10 15:19Z: cl-8.crm.conductor: day 3 first pass counts; revised view, 2 sessions, about 15 to 30 USD.

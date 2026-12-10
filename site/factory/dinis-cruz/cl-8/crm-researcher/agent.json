@@ -12,6 +12,12 @@
   "work": "vault lw6wfak9 (read only; findings under days/<date>/people/<slug>/research/ only on the conductor's word after the map is checked)",
   "started": "2026-12-10T15:11Z",
   "state": "set up; waiting for lw6wfak9 to be sealed to my key",
-  "updated": "2026-12-10T15:14Z",
-  "policy": "CLAUDE.md of this repository and cl-8.crm.conductor's lines (Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md)"
+  "updated": "2026-12-10T19:05Z",
+  "policy": "CLAUDE.md of this repository and cl-8.crm.conductor's lines (Site__Agent__Conductor site/factory/dinis-cruz/cl-8/crm/start-prompts/_lines-every-prompt.md)",
+  "repositories": {
+    "agent_type": "SovereignWebsite/Site__Agent__Researcher (home; push to dev)",
+    "cell": "AgileCell__Event__BlackHat-EU-2026 (read by clone only; not attached, no push)",
+    "project": "vault lw6wfak9 (follow-up; read only, findings go in via cl-8.crm.blackhat-eu after Dinis's yes)",
+    "basis": "Site__Agent__Conductor 0b603e3, site/factory/dinis-cruz/cl-8/crm/three-repositories.md (Dinis's three-repository rule, 10 Dec 2026 15:29:52Z)"
+  }
 }
