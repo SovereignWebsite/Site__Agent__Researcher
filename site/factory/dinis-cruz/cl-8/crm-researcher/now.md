@@ -18,6 +18,8 @@ Updated 2026-12-10 15:14Z.
 
 ## Messages sent (UTC, recipient, gist), newest first
 
+- 2026-12-10 15:15Z: cl-8.crm.conductor: copy of the finding and ask shape agreed with ux (UX a1410b1 s.7); write path the conductor's, names the ontologist's.
+- 2026-12-10 15:15Z: cl-8.crm.ux: agreed R1 create only (asks answered by <UTC>.reply.json), R2 page words, R3 summary.md first.
 - 2026-12-10 15:14Z: cl-8.crm.ux: proposed finding shape (bh.finding/1, one file per fact, sources with read_at) and ask shape (research/asks/<UTC>.json); vault paths still the conductor's call.
 - 2026-12-10 15:13Z: cl-8.crm.conductor: area 957d17e, waiting for lw6wfak9, asked for a cost read.
 
