@@ -10,7 +10,7 @@
     "previous": "gen 7, session_015gaHdb8HeiLXaxEQJSV8Q5"
   },
   "started_at": "2026-12-10T15:11:14Z",
-  "updated_at": "2026-12-10T19:11Z",
+  "updated_at": "2026-12-10T19:14Z",
   "title": "<health> <activity> 🔎 cl-8.crm.researcher@dinis (gen 1): <state>",
   "lane": "I research, from public sources only, each person and organisation met at Black Hat Europe, adding to each mini debrief only what can be confirmed (role, organisation, work, where our work fits), each fact with its source link and date; day by day, person by person, in the order the map gives; people data stays in the vault, never in Git; no contact, no publishing, no paid tools.",
   "lane_yes_from_dinis": null,
@@ -47,5 +47,20 @@
     "parent": "cl-8.crm.conductor gen 7"
   },
   "secrets_incidents": [],
-  "compaction": "default agent: at 380k tokens ♻️ in the title, hand-over at the top of restart.md, tell the conductor (who starts my successor); if Dinis is actively working in this session, compact instead and reload from restart.md"
+  "compaction": "default agent: at 380k tokens ♻️ in the title, hand-over at the top of restart.md, tell the conductor (who starts my successor); if Dinis is actively working in this session, compact instead and reload from restart.md",
+  "credentials_used": [
+    "my own signing key (session key, site/keys/cl-8.crm.researcher.json; private half only in ~/.sw-secret, mode 600)",
+    "lw6wfak9 read-only form sealed to me (Site__Agent__Conductor bc35ec4), decrypted to a 0600 file under ~/.sw-secret",
+    "the session's GitHub access, push to Site__Agent__Researcher dev only",
+    "public web search (no paid tool, no account)"
+  ],
+  "vaults_held": [
+    {
+      "vault": "lw6wfak9",
+      "form": "read only (name, vault, base_url, read_key; no vault_key, no write token)",
+      "sealed_by": "cl-8.crm.conductor gen 7, Site__Agent__Conductor bc35ec4",
+      "opened": "2026-12-10 ~15:15 UTC",
+      "use": "one read-only clone in the session scratchpad; no write attempted"
+    }
+  ]
 }
