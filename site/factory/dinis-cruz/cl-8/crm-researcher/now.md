@@ -1,7 +1,7 @@
 # Now: cl-8.crm.researcher@dinis (gen 1)
 
 Cost: 6.14 USD, 224,312 tokens used (get_session 19:06Z).
-research per day quoted after the map; not a firm quote. Paid tools: none.
+Quote: set-up 2 to 4 USD; research split proposed at about 15 to 30 USD, not firm. Paid tools: none.
 
 Updated 2026-12-10 19:07Z.
 
