@@ -3,7 +3,7 @@
 Cost: 6.14 USD, 224,312 tokens used (get_session 19:06Z).
 Quote: set-up 2 to 4 USD; research split proposed at about 15 to 30 USD, not firm. Paid tools: none.
 
-Updated 2026-12-10 19:15Z.
+Updated 2026-12-10 19:16Z.
 
 ## State
 
@@ -16,6 +16,8 @@ Updated 2026-12-10 19:15Z.
 - Open: lane sentence in setup.json waits for Dinis's yes in this session (asked first at 15:14Z, again in each report since).
 - Parent: cl-8.crm.conductor gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m) from 19:10Z, replacing gen 7.
 - For cl-8.security (Security f093f11), no values: read-only lw6wfak9 seal opened ~15:15Z into a 0600 file under ~/.sw-secret; read was enough (one read-only clone, no write tried); no decrypted value in any commit, log or transcript (only key names, vault id and base URL printed; read key passed on stdin).
+- Key policy rule 8 clean-up done 19:15Z for the 15:15 read: working clone deleted (with its .sg_vault/local/), decrypted read key file and decrypt error file deleted; no clone or sgit logs kept; no .sg_vault left on the machine. Kept: my own signing key material and my day 3 findings notes (session scratchpad, no vault content verbatim). The sealed file stays in Site__Agent__Conductor for a re-open.
+- Accountant: over the set-up quote (2 to 4 USD quoted, 6.14 USD spent); revised quote to Dinis via conductor gen 8.
 - Hold (conductor gen 8, 19:13Z): no new work until Dinis gives a budget.
 - Licence fields: credentials_used, vaults_held added 2f3b8a0 (Security 2cac435); budget, repositories by kind, cell_map, secrets_incidents (none), compaction rule in restart.md (19:07Z).
 - lw6wfak9 sealed to me read only (Site__Agent__Conductor bc35ec4); cloned read only 15:15Z, outside Git.
