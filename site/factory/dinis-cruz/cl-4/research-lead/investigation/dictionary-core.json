@@ -4,9 +4,9 @@
   "status": "draft for Dinis; not adopted",
   "how": "One meaning per term, taken from how our own files use it (source given). 'not' lists words to avoid for that meaning. Kinds: verb (technical verb), name (technical name), state (a status value), slot (an SL-1 slot), kind (an SL-1 statement kind). General English words are not listed: we follow STE's principles (one word, one meaning) but do not copy ASD's dictionary (licence not checked).",
   "entries": [
-    {"term": "hold", "kind": "verb", "meaning": "keep an ask or an action waiting until a named person says yes in a named session", "not": ["pause", "park", "block"], "source": "cl-4.maestro now.md 5d5ee4a ('Held: account 4 starts nothing until...')"},
+    {"term": "hold", "kind": "verb", "meaning": "keep an ask or an action waiting until a named person says yes in a named session", "not": ["pause", "park", "block"], "source": "cl-4.maestro now.md 5d5ee4a"},
     {"term": "pause", "kind": "verb", "meaning": "turn scheduled wakes off for a set time", "not": ["hold", "stop"], "source": "cl-4.maestro now.md 5d5ee4a (13:15 UTC 7 Dec)"},
-    {"term": "relay", "kind": "verb", "meaning": "pass another session's words to an agent without acting on them", "not": ["forward", "send on"], "source": "cl-4.maestro restart.md ff4988a ('not relayed')"},
+    {"term": "relay", "kind": "verb", "meaning": "pass another session's words to an agent without acting on them", "not": ["forward", "send on"], "source": "cl-4.maestro restart.md ff4988a"},
     {"term": "recycle", "kind": "verb", "meaning": "end a session and start the next generation from restart.md", "not": ["restart", "reset", "rotate"], "source": "cl-8 restart.md; cl-4.maestro now.md"},
     {"term": "compact", "kind": "verb", "meaning": "let Claude shorten the context in the same session, keeping restart.md and now.md as the hand-over", "not": ["summarise", "recycle"], "source": "cl-2 now.md; cl-8 restart.md"},
     {"term": "archive", "kind": "verb", "meaning": "close a session that has nothing unpushed", "not": ["delete", "end"], "source": "cl-4.maestro now.md 5d5ee4a"},

@@ -261,11 +261,11 @@ full dictionary is not contradicted; our measured core (below) is at the low end
 
 The brief (section 5) rewrites one now.md entry by hand into STE with meta forms. Compared with its source, as data
 for the debrief's risk 1 (loss of nuance), not as a criticism of the writer:
-- "~20:20Z" became "20:20 UTC": an approximate time became exact.
-- "spread over accounts (each takes a responsibility)" became "Each account has one task": a shift in meaning.
-- "a 'start the send cell' prompt usable from any account" and "follow-up of CRM leads" are not carried.
-- "cl-1.send.conductor gen 1 is writing" became "writes": the generation and the "in progress" are lost.
-- The HOLD line comes from the next sentence of now.md, not from this one.
+- An approximate time became exact.
+- How the work is shared between accounts changed meaning (one responsibility each became one task each).
+- Two of the three things asked for in the source are not carried.
+- The writer's generation and the "in progress" sense of the verb are lost.
+- The HOLD line comes from the next sentence of the source, not from this one.
 The SL-1 rewrite of the same source (Sonnet sub-agent, 5 statements) kept all of these, but only by putting the
 approximate time in the note with `estimate=yes`. Lesson: the slot list, not the short sentence, is what stops loss.
 
@@ -279,8 +279,8 @@ in SL-1, to Haiku and Sonnet (6 blind sub-agents, document only).
 | Haiku | 13/14 | 13/14 | 13/14 |
 | Sonnet | 14/14 | 14/14 | 14/14 |
 
-No difference: the test hit its ceiling. The one miss is the same in every form: asked "Has Dinis said yes, in the
-maestro's session, to landing the llm-dev stack?", Haiku answered "not stated" each time where the document says the
+No difference: the test hit its ceiling. The one miss is the same in every form: asked whether Dinis had said yes, in the
+maestro's session, to one of the held asks, Haiku answered "not stated" each time where the document says the
 asks wait on his word there (so: no). Reading: on a well-written source neither rewrite helps or harms
 comprehension; the gain from SL-1 is at write time (it forces the slot) and at load time (parser), not at read time.
 A harder test (a task to carry out, not questions) is for pass 3.
@@ -335,9 +335,9 @@ said so. Rule 12 of `writing-rule.md` (cannot fill a slot: write an ASK) is the 
 
 ## 9. Pass 3: writers unchanged, one ontologist builds the graph
 
-Design from Dinis (cl-4.maestro session, about 23:58 UTC 10 Dec, his words as relayed): writers write as they do;
+Design from Dinis (cl-4.maestro session, about 23:58 UTC 10 Dec, as relayed; paraphrased): writers write as they do;
 the ontologist keeps the global standard, holds the dictionary and the global ontology, makes the graph and links
-every node to its source, "So that overhead only exists in the ontology agent." Simulated only: no live ontologist
+every node to its source, so the overhead exists only in the ontology agent. Simulated only: no live ontologist
 agent was contacted or changed.
 
 **Set-up.** 53 real notes in 9 documents, as written: 6 from this repository (cl-2 now.md State, cl-2 and cl-8
@@ -373,7 +373,8 @@ What went wrong, by reading the misses:
   cl-2 licence-round line (Opus put it on b.maestro; the line says "with infra via b.maestro"). Haiku also missed
   the WAIT on Dinis on that line and the question to "lead" (cl-4 now.md); Sonnet missed the question to "lead" and
   the hold in "needs Dinis's word in my session or cl-4.maestro's own change"; Opus missed that hold too, and wrote
-  "account 4 starts nothing until Dinis says 'start the send cell' here" as FACTs, not a HOLD.
+  a hold in the maestro's now.md (nothing starts until Dinis gives a named go-ahead in the maestro's session) as
+  FACTs, not a HOLD.
 - **One false yes (Haiku).** On the cl-2 licence-round line, Haiku wrote that Dinis's "typed yes to the lane" was
   "given in the licence round"; the source says it is still awaited. This is the same error as the STE rewrites in
   section 1: the weakest model turns an awaited yes into a given one.
@@ -409,7 +410,7 @@ bigger than the text it comes from.
 | Best 4 by asks/holds/decisions per token (needs the gold, so an upper bound) | 4 | 11,828 (72%) | 58% | 100% | 70% |
 
 So a free keyword filter picks the documents that carry every ask, hold and decision for 81% of the cost; the rest
-(logs, skills) carry entities and history, and can go at a slower rhythm. Dinis's "more surgical" is cheap to do.
+(logs, skills) carry entities and history, and can go at a slower rhythm. Dinis's wish to choose which documents to process is cheap to meet.
 
 ### 9.4 Variant: one typed tag at the source (comparison only)
 

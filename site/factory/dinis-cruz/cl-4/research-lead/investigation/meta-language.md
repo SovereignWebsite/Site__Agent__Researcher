@@ -45,7 +45,8 @@ meaning; use FACT or the note field), COST (a slot, not a kind).
 ## Slots
 
 Edges (become typed graph edges): `by` BY, `on` WAITS_ON, `to` TO, `refs` EVIDENCED_BY, `after` AFTER,
-`blocks` BLOCKS, `keep` KEEPS, and the subject ABOUT.
+`blocks` BLOCKS, `keep` KEEPS, `src` DERIVED_FROM (provenance: the source line, file@commit#Lnn), and the subject
+ABOUT.
 Qualifiers (stay on the statement node, never dropped): `at`, `until`, `where`, `when`, `do`, `status`,
 `estimate=yes` (the house rule: every estimate is marked), `verified=yes|no`, `cost`.
 
@@ -63,7 +64,7 @@ RULE r1 agent:cl-2.devin.research when='context about 380k tokens' do='compact, 
 
 Each line is one statement node (label = KIND, properties = qualifiers + note). Each typed id is one entity node,
 shared across lines and across briefs, so `person:dinis` is one node however many WAITs point at it (this is what
-removes duplicates). Edge types are the closed set above (8). A loader needs no model: `parse_lines()` then
+removes duplicates). A DECISION must carry `refs` or `src` to the original words. Edge types are the closed set above (9). A loader needs no model: `parse_lines()` then
 `to_graph()`.
 
 ## Rules for writing SL-1
