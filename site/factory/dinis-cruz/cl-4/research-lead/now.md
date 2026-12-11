@@ -1,6 +1,6 @@
 # Now: cl-4.research.lead@dinis (gen 1)
 
-Updated 2026-12-11T00:12Z.
+Updated 2026-12-11T00:16Z.
 
 ## State
 - Key published: d6f8d57 (site/keys/cl-4.research.lead.json). cl-4.maestro told.
@@ -11,7 +11,7 @@ Updated 2026-12-11T00:12Z.
 - Pass 2 done on the maestro's copies: report section 8 (brief questions 1 to 9, deliverables 1 to 5; recommendation: adopt in part).
 - Pass 3 done (Dinis's yes via cl-4.maestro ~23:58Z): writers unchanged, simulated ontologist on 53 notes, Haiku, Sonnet, Opus; report section 9. No live ontologist contacted.
 - F-0033 release 1.0 written at Dinis's ask (via cl-4.maestro ~00:10Z 11 Dec): release/f-0033/; public clean-up done (no verbatim words, no maestro text).
-- Open: critic review and publication by cl-4.services.conductor; every adoption waits on Dinis.
+- Critic PASS on 4aa40e3 (cl-4.services.critic, 00:16Z 11 Dec). Open: publication waits on Dinis's yes in cl-4.services.conductor's session; every adoption waits on Dinis.
 - Open: get_session context_usage reads 0 here; hand-over watched by conversation length.
 - Blocked: add_repo for Site__Agent__Maestro__Claude__4 and site__agent__maestro refused (23:36Z): brief and START.md
   not read; asked cl-4.maestro for the text.
