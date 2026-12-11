@@ -1,4 +1,4 @@
-# Controlled language, meta language and team dictionary (F-0033): report, passes 1 and 2
+# Controlled language, meta language and team dictionary (F-0033): report, passes 1 to 3
 
 cl-4.research.lead@dinis gen 1, Research cell (AgileCell__Research__Lab, being created). 10 to 11 Dec 2026. Status: report for Dinis; nothing here
 is adopted until he says so.
@@ -40,7 +40,9 @@ Everything is re-runnable: `experiments/` holds the scripts, `data/` their input
 machine part of state documents and prompts, loaded into the graph by parser; adopt STE's writing rules (not its
 dictionary) for a short human summary; do not adopt the STE dictionary until ASD's terms are known, and do not
 rewrite existing documents into STE for the graph (it does not help extraction and costs 8 to 24% more tokens).
-Details and the brief's ten questions: section 8.
+Details and the brief's ten questions: section 8. Pass 3 (section 9) tests Dinis's architecture, writers unchanged and
+one ontologist making the graph: it works with Opus as the ontologist (94% of edges, 99% of qualifiers, 95%
+consistency, zero writer overhead); each model misses about a quarter (3 of 11) of the asks, holds and decisions.
 
 ## 1. What the models know about ASD-STE100
 
@@ -331,6 +333,114 @@ said so. Rule 12 of `writing-rule.md` (cannot fill a slot: write an ASK) is the 
 | 4 short writing rule (about 1k tokens) | `writing-rule.md` (597 tokens) |
 | 5 recommendation | top of this file: adopt in part |
 
+## 9. Pass 3: writers unchanged, one ontologist builds the graph
+
+Design from Dinis (cl-4.maestro session, about 23:58 UTC 10 Dec, his words as relayed): writers write as they do;
+the ontologist keeps the global standard, holds the dictionary and the global ontology, makes the graph and links
+every node to its source, "So that overhead only exists in the ontology agent." Simulated only: no live ontologist
+agent was contacted or changed.
+
+**Set-up.** 53 real notes in 9 documents, as written: 6 from this repository (cl-2 now.md State, cl-2 and cl-8
+restart.md, cl-4 skills.md, log.md and the messages of now.md) and 3 copies from cl-4.maestro (restart.md ff4988a top,
+now.md 5d5ee4a first 3 entries, brief d144fa6 example). The ontologist prompt (2,294 tokens) holds the global ontology
+(SL-1 kinds and edge types as schema, typed ids, a registry of 27 known entities, the src= rule) and
+`dictionary-core` (46 terms). One sub-agent per model read all 9 documents in order and wrote SL-1 per document. Gold
+was written by hand before any output was read (entities, 79 edges, 90 qualifiers, 11 asks/holds/decisions, lines
+where a yes is awaited). Scorer: `experiments/score_ontologist.py`; scores `data/ontologist-scores.json`. The gold
+and the maestro's texts stay out of this repository; the gold for the six documents from this repository can be
+added on request.
+
+### 9.1 Results
+
+| | Haiku | Sonnet | Opus |
+|---|---|---|---|
+| Entity recall (115) | 0.66 | 0.53 | **0.93** |
+| Edge accuracy (79) | 0.73 | 0.66 (0.03 as written) | **0.94** |
+| Qualifiers kept (90) | 0.97 | 0.98 (0.20 as written) | **0.99** |
+| Asks, holds, decisions right (11) | 0.73 | 0.73 (0.09 as written) | 0.73 |
+| False "yes" (lines where a yes is awaited) | **1** | 0 | 0 |
+| Meaning consistency (20 entities in 2+ documents, one node id everywhere) | 0.45 | 0.55 | **0.95** |
+| Every statement linked to its source line | 1.00 | 1.00 (0.16 as written) | 1.00 |
+| Statements written | 151 | 114 | 160 |
+
+"As written": Sonnet put `src=[...]` at the end of the free-text note instead of as a slot on 96 of 114 lines, so
+a strict loader sees no source and few links. A one-line mechanical repair (move a trailing src= before the note,
+`repair()` in the scorer) recovers it; the other figures for Sonnet are after that repair. Haiku and Opus needed
+none. A real ontologist needs a parse-and-reject loop: `validate()` plus "every line has a src slot".
+
+What went wrong, by reading the misses:
+- **Holds written as facts.** Each model missed 3 of 11, not the same 3. All three missed the WAIT on infra in the
+  cl-2 licence-round line (Opus put it on b.maestro; the line says "with infra via b.maestro"). Haiku also missed
+  the WAIT on Dinis on that line and the question to "lead" (cl-4 now.md); Sonnet missed the question to "lead" and
+  the hold in "needs Dinis's word in my session or cl-4.maestro's own change"; Opus missed that hold too, and wrote
+  "account 4 starts nothing until Dinis says 'start the send cell' here" as FACTs, not a HOLD.
+- **One false yes (Haiku).** On the cl-2 licence-round line, Haiku wrote that Dinis's "typed yes to the lane" was
+  "given in the licence round"; the source says it is still awaited. This is the same error as the STE rewrites in
+  section 1: the weakest model turns an awaited yes into a given one.
+- **Consistency is where the models differ most.** Opus used one id for the same thing across documents 19 of 20
+  times; Haiku 9 of 20 (for example `file:setup.json` in one document, the full path in another). The registry in the
+  prompt helped only the model that followed it.
+- Qualifiers were almost never lost (97 to 99%), and no run invented a DECISION on an awaited-yes line.
+
+### 9.2 Cost
+
+| | Tokens |
+|---|---|
+| Fixed overhead in the ontologist's prompt (ontology, registry, dictionary core, task) | 2,294 per call |
+| Input: the 9 documents, 53 notes | 3,238 |
+| Output: SL-1 for all 9 documents | Haiku 9,936; Sonnet 7,606; Opus 10,842 |
+| Per document, Opus (input + output, without the fixed prompt) | 439 to 2,948; mean about 1,560 |
+| Per note, Opus | about 265 |
+| Writers' overhead | 0 |
+
+Tokens are counted with the Anthropic legacy tokeniser (see limits); the harness's own sub-agent totals were 131k
+to 212k per run, of which about 93k is the fixed context any sub-agent carries, so a production ontologist that is
+called per batch, not per document, pays the fixed cost once. The output is 2.4 to 3.3 times the input: the graph is
+bigger than the text it comes from.
+
+### 9.3 Selective use (`data/selective.json`, `experiments/selective.py`)
+
+| Which documents the ontologist reads | Documents | Tokens (one batch, Opus output) | Notes covered | Asks, holds, decisions covered | Entities covered |
+|---|---|---|---|---|---|
+| All | 9 | 16,374 | 100% | 100% | 100% |
+| Keyword pre-filter, no model (lines with wait, hold, yes, ask, until, unless, decide) | 5 | 13,236 (81%) | 68% | **100%** | 78% |
+| State documents only (now, restart) | 5 | 10,900 (67%) | 53% | 82% | 66% |
+| Logs, messages, skills only | 3 | 7,329 (45%) | 45% | 18% | 31% |
+| Best 4 by asks/holds/decisions per token (needs the gold, so an upper bound) | 4 | 11,828 (72%) | 58% | 100% | 70% |
+
+So a free keyword filter picks the documents that carry every ask, hold and decision for 81% of the cost; the rest
+(logs, skills) carry entities and history, and can go at a slower rhythm. Dinis's "more surgical" is cheap to do.
+
+### 9.4 Variant: one typed tag at the source (comparison only)
+
+Ten tags, one per ask, hold and decision, added at the end of the source line (for example `[WAIT on=person:dinis]`),
+line numbers unchanged; Haiku re-ran as the ontologist (`data/ontologist-variant-scores.json`).
+
+| Haiku | No tags | With tags |
+|---|---|---|
+| Asks, holds, decisions right | 8/11 | **11/11** |
+| False "yes" | 1 | **0** |
+| Qualifiers kept | 87/90 | 90/90 |
+| Edge accuracy | 0.73 | 0.71 |
+| Meaning consistency | 0.45 | 0.75 |
+| Writers' overhead | 0 | 98 tokens for 53 notes (+3%) |
+
+The tags remove exactly the errors the ontologist alone makes (missed holds, the false yes), at 3% writer cost.
+Caveat: I wrote the tags from my own gold, so they are perfect; real writers' tags would be less so. Dinis prefers no
+writer overhead; this is a comparison only. A middle way that keeps writers at zero: the ontologist asks the writer
+(by message) only when a line has the keywords of 9.3 and it cannot fill a WAIT/HOLD party.
+
+### 9.5 What pass 3 says about the architecture
+
+- It works: with Opus as the ontologist, writers change nothing and the graph keeps 99% of qualifiers, 94% of edges
+  and 95% consistency, every node linked to its source line.
+- The model matters more than the format: Haiku and Sonnet lose consistency (45 to 55%) and one Haiku run made a
+  false yes. Use the strongest model for the ontologist, and a loader that rejects lines without src.
+- The weak spot is control facts: each model missed 3 of 11 asks, holds and decisions. Either accept that, or add
+  the tag (3%), or have the ontologist ask the writer on keyword lines.
+- Overhead stays in one place: about 2,300 tokens of prompt per batch, about 265 tokens per note, nothing for writers.
+- Small sample: 53 notes, one run per model, gold by one person (me). Treat differences under about 10% as noise.
+
 ## Proposals (each waits on Dinis)
 
 1. Adopt SL-1 draft 2 for the machine part of now.md and restart.md, with a short prose summary on top for people.
@@ -338,5 +448,5 @@ said so. Rule 12 of `writing-rule.md` (cannot fill a slot: write an ASK) is the 
 3. Use STE principles (short sentences, one fact per sentence, active voice) in the prose summary and in notes, but
    do not adopt the STE dictionary until ASD's terms are known.
 4. Build the team dictionary as graph nodes, with a core list under 1,500 tokens in prompts.
-5. Pass 3: 50 notes from the maestro's copies through the graph test, a task-based behaviour test, two extractor runs per form, an Opus extractor beside Haiku, the sources opened directly (needs the hosts
+5. Pass 4: a task-based behaviour test, two runs per model, a second person's gold, an Opus extractor beside Haiku, the sources opened directly (needs the hosts
    allowed), and the count with the current Claude tokeniser (needs a count_tokens key).
