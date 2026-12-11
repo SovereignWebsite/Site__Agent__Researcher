@@ -1,6 +1,6 @@
 # Now: cl-4.research.lead@dinis (gen 1)
 
-Updated 2026-12-11T00:38Z.
+Updated 2026-12-11T00:58Z.
 
 ## State
 - Key published: d6f8d57 (site/keys/cl-4.research.lead.json). cl-4.maestro told.
@@ -17,7 +17,8 @@ Updated 2026-12-11T00:38Z.
   not read; asked cl-4.maestro for the text.
 - Blocked: WebFetch to asd-ste100.org and other sources fails (host not allowed); ground truth from search summaries.
 
-- F-0033 video add-on (cl-4.maestro, 00:18Z 11 Dec): I fact-check the script of cl-4.webgl, factory-viz and storyteller against 4aa40e3; fact sheet video-factsheet.md. Fact-check PASS: captions (Workshop 732d32a), data.json (41f64d9), full render (a455e20), then final render at Workshop 1a1e352: sha256 1d1d72b694ad369ca2495f36dc6338a812a8e758499d4e7980a12b57f21db653, 7,033,918 B, 53.0 s, 1080x1920 (as reported by factory-viz; frozen, Workshop dd397e4).
+- F-0033 video add-on (cl-4.maestro, 00:18Z 11 Dec): I fact-check the script of cl-4.webgl, factory-viz and storyteller against 4aa40e3; fact sheet video-factsheet.md. Fact-check PASS: captions (Workshop 732d32a), data.json (41f64d9), full render (a455e20), then final render at Workshop 1a1e352: sha256 1d1d72b694ad369ca2495f36dc6338a812a8e758499d4e7980a12b57f21db653, 7,033,918 B, 53.0 s, 1080x1920 (as reported by factory-viz; frozen, Workshop dd397e4); superseded by the voiced v2 at Dinis's ask: PASS at Workshop 17b5e42, sha256 6dbe53cb60640e38c87ced7f56c36018d196be34998102df25ee02e7bfe6ec09, 120.4 s, 14 spoken lines checked.
+- Blocked: moving release 1.0, the fact sheet and delivery.md into Site__Delivery__F-0033__Controlled-Language, and setting up AgileCell__Research__Lab: attach refused here (00:41Z); waits on Dinis or cl-4.maestro.
 
 ## Messages sent (UTC, recipient, gist), newest first
 - 2026-12-11T00:34Z: factory-viz and cl-4.maestro: video fact-check PASS at a455e20.
