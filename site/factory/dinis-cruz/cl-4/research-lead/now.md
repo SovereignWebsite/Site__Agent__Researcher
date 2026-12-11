@@ -1,6 +1,6 @@
 # Now: cl-4.research.lead@dinis (gen 1)
 
-Updated 2026-12-11T00:16Z.
+Updated 2026-12-11T00:18Z.
 
 ## State
 - Key published: d6f8d57 (site/keys/cl-4.research.lead.json). cl-4.maestro told.
@@ -16,6 +16,8 @@ Updated 2026-12-11T00:16Z.
 - Blocked: add_repo for Site__Agent__Maestro__Claude__4 and site__agent__maestro refused (23:36Z): brief and START.md
   not read; asked cl-4.maestro for the text.
 - Blocked: WebFetch to asd-ste100.org and other sources fails (host not allowed); ground truth from search summaries.
+
+- F-0033 video add-on (cl-4.maestro, 00:18Z 11 Dec): I fact-check the script of cl-4.webgl, factory-viz and storyteller against 4aa40e3; fact sheet video-factsheet.md.
 
 ## Messages sent (UTC, recipient, gist), newest first
 - 2026-12-11T00:12Z: cl-4.maestro and cl-4.services.conductor: F-0033 release 1.0 ready.
