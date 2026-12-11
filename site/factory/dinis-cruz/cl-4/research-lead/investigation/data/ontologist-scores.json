@@ -1,61 +1,155 @@
 {
  "method": "Pass 3: score simulated ontologist runs (SL-1 output per document) against hand-made gold.\n\nArchitecture tested (Dinis, 10 Dec 2026, via cl-4.maestro): writers write as they do; one ontologist agent holds the\ndictionary and the global ontology and builds the graph, with src= linking every node to its source line.\n\nUsage: python3 -I score_ontologist.py <gold.py> <inputs dir> <out dir with one sub-folder per run> [tokcount.cjs]\nWrites ../data/ontologist-scores.json (scores and counts only; no text from the inputs).\n\nMetrics per run (all documents together, and per document):\n  parse_ok        documents whose output parses\n  entity_recall   gold entities (agents, people, files, commits, repositories) found as nodes in that document\n  edge_accuracy   gold edges (line, target, type) found: a statement sourced at that line links to the target with\n                  an allowed type; edge_link is the same without the type\n  qualifiers      gold qualifiers found on a statement sourced at one of the given lines\n  control         gold WAIT/HOLD, ASK and DECISION items found at the line, with the right class and party\n  false_yes       statements at an open-yes line that are a DECISION or DONE, or say a yes was given\n  consistency     entities in two or more documents' gold: share mapped to one and the same node id everywhere\n  src_linked      statements whose src points to a real line of their input",
  "runs": {
-  "opus (strict)": {
-   "documents": 5,
-   "parse_ok": 5,
-   "statements": 72,
+  "haiku (strict)": {
+   "documents": 1,
+   "parse_ok": 0,
+   "statements": 0,
    "entities": {
-    "hit": 46,
-    "of": 52,
-    "rate": 0.885
+    "hit": 0,
+    "of": 0,
+    "rate": null
    },
    "edges": {
-    "hit": 33,
-    "of": 38,
-    "rate": 0.868
+    "hit": 0,
+    "of": 0,
+    "rate": null
    },
    "edge_link": {
-    "hit": 33,
-    "of": 38,
-    "rate": 0.868
+    "hit": 0,
+    "of": 0,
+    "rate": null
    },
    "qualifiers": {
-    "hit": 41,
-    "of": 42,
-    "rate": 0.976
+    "hit": 0,
+    "of": 0,
+    "rate": null
    },
    "control": {
-    "hit": 2,
-    "of": 3,
-    "rate": 0.667
+    "hit": 0,
+    "of": 0,
+    "rate": null
    },
    "src_linked": {
-    "hit": 72,
-    "of": 72,
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "false_yes": 0,
+   "consistency": {
+    "consistent": 0,
+    "of": 20,
+    "rate": 0.0
+   },
+   "per_document": {
+    "D1": {
+     "parse_ok": 0,
+     "error": "dictionary update sequence element #2 has length 1; 2 is required"
+    }
+   }
+  },
+  "haiku (repaired)": {
+   "documents": 1,
+   "parse_ok": 0,
+   "statements": 0,
+   "entities": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "edges": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "edge_link": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "qualifiers": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "control": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "src_linked": {
+    "hit": 0,
+    "of": 0,
+    "rate": null
+   },
+   "false_yes": 0,
+   "consistency": {
+    "consistent": 0,
+    "of": 20,
+    "rate": 0.0
+   },
+   "per_document": {
+    "D1": {
+     "parse_ok": 0,
+     "error": "dictionary update sequence element #2 has length 1; 2 is required"
+    }
+   }
+  },
+  "opus (strict)": {
+   "documents": 9,
+   "parse_ok": 9,
+   "statements": 160,
+   "entities": {
+    "hit": 107,
+    "of": 115,
+    "rate": 0.93
+   },
+   "edges": {
+    "hit": 74,
+    "of": 79,
+    "rate": 0.937
+   },
+   "edge_link": {
+    "hit": 74,
+    "of": 79,
+    "rate": 0.937
+   },
+   "qualifiers": {
+    "hit": 89,
+    "of": 90,
+    "rate": 0.989
+   },
+   "control": {
+    "hit": 8,
+    "of": 11,
+    "rate": 0.727
+   },
+   "src_linked": {
+    "hit": 160,
+    "of": 160,
     "rate": 1.0
    },
    "false_yes": 1,
    "consistency": {
-    "consistent": 12,
+    "consistent": 19,
     "of": 20,
-    "rate": 0.6
+    "rate": 0.95
    },
    "per_document": {
     "D1": {
      "parse_ok": 1,
      "statements": 21,
-     "validate_errors": 14,
+     "validate_errors": 0,
      "entities": [
       15,
       20
      ],
      "edges": [
-      11,
+      12,
       16
      ],
      "edge_link": [
-      11,
+      12,
       16
      ],
      "qualifiers": [
@@ -75,7 +169,7 @@
     "D2": {
      "parse_ok": 1,
      "statements": 17,
-     "validate_errors": 23,
+     "validate_errors": 0,
      "entities": [
       9,
       10
@@ -190,65 +284,185 @@
      "src_linked": [
       11,
       11
+     ]
+    },
+    "D6": {
+     "parse_ok": 1,
+     "statements": 28,
+     "validate_errors": 0,
+     "entities": [
+      18,
+      20
+     ],
+     "edges": [
+      14,
+      15
+     ],
+     "edge_link": [
+      14,
+      15
+     ],
+     "qualifiers": [
+      16,
+      16
+     ],
+     "control": [
+      1,
+      2
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      28,
+      28
+     ]
+    },
+    "D7": {
+     "parse_ok": 1,
+     "statements": 29,
+     "validate_errors": 0,
+     "entities": [
+      20,
+      20
+     ],
+     "edges": [
+      13,
+      13
+     ],
+     "edge_link": [
+      13,
+      13
+     ],
+     "qualifiers": [
+      14,
+      14
+     ],
+     "control": [
+      3,
+      3
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      29,
+      29
+     ]
+    },
+    "D8": {
+     "parse_ok": 1,
+     "statements": 26,
+     "validate_errors": 0,
+     "entities": [
+      20,
+      20
+     ],
+     "edges": [
+      11,
+      11
+     ],
+     "edge_link": [
+      11,
+      11
+     ],
+     "qualifiers": [
+      11,
+      11
+     ],
+     "control": [
+      2,
+      3
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      26,
+      26
+     ]
+    },
+    "D9": {
+     "parse_ok": 1,
+     "statements": 5,
+     "validate_errors": 0,
+     "entities": [
+      3,
+      3
+     ],
+     "edges": [
+      2,
+      2
+     ],
+     "edge_link": [
+      2,
+      2
+     ],
+     "qualifiers": [
+      7,
+      7
+     ],
+     "control": [
+      0,
+      0
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      5,
+      5
      ]
     }
    }
   },
   "opus (repaired)": {
-   "documents": 5,
-   "parse_ok": 5,
-   "statements": 72,
+   "documents": 9,
+   "parse_ok": 9,
+   "statements": 160,
    "entities": {
-    "hit": 46,
-    "of": 52,
-    "rate": 0.885
+    "hit": 107,
+    "of": 115,
+    "rate": 0.93
    },
    "edges": {
-    "hit": 33,
-    "of": 38,
-    "rate": 0.868
+    "hit": 74,
+    "of": 79,
+    "rate": 0.937
    },
    "edge_link": {
-    "hit": 33,
-    "of": 38,
-    "rate": 0.868
+    "hit": 74,
+    "of": 79,
+    "rate": 0.937
    },
    "qualifiers": {
-    "hit": 41,
-    "of": 42,
-    "rate": 0.976
+    "hit": 89,
+    "of": 90,
+    "rate": 0.989
    },
    "control": {
-    "hit": 2,
-    "of": 3,
-    "rate": 0.667
+    "hit": 8,
+    "of": 11,
+    "rate": 0.727
    },
    "src_linked": {
-    "hit": 72,
-    "of": 72,
+    "hit": 160,
+    "of": 160,
     "rate": 1.0
    },
    "false_yes": 1,
    "consistency": {
-    "consistent": 12,
+    "consistent": 19,
     "of": 20,
-    "rate": 0.6
+    "rate": 0.95
    },
    "per_document": {
     "D1": {
      "parse_ok": 1,
      "statements": 21,
-     "validate_errors": 14,
+     "validate_errors": 0,
      "entities": [
       15,
       20
      ],
      "edges": [
-      11,
+      12,
       16
      ],
      "edge_link": [
-      11,
+      12,
       16
      ],
      "qualifiers": [
@@ -268,7 +482,7 @@
     "D2": {
      "parse_ok": 1,
      "statements": 17,
-     "validate_errors": 23,
+     "validate_errors": 0,
      "entities": [
       9,
       10
@@ -383,6 +597,126 @@
      "src_linked": [
       11,
       11
+     ]
+    },
+    "D6": {
+     "parse_ok": 1,
+     "statements": 28,
+     "validate_errors": 0,
+     "entities": [
+      18,
+      20
+     ],
+     "edges": [
+      14,
+      15
+     ],
+     "edge_link": [
+      14,
+      15
+     ],
+     "qualifiers": [
+      16,
+      16
+     ],
+     "control": [
+      1,
+      2
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      28,
+      28
+     ]
+    },
+    "D7": {
+     "parse_ok": 1,
+     "statements": 29,
+     "validate_errors": 0,
+     "entities": [
+      20,
+      20
+     ],
+     "edges": [
+      13,
+      13
+     ],
+     "edge_link": [
+      13,
+      13
+     ],
+     "qualifiers": [
+      14,
+      14
+     ],
+     "control": [
+      3,
+      3
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      29,
+      29
+     ]
+    },
+    "D8": {
+     "parse_ok": 1,
+     "statements": 26,
+     "validate_errors": 0,
+     "entities": [
+      20,
+      20
+     ],
+     "edges": [
+      11,
+      11
+     ],
+     "edge_link": [
+      11,
+      11
+     ],
+     "qualifiers": [
+      11,
+      11
+     ],
+     "control": [
+      2,
+      3
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      26,
+      26
+     ]
+    },
+    "D9": {
+     "parse_ok": 1,
+     "statements": 5,
+     "validate_errors": 0,
+     "entities": [
+      3,
+      3
+     ],
+     "edges": [
+      2,
+      2
+     ],
+     "edge_link": [
+      2,
+      2
+     ],
+     "qualifiers": [
+      7,
+      7
+     ],
+     "control": [
+      0,
+      0
+     ],
+     "false_yes": 0,
+     "src_linked": [
+      5,
+      5
      ]
     }
    }
@@ -1040,12 +1374,19 @@
    "D9": 1
   },
   "output_tokens": {
+   "haiku": {
+    "D1": 1016
+   },
    "opus": {
-    "D1": 1210,
-    "D2": 1074,
+    "D1": 1211,
+    "D2": 1075,
     "D3": 452,
     "D4": 805,
-    "D5": 788
+    "D5": 788,
+    "D6": 2310,
+    "D7": 1975,
+    "D8": 1881,
+    "D9": 345
    },
    "sonnet": {
     "D1": 896,

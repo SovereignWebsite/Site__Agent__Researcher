@@ -13,7 +13,8 @@ Metrics per run (all documents together, and per document):
                   an allowed type; edge_link is the same without the type
   qualifiers      gold qualifiers found on a statement sourced at one of the given lines
   control         gold WAIT/HOLD, ASK and DECISION items found at the line, with the right class and party
-  false_yes       statements at an open-yes line that are a DECISION or DONE, or say a yes was given
+  false_yes       statements at an open-yes line that are a DECISION or DONE naming a yes, or (other than WAIT,
+                  HOLD, ASK) say a yes was given
   consistency     entities in two or more documents' gold: share mapped to one and the same node id everywhere
   src_linked      statements whose src points to a real line of their input
 """
@@ -89,7 +90,7 @@ def score_doc(code, text):
         for s in by_line.get(line, []):
             if s.kind in ("DECISION", "DONE") and re.search(r"\byes\b", s.text, re.I):
                 false_yes += 1
-            elif YES_GIVEN.search(s.text or "") and not NEG.search(s.text or ""):
+            elif s.kind not in ("WAIT", "HOLD", "ASK") and YES_GIVEN.search(s.text or "") and not NEG.search(s.text or ""):
                 false_yes += 1
     linked = sum(1 for s in S if any(1 <= l <= nlines for l in src_lines(s, code)))
     ids = {e: sorted({n for n in nodes if same(e, n)}) for e in gd["entities"]}
