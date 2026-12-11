@@ -16,4 +16,5 @@ dev branch of Site__Agent__Researcher. Times UTC. The release commit itself is t
 | daf71e4 | 11 Dec 00:00 UTC | pass 3 interim scores (opus, sonnet); false-yes rule excludes WAIT, HOLD, ASK |
 | 53d5298 | 11 Dec 00:03 UTC | pass 3 scores for all three ontologist runs; selective use with a keyword pre-filter |
 | d0a9e55 | 11 Dec 00:06 UTC | pass 3 report: writers unchanged, simulated ontologist on 53 notes (scores only) |
-| (this commit) | 11 Dec | F-0033 release 1.0: the release set in release/f-0033/; public clean-up (no verbatim words of any person, no other agent's text; brief-following questions and key removed, scores kept) |
+| (this commit) | 11 Dec | F-0033 release 1.0: the release set in release/f-0033/; public clean-up (no verbatim words of any person; no text from cl-4.maestro's documents, only counts and scores; brief-following questions and key removed, scores kept). Derived copies of public state documents in this repository stay in investigation/data/ (see release-notes.md) |
+| (critic fixes) | 11 Dec | derived copies explained; maestro content cut to counts; __pycache__ removed and ignored; generic vault id in the public ontology |

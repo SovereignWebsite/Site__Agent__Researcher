@@ -2,7 +2,8 @@
 
 The schema the ontologist works to. It is the "global ontology" part of the simulated ontologist's prompt used in
 pass 3 (full prompt: `../../investigation/prototype/ontologist-prompt.md`, 2,294 tokens with the dictionary core).
-Status: draft; nothing is adopted until Dinis says so.
+Status: draft; nothing is adopted until Dinis says so. (The pass 3 prompt also named one real vault in its registry;
+this public schema uses a generic vault id instead.)
 
 ## Schema
 
@@ -37,7 +38,7 @@ never a DECISION or DONE. A yes quoted from another session is a FACT about that
 agent:<agent name without @dinis> (agent:cl-4.maestro), person:<first name, lower case> (person:dinis),
 repo:<exact repository name> (repo:Site__Tool__CRM), commit:<hash as written> (commit:d6e0660),
 file:<path as written> (file:now.md), url:<url>, item:<kebab-case name> for anything else (item:F-0021,
-item:R14, item:vault-lw6wfak9, item:signing-key). Never a pronoun.
+item:R14, item:vault-<id>, item:signing-key). Never a pronoun.
 
 Registry of known entities (use these exact ids when the text means them):
 person:dinis; agent:cl-4.maestro; agent:b.maestro (account B's maestro); agent:cl-1.maestro; agent:cl-8.maestro;
@@ -45,7 +46,7 @@ agent:cl-4.services.conductor; agent:cl-8.crm.conductor; agent:cl-4.crm.keeper; 
 agent:cl-4.workshop.delivery-manager (the delivery manager); agent:cl-4.services.pipeline (pipeline);
 agent:cl-4.services.critic (critic); repo:AgileCell__Studio__Workshop (the Workshop); repo:Site__Factory;
 repo:Site__Tool__CRM; repo:Site__Agent__Maestro; repo:Site__Agent__Conductor; repo:Site__Agent__Researcher;
-item:F-0021; item:F-0024; item:vault-lw6wfak9; file:now.md; file:restart.md; file:role.md; file:setup.json;
+item:F-0021; item:F-0024; file:now.md; file:restart.md; file:role.md; file:setup.json;
 file:tools/check.sh; file:tools/setup-signing.sh.
 
 ## Graph mapping

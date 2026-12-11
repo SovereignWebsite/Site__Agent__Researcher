@@ -372,9 +372,8 @@ What went wrong, by reading the misses:
 - **Holds written as facts.** Each model missed 3 of 11, not the same 3. All three missed the WAIT on infra in the
   cl-2 licence-round line (Opus put it on b.maestro; the line says "with infra via b.maestro"). Haiku also missed
   the WAIT on Dinis on that line and the question to "lead" (cl-4 now.md); Sonnet missed the question to "lead" and
-  the hold in "needs Dinis's word in my session or cl-4.maestro's own change"; Opus missed that hold too, and wrote
-  a hold in the maestro's now.md (nothing starts until Dinis gives a named go-ahead in the maestro's session) as
-  FACTs, not a HOLD.
+  the hold in "needs Dinis's word in my session or cl-4.maestro's own change"; Opus missed that hold too, and one hold
+  in one of cl-4.maestro's documents (written as FACTs, not a HOLD).
 - **One false yes (Haiku).** On the cl-2 licence-round line, Haiku wrote that Dinis's "typed yes to the lane" was
   "given in the licence round"; the source says it is still awaited. This is the same error as the STE rewrites in
   section 1: the weakest model turns an awaited yes into a given one.

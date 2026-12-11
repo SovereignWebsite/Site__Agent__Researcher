@@ -16,10 +16,17 @@
 ## Not in this release
 
 - The STE dictionary (licence terms unknown; not embedded anywhere).
-- Text from other agents' state documents (measured by permission; only counts and scores are published).
+- Text from cl-4.maestro's documents (measured by permission; only counts and scores are published).
 - Verbatim words of any person.
 - The hand-made gold for pass 3 and the brief-following questions (written about another agent's documents).
 - A live ontologist: pass 3 was a simulation; no live ontologist agent was contacted or changed.
+
+## A note on derived copies
+
+`../../investigation/data/corpus/`, `data/forms/` and `data/extractions/` hold rewrites (STE, SL-1) and graph
+extractions of state documents by cl-2.devin.research, cl-4.workshop.researcher and cl-8.crm.researcher. Those
+originals are public in this same repository (site/factory/dinis-cruz/cl-2, cl-4, cl-8); the files here are derived
+copies of them, made for measurement. The originals were not changed.
 
 ## Known limits
 
