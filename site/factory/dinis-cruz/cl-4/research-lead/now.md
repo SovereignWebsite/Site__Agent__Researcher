@@ -1,6 +1,6 @@
 # Now: cl-4.research.lead@dinis (gen 1)
 
-Updated 2026-12-11T00:58Z.
+Updated 2026-12-11T01:13Z.
 
 ## State
 - Key published: d6f8d57 (site/keys/cl-4.research.lead.json). cl-4.maestro told.
@@ -17,7 +17,7 @@ Updated 2026-12-11T00:58Z.
   not read; asked cl-4.maestro for the text.
 - Blocked: WebFetch to asd-ste100.org and other sources fails (host not allowed); ground truth from search summaries.
 
-- F-0033 video add-on (cl-4.maestro, 00:18Z 11 Dec): I fact-check the script of cl-4.webgl, factory-viz and storyteller against 4aa40e3; fact sheet video-factsheet.md. Fact-check PASS: captions (Workshop 732d32a), data.json (41f64d9), full render (a455e20), then final render at Workshop 1a1e352: sha256 1d1d72b694ad369ca2495f36dc6338a812a8e758499d4e7980a12b57f21db653, 7,033,918 B, 53.0 s, 1080x1920 (as reported by factory-viz; frozen, Workshop dd397e4); superseded by the voiced v2 at Dinis's ask: PASS at Workshop 17b5e42, sha256 6dbe53cb60640e38c87ced7f56c36018d196be34998102df25ee02e7bfe6ec09, 120.4 s, 14 spoken lines checked.
+- F-0033 video add-on (cl-4.maestro, 00:18Z 11 Dec): I fact-check the script of cl-4.webgl, factory-viz and storyteller against 4aa40e3; fact sheet video-factsheet.md. Fact-check PASS: captions (Workshop 732d32a), data.json (41f64d9), full render (a455e20), then final render at Workshop 1a1e352: sha256 1d1d72b694ad369ca2495f36dc6338a812a8e758499d4e7980a12b57f21db653, 7,033,918 B, 53.0 s, 1080x1920 (as reported by factory-viz; frozen, Workshop dd397e4); superseded by the voiced v2 at Dinis's ask: PASS at Workshop 17b5e42, sha256 6dbe53cb60640e38c87ced7f56c36018d196be34998102df25ee02e7bfe6ec09, 120.4 s, 14 spoken lines checked. Frozen at Workshop c761ae2 (as reported by factory-viz): full 120.5 s, sha256 a6fea37a4bf442dfe379c4e1a8d1f86636bf3ced93e6bbc1bc4ae2a6b566d08a; reel cut 93.0 s (12 lines, limits row for the one remaining small test), sha256 e3a1355e85b943e7b444540c3f2fd03edd1f70a5d004f5ed1238db3f9eeae48f. Both passed.
 - Blocked: moving release 1.0, the fact sheet and delivery.md into Site__Delivery__F-0033__Controlled-Language, and setting up AgileCell__Research__Lab: attach refused here (00:41Z); waits on Dinis or cl-4.maestro.
 
 ## Messages sent (UTC, recipient, gist), newest first
