@@ -1,0 +1,135 @@
+{
+ "method": "Pass 3, selective use: what it costs, and what it covers, when the ontologist reads only some documents.\n\nCost per document = its input tokens + the run's output tokens for it; the ontologist's fixed prompt is paid once per\nbatch (or once per document if each is a separate call: both shown). Coverage = share of gold notes, gold\nasks/holds/decisions and gold entities in the chosen documents. Policies: all; by value (most asks, holds and\ndecisions per token first); state documents only (now and restart); logs and skills only.\nRun: python3 -I selective.py <gold.py> [run name]   (reads ../data/ontologist-scores.json, writes ../data/selective.json)",
+ "run_for_output_tokens": "opus",
+ "fixed_prompt_tokens": 2294,
+ "per_document_tokens": {
+  "D1": 1523,
+  "D2": 1408,
+  "D3": 612,
+  "D4": 1059,
+  "D5": 1028,
+  "D6": 2948,
+  "D7": 2582,
+  "D8": 2481,
+  "D9": 439
+ },
+ "policies": {
+  "all": {
+   "documents": 9,
+   "tokens_batch": 16374,
+   "tokens_per_call": 34726,
+   "notes": 1.0,
+   "control": 1.0,
+   "entities": 1.0
+  },
+  "keyword pre-filter (no model)": {
+   "documents": 5,
+   "tokens_batch": 13236,
+   "tokens_per_call": 22412,
+   "notes": 0.68,
+   "control": 1.0,
+   "entities": 0.78
+  },
+  "state documents only": {
+   "documents": 5,
+   "tokens_batch": 10900,
+   "tokens_per_call": 20076,
+   "notes": 0.53,
+   "control": 0.82,
+   "entities": 0.66
+  },
+  "logs, messages and skills only": {
+   "documents": 3,
+   "tokens_batch": 7329,
+   "tokens_per_call": 11917,
+   "notes": 0.45,
+   "control": 0.18,
+   "entities": 0.31
+  }
+ },
+ "by_value_order": [
+  "D1",
+  "D8",
+  "D7",
+  "D6",
+  "D9",
+  "D3",
+  "D5",
+  "D4",
+  "D2"
+ ],
+ "by_value_curve": [
+  {
+   "documents": 1,
+   "tokens_batch": 3817,
+   "tokens_per_call": 3817,
+   "notes": 0.19,
+   "control": 0.27,
+   "entities": 0.17
+  },
+  {
+   "documents": 2,
+   "tokens_batch": 6298,
+   "tokens_per_call": 8592,
+   "notes": 0.25,
+   "control": 0.55,
+   "entities": 0.35
+  },
+  {
+   "documents": 3,
+   "tokens_batch": 8880,
+   "tokens_per_call": 13468,
+   "notes": 0.36,
+   "control": 0.82,
+   "entities": 0.52
+  },
+  {
+   "documents": 4,
+   "tokens_batch": 11828,
+   "tokens_per_call": 18710,
+   "notes": 0.58,
+   "control": 1.0,
+   "entities": 0.7
+  },
+  {
+   "documents": 5,
+   "tokens_batch": 12267,
+   "tokens_per_call": 21443,
+   "notes": 0.6,
+   "control": 1.0,
+   "entities": 0.72
+  },
+  {
+   "documents": 6,
+   "tokens_batch": 12879,
+   "tokens_per_call": 24349,
+   "notes": 0.68,
+   "control": 1.0,
+   "entities": 0.77
+  },
+  {
+   "documents": 7,
+   "tokens_batch": 13907,
+   "tokens_per_call": 27671,
+   "notes": 0.83,
+   "control": 1.0,
+   "entities": 0.89
+  },
+  {
+   "documents": 8,
+   "tokens_batch": 14966,
+   "tokens_per_call": 31024,
+   "notes": 0.91,
+   "control": 1.0,
+   "entities": 0.91
+  },
+  {
+   "documents": 9,
+   "tokens_batch": 16374,
+   "tokens_per_call": 34726,
+   "notes": 1.0,
+   "control": 1.0,
+   "entities": 1.0
+  }
+ ]
+}

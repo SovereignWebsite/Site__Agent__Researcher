@@ -22,7 +22,11 @@ def cover(docs):
             "tokens_per_call": sum(fixed + doc_cost[c] for c in docs),
             **{k: round(sum((G[c]["notes"] if k == "notes" else len(G[c][k])) for c in docs) / TOT[k], 2) for k in TOT}}
 by_value = sorted(G, key=lambda c: -(len(G[c]["control"]) + 0.01) / doc_cost[c])
-pol = {"all": list(G), "state documents only": [c for c in G if KIND[c] == "state"],
+# A zero-cost pre-filter, no model: documents with at least one line matching the keyword regex below
+# (measured on the inputs: D1 2, D2 2, D6 1, D7 5, D8 3 lines; D3, D4, D5, D9 none).
+KEYWORD_RX = r"\b(wait|waits|hold|held|yes|asks?|until|needs .* word|decid|unless)\b"
+KEYWORD_PICK = ["D1", "D2", "D6", "D7", "D8"]
+pol = {"all": list(G), "keyword pre-filter (no model)": KEYWORD_PICK, "state documents only": [c for c in G if KIND[c] == "state"],
        "logs, messages and skills only": [c for c in G if KIND[c] in ("log", "messages", "skills")]}
 curve = [cover(by_value[:k]) for k in range(1, len(by_value) + 1)]
 res = {"method": __doc__.strip(), "run_for_output_tokens": run, "fixed_prompt_tokens": fixed, "per_document_tokens": doc_cost,
