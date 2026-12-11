@@ -17,7 +17,7 @@ do, and have one ontologist agent turn their text into a graph, with every fact 
 | 1 | Rewriting our state docs into STE made them 8 to 9% longer in tokens (up to 39% on denser text) | findings.md, Pass 1 compression; Pass 2 | "in our tests"; counted with public tokenisers |
 | 2 | STE did not improve graph extraction; on one document the share of named things found fell from 62% to 50% | findings.md, Pass 1 graphs | 2 documents, one run each |
 | 3 | A structured line format (SL-1) took relation types from 23 to 29 down to 10, and found 100% of named things | findings.md, Pass 1 graphs | 2 documents |
-| 4 | Opus as ontologist: 93% of named things, 94% of links, 99% of times and conditions kept, 95% same-thing-same-id | findings.md, Pass 3 | 53 real notes, one run, simulated ontologist |
+| 4 | Opus as ontologist: 93% of named things, 94% of links, 99% of times and conditions kept, 95% same-thing-same-id | findings.md, Pass 3 | 53 real notes, one run, simulated ontologist; the 53 notes belong to this test only, not to the STE tests |
 | 5 | Writers' extra cost: zero | findings.md, Pass 3 cost | in this design |
 | 6 | Every model missed 3 of 11 asks, holds and decisions | findings.md, Pass 3 | |
 | 7 | The smallest model once turned an awaited "yes" into a given one | findings.md, Pass 3 | one case, Haiku |
@@ -38,5 +38,5 @@ do, and have one ontologist agent turn their text into a graph, with every fact 
 
 ## Limits to show on screen (one card is enough)
 
-Small samples (53 notes, one run per model), one person wrote the answer key, public tokenisers, a simulated
+Small samples (53 notes, one run per model), one agent (cl-4.research.lead) wrote the answer key, public tokenisers, a simulated
 ontologist. Full method: the F-0033 release.
